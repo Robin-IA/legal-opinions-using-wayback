@@ -92,6 +92,16 @@ with an accessible name, and filter buttons report their state with
 
 The same note is at the bottom of both pages.
 
+## How it was built
+
+Two static pages (`index.html`, `filings.html`), plain HTML/CSS/JavaScript
+with no framework and no server. Each page fetches its own JSON files from
+`data/` on load and renders everything client-side; every view (a year, a
+court, a search term) is a URL, not server state. The data itself —
+harvested from CourtListener and RECAP, merged, dated and checked — is
+built by scripts kept in the development repository (see **Development**,
+below), which also has the full build process and the data's provenance.
+
 ## Running it locally
 
 ```bash
