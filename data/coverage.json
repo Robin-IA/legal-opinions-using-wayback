@@ -1,0 +1,4026 @@
+{
+ "built": "2026-10-19",
+ "scope": "All 268 opinions in data/opinions.json. News and commentary were searched for all 268 (the 115 opinions from federal courts of appeals, the U.S. Supreme Court and state supreme courts first; the other 153 in a later pass); press releases and Wikipedia articles were searched for all 268.",
+ "method": "Each case was searched on the web and every linked page was read and confirmed to be about this decision: same parties, court and ruling, not an earlier or later one in the same dispute. Case-law databases, the opinion itself, filings and AI summary sites are excluded. Coverage of an original opinion is kept for its amended version. Copies of one decision under several CourtListener ids share their links. discusses_wayback is true only where the article itself discusses the Wayback Machine or Internet Archive in connection with the case. Press releases are statements about this decision issued by a party, counsel, an agency, an advocacy organization or the court itself; each is linked as a Wayback Machine capture dated on or after its release, checked to load and to name the case, with the live address in original_url. A release with no such capture is listed under press_releases.unverified, not linked. A Wikipedia article is linked only where its subject is this case and its court, date and citation match this opinion; Wikipedia articles are shown in their own section, below the press. There is no limit on the number of links per opinion, but each must be a different article or release. Links found in the later news pass are Wayback Machine captures dated on or after publication, checked to load and to name the case, with the live address in original_url; articles with no such capture are listed under news_unverified, not linked.",
+ "not_searched": [],
+ "press_releases": {
+  "decisions_searched": 239,
+  "unverified": [
+   {
+    "id": "10662622",
+    "url": "https://newsroom.courts.ca.gov/news/california-supreme-court-overturns-death-sentence-orange-county-gang-case-0",
+    "why": "California courts newsroom release; live page now 404 and the only Wayback capture is a 404"
+   },
+   {
+    "id": "4483241",
+    "url": "https://nvlsp.org/news-and-events/press-releases/court-victory-for-veteransva-can-now-award-disability-benefits-for-pain-rel",
+    "why": "NVLSP release (co-counsel); no Wayback capture"
+   },
+   {
+    "id": "4695259",
+    "url": "https://advancementproject.org/?p=3764",
+    "why": "Advancement Project statement on Priorities USA v. Missouri named in search results; page now 404, no Wayback capture found"
+   },
+   {
+    "id": "10769628",
+    "url": "https://governor.wyo.gov/news-releases/governor-voiced-deep-disappointment-in-supreme-court-s-rejection-of-constitutionality-of-abortion-ban-calls-for-immediate-legislative-action",
+    "why": "Governor Gordon's January 6, 2026 statement on the ruling; the only Wayback capture (20260106212556) loads the site template without the release text"
+   },
+   {
+    "id": "10936196",
+    "url": "https://www.susmangodfrey.com/wins/susman-godfrey-secures-third-circuit-reversal-reviving-landmark-ai-price-fixing-suit-against-atlantic-city-casinos/",
+    "why": "Plaintiffs' counsel's announcement of the reversal, named in search results; no Wayback capture"
+   }
+  ]
+ },
+ "wikipedia": {
+  "searched": "all 268 opinions, by case name through the Wikipedia API",
+  "rejected": {
+   "9385534": "Andrew v. White article is the 2025 Supreme Court decision; this record is the 2023 Tenth Circuit opinion it vacated",
+   "4432102": "Amgen Inc v. Sanofi article is the 2023 Supreme Court decision; this record is the 2017 Federal Circuit opinion",
+   "4480399": "Turner v. United States article is a different 2017 Supreme Court case",
+   "3046701": "United States v. Santos article is a different 2008 Supreme Court case",
+   "4642510": "Weeks v. United States article is the 1914 case"
+  }
+ },
+ "news_unverified": [
+  {
+   "id": "4876765",
+   "url": "https://lrus.wolterskluwer.com/news/ip-law-daily/copyright-troll-design-basics-loses-infringement-suit-involving-suburban-residential-home-designs/138933/",
+   "why": "Wolters Kluwer IP Law Daily; live page redirects to a paywall, no Wayback capture"
+  },
+  {
+   "id": "7322089",
+   "url": "https://www.fierce-network.com/telecom/genband-prevails-8m-patent-case-against-metaswitch",
+   "why": "no Wayback capture"
+  },
+  {
+   "id": "7322089",
+   "url": "https://www.lightreading.com/mobile-core/court-confirms-metaswitch-infringed-genband-patents",
+   "why": "only capture (2024) is empty"
+  },
+  {
+   "id": "8007086",
+   "url": "https://www.wnj.com/updates/coa-dhhs-must-conduct-an-individualized-assessment-before-terminating-the-rights-of-a-cognitively-impaired-parent/",
+   "why": "only capture is empty"
+  },
+  {
+   "id": "10818694",
+   "url": "https://www.dorsey.com/newsresources/blogs/tmca/2021/07/cocacola-successfully-petitions-to-cancel-trademar",
+   "why": "no Wayback capture"
+  },
+  {
+   "id": "10817961",
+   "url": "https://news.bloomberglaw.com/ip-law/company-faked-evidence-in-bid-to-cancel-trademark-board-says",
+   "why": "no Wayback capture"
+  },
+  {
+   "id": "10856417",
+   "url": "https://www.finnegan.com/en/insights/blogs/incontestable/finding-a-lack-of-bona-fide-use-ttab-affirms-cancellation-of-everwise-credit-union-registration-under-the-lanham-acts-reexamination-procedure.html",
+   "why": "no Wayback capture"
+  },
+  {
+   "id": "10856417",
+   "url": "https://russellfirmip.com/?p=10433",
+   "why": "no Wayback capture"
+  },
+  {
+   "id": "10819236",
+   "url": "https://mondaq.com/unitedstates/trademark/1270388/trademark-law-alertegad-superman-meets-his-limit",
+   "why": "no Wayback capture"
+  },
+  {
+   "id": "9388653",
+   "url": "https://www.npr.org/2023/03/31/1167366543/fox-news-dominion-defamation-lawsuit-trial",
+   "why": "no capture at this address (used the HPPR copy of the same NPR story)"
+  },
+  {
+   "id": "10682573",
+   "url": "https://www.offitkurman.com/intellectual-property/intellectual-property-law-blog/d-c-district-judge-narrows-case-between-e-commerce-giants-temu-and-shein",
+   "why": "no Wayback capture"
+  },
+  {
+   "id": "7313303",
+   "url": "https://internetdefamationblog.com/?p=1081",
+   "why": "no Wayback capture"
+  },
+  {
+   "id": "7300556",
+   "url": "https://www.law360.com/articles/389258",
+   "why": "Law360 (paywalled) on the October 2012 spoliation order; no Wayback capture"
+  },
+  {
+   "id": "816100",
+   "url": "https://www.law360.com/articles/407406",
+   "why": "Law360 (paywalled) on the January 2013 sanctions ruling; no Wayback capture"
+  },
+  {
+   "id": "2797811",
+   "url": "https://mondaq.com/unitedstates/white-collar-crime-anti-corruption-fraud/398310/dc-district-court-employs-broad-reading-of-public-disclosure-bar",
+   "why": "Mondaq (May 2015) on the April 30, 2015 dismissal, which relied on archived webpages; no Wayback capture"
+  },
+  {
+   "id": "8722661",
+   "url": "https://www.wsgr.com/en/insights/bloomberg-and-charles-schwab-obtain-summary-judgment-of-noninfringement.html",
+   "why": "Wilson Sonsini item, not read (no capture; date not confirmed as this ruling)"
+  },
+  {
+   "id": "7305465",
+   "url": "https://valawyersweekly.com/?p=87149",
+   "why": "Virginia Lawyers Weekly (April 2014) on the Tharpe ruling; live page behind a script wall, no Wayback capture"
+  },
+  {
+   "id": "7322276",
+   "url": "https://www.lexislegalnews.com/mealeys/articles/1626920",
+   "why": "Mealey's (paywalled) on the September 30, 2016 denial of dismissal; no Wayback capture"
+  },
+  {
+   "id": "7325414",
+   "url": "https://www.lexislegalnews.com/mealeys/articles/1626435",
+   "why": "Mealey's (paywalled) reportedly on the April 20, 2017 summary judgment; not read, no Wayback capture"
+  },
+  {
+   "id": "10818694",
+   "url": "https://www.dorsey.com/the-tmca/coca-cola-successfully-petitions-to-cancel-trademark-registrations-based-on-misrepresentation-of-source",
+   "why": "Dorsey TMCA blog; no Wayback capture at either address"
+  },
+  {
+   "id": "10818694",
+   "url": "https://news.bloomberglaw.com/ip-law/coke-wins-claim-that-wholesale-distributor-copied-thums-up-mark",
+   "why": "Bloomberg Law (paywalled), June 29, 2021; no Wayback capture"
+  },
+  {
+   "id": "10629313",
+   "url": "https://nachi.org/homesafe.htm",
+   "why": "InterNACHI release on the March 2022 Mississippi Court of Appeals decision (address from search, not confirmed); no Wayback capture"
+  },
+  {
+   "id": "10819180",
+   "url": "https://www.thefashionlaw.com/?p=82493",
+   "why": "The Fashion Law on the Vans OLD SCHOOL cancellation; no Wayback capture"
+  },
+  {
+   "id": "10814965",
+   "url": "https://news.bloomberglaw.com/ip-law/monster-bid-to-block-trademark-survives-as-law-school-rebuffed",
+   "why": "Bloomberg Law (paywalled), Sept. 23, 2024; no Wayback capture"
+  },
+  {
+   "id": "10829450",
+   "url": "https://news.bloombergtax.com/daily-tax-report/texas-appeals-court-upholds-comptrollers-property-valuation-for-school-funding",
+   "why": "Bloomberg Tax (paywalled), March 31, 2026; no Wayback capture"
+  },
+  {
+   "id": "10829450",
+   "url": "https://news.bgov.com/daily-tax-report-state/texas-3",
+   "why": "Bloomberg Government (paywalled), March 27, 2026; no Wayback capture"
+  }
+ ],
+ "opinions": {
+  "10018601": {
+   "case": "State v. Ramseur",
+   "searched": true,
+   "links": [
+    {
+     "title": "NC Supreme Court: Racial Justice Act repeal cannot be applied retroactively",
+     "publication": "NC Newsline",
+     "url": "https://ncnewsline.com/2020/06/05/nc-supreme-court-racial-justice-act-repeal-cannot-be-applied-retroactively/",
+     "date": "2020-06-05",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on the North Carolina Supreme Court opinion in Andrew Darrin Ramseur's case on retroactive RJA repeal."
+    },
+    {
+     "title": "N.C. Supreme Court Preserves RJA, Ensures Closer Scrutiny For Death Penalty System",
+     "publication": "North Carolina Advocates for Justice",
+     "url": "https://www.ncaj.com/news/n-c-supreme-court-preserves-rja-ensures-closer-scrutiny-for-death-penalty-system",
+     "date": "2020-06-11",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Names State v. Ramseur, No. 388A10, decided June 5, and discusses its ex post facto holding."
+    },
+    {
+     "title": "Racial Justice Act’s repeal can’t be applied retroactively",
+     "publication": "North Carolina Lawyers Weekly",
+     "url": "https://nclawyersweekly.com/2020/06/15/racial-justice-acts-repeal-cant-be-applied-retroactively/",
+     "date": "2020-06-15",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the June 5, 2020 opinion by Justice Earls holding that applying the RJA repeal retroactively to Andrew Ramseur violated the ex post facto clauses."
+    },
+    {
+     "title": "North Carolina Supreme Court Finds the Repeal of Racial Justice Act Unconstitutional",
+     "publication": "ACLU (counsel)",
+     "url": "https://web.archive.org/web/20200624001334/https://www.aclu.org/press-releases/north-carolina-supreme-court-finds-repeal-racial-justice-act-unconstitutional",
+     "original_url": "https://www.aclu.org/press-releases/north-carolina-supreme-court-finds-repeal-racial-justice-act-unconstitutional",
+     "date": "2020-06-05",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Release on the order the North Carolina Supreme Court issued on June 5, 2020 in North Carolina v. Ramseur."
+    }
+   ]
+  },
+  "10020964": {
+   "case": "Motor Vehicle Admin v. Geppert",
+   "searched": true,
+   "links": [
+    {
+     "title": "Law Digest — Maryland Court of Appeals — Aug. 13, 2020",
+     "publication": "The Daily Record (Maryland)",
+     "url": "https://thedailyrecord.com/2020/08/12/law-digest-maryland-court-of-appeals-aug-13-2020/",
+     "date": "2020-08-12",
+     "type": "legal digest",
+     "discusses_wayback": false,
+     "evidence": "The digest leads with a full summary (bottom line, case, facts) of Motor Vehicle Administration v. Geppert, No. 61, Sept. Term 2019, filed July 27, 2020."
+    }
+   ]
+  },
+  "10038551": {
+   "case": "United States v. Kumar",
+   "searched": true,
+   "links": []
+  },
+  "10160868": {
+   "case": "State v. McCarthy",
+   "searched": true,
+   "links": [
+    {
+     "title": "Oregon Supreme Court Announces Abandonment of Per Se Exigency Rule in Automobile Exception and Holds Warrantless Seizure or Search Must Be Based on Actual Exigent Circumstances",
+     "publication": "Criminal Legal News",
+     "url": "https://www.criminallegalnews.org/news/2022/feb/15/oregon-supreme-court-announces-abandonment-se-exigency-rule-automobile-exception-and-holds-warrantless-seizure-or-search-must-be-based-actual-exigent-circumstances/",
+     "date": "2022-02-15",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Detailed account of Charles McCarthy's 2016 Salem truck search and the Oregon Supreme Court's overruling of State v. Brown's per se exigency rule."
+    },
+    {
+     "title": "State v. McCarthy",
+     "publication": "Willamette Law Online (Willamette University College of Law)",
+     "url": "https://wlo.willamette.edu/orsupreme/2021/12/state-v.-mccarthy.html",
+     "date": null,
+     "type": "academic",
+     "discusses_wayback": false,
+     "evidence": "Law-school case summary listing case S067608, filed 12-30-2021, and quoting the court's overruling of Brown."
+    },
+    {
+     "title": "OR: Exigency for automobile exception has to exist at the time of search; telephonic warrant preferred",
+     "publication": "FourthAmendment.com",
+     "url": "https://fourthamendment.com/?p=50989",
+     "date": null,
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Established Fourth Amendment blog post citing State v. McCarthy, 369 Or. 129 (Dec. 30, 2021), and summarizing the overruling of Brown."
+    }
+   ]
+  },
+  "10162299": {
+   "case": "An opinion was released in case 23-7061, Andrew Hanson v. DC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Gun Owners’ Challenge to D.C. Magazine Limit Fails on Appeal",
+     "publication": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/litigation/gun-owners-challenge-to-d-c-magazine-limit-fails-on-appeal",
+     "date": "2024-10-29",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article identifies the case as Hanson v. DC, D.C. Cir., No. 23-07061, 10/29/24, and reports the divided panel affirming denial of a preliminary injunction."
+    },
+    {
+     "title": "Federal Appeals Court Upholds DC Magazine Ban",
+     "publication": "The Reload",
+     "url": "https://thereload.com/federal-appeals-court-upholds-dc-magazine-ban/",
+     "date": "2024-10-30",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the per curiam D.C. Circuit opinion in Hanson v. District of Columbia that denied a preliminary injunction against D.C.'s magazine cap, and quotes the majority."
+    },
+    {
+     "title": "Victory for Gun Safety in the Courts: District of Columbia Circuit Court of Appeals Upholds Washington D.C.’s Life-Saving Law Restricting Large-Capacity Magazines",
+     "publication": "Everytown Law",
+     "url": "https://everytownlaw.org/press/victory-for-gun-safety-in-the-courts-district-of-columbia-circuit-court-of-appeals-upholds-washington-d-c-s-life-saving-law-restricting-large-capacity-magazines/",
+     "date": "2024-10-30",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Advocacy-group press statement dated October 30, 2024 about the D.C. Circuit's decision 'yesterday' in Hanson v. District of Columbia affirming denial of a preliminary injunction."
+    },
+    {
+     "title": "Divided D.C. Circuit Panel Refuses to Enjoin D.C. Magazine Cap",
+     "publication": "Reason (The Volokh Conspiracy)",
+     "url": "https://reason.com/volokh/2024/10/29/divided-d-c-circuit-panel-refuses-to-enjoin-d-c-magazine-cap/",
+     "date": "2024-11-01",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Jonathan Adler analyzes Tuesday's per curiam Hanson v. District of Columbia decision and Judge Walker's dissent on the ten-round magazine cap."
+    }
+   ]
+  },
+  "10272440": {
+   "case": "An opinion was released in case 23-7061, Andrew Hanson v. DC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Gun Owners’ Challenge to D.C. Magazine Limit Fails on Appeal",
+     "publication": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/litigation/gun-owners-challenge-to-d-c-magazine-limit-fails-on-appeal",
+     "date": "2024-10-29",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article identifies the case as Hanson v. DC, D.C. Cir., No. 23-07061, 10/29/24, and reports the divided panel affirming denial of a preliminary injunction."
+    },
+    {
+     "title": "Federal Appeals Court Upholds DC Magazine Ban",
+     "publication": "The Reload",
+     "url": "https://thereload.com/federal-appeals-court-upholds-dc-magazine-ban/",
+     "date": "2024-10-30",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the per curiam D.C. Circuit opinion in Hanson v. District of Columbia that denied a preliminary injunction against D.C.'s magazine cap, and quotes the majority."
+    },
+    {
+     "title": "Victory for Gun Safety in the Courts: District of Columbia Circuit Court of Appeals Upholds Washington D.C.’s Life-Saving Law Restricting Large-Capacity Magazines",
+     "publication": "Everytown Law",
+     "url": "https://everytownlaw.org/press/victory-for-gun-safety-in-the-courts-district-of-columbia-circuit-court-of-appeals-upholds-washington-d-c-s-life-saving-law-restricting-large-capacity-magazines/",
+     "date": "2024-10-30",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Advocacy-group press statement dated October 30, 2024 about the D.C. Circuit's decision 'yesterday' in Hanson v. District of Columbia affirming denial of a preliminary injunction."
+    },
+    {
+     "title": "Divided D.C. Circuit Panel Refuses to Enjoin D.C. Magazine Cap",
+     "publication": "Reason (The Volokh Conspiracy)",
+     "url": "https://reason.com/volokh/2024/10/29/divided-d-c-circuit-panel-refuses-to-enjoin-d-c-magazine-cap/",
+     "date": "2024-11-01",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Jonathan Adler analyzes Tuesday's per curiam Hanson v. District of Columbia decision and Judge Walker's dissent on the ten-round magazine cap."
+    }
+   ]
+  },
+  "10289474": {
+   "case": "In Re Pederzani Administrative Appeal (Dawna Pederzani, Appellant)",
+   "searched": true,
+   "links": [
+    {
+     "title": "Vermont Supreme Court rules in favor of Williston dog rescue",
+     "publication": "VTDigger",
+     "url": "https://vtdigger.org/2024/12/10/vermont-supreme-court-rules-in-favor-of-williston-dog-rescue/",
+     "date": "2024-12-10",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the Supreme Court reversing the environmental court's denial of Dawna Pederzani's permit for Vermont English Bulldog Rescue."
+    },
+    {
+     "title": "Williston Dog Rescue Gets a Reprieve From the Supreme Court",
+     "publication": "Seven Days",
+     "url": "https://www.sevendaysvt.com/news/williston-dog-rescue-gets-a-reprieve-from-the-supreme-court-42483077/",
+     "date": "2024-12-17",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Covers the early-December ruling that Williston zoning allows home kennels, in Pederzani's Vermont English Bulldog Rescue case."
+    }
+   ]
+  },
+  "10326236": {
+   "case": "Robert Holman v. Thomas Vilsack",
+   "searched": true,
+   "links": []
+  },
+  "10343155": {
+   "case": "Madison Lara v. Commissioner PA State Police",
+   "searched": true,
+   "links": [
+    {
+     "title": "Pennsylvania’s Petition for an En Banc Hearing in Gun Rights Case Denied",
+     "publication": "AmmoLand",
+     "url": "https://www.ammoland.com/2025/02/pennsylvanias-petition-for-an-en-banc-hearing-in-gun-rights-case-denied/",
+     "date": "2025-02-26",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the Third Circuit's February 26, 2025 order denying rehearing en banc in the Pennsylvania 18-to-20 emergency-carry case, quoting the order and noting Judge Krause's dissent."
+    },
+    {
+     "title": "Judges deny request to rehear challenge to rules on firearms",
+     "publication": "Altoona Mirror",
+     "url": "https://www.altoonamirror.com/news/local-news/2025/02/judges-deny-request-to-rehear-challenge-to-rules-on-firearms/",
+     "date": "2025-02-28",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports that the Third Circuit on Wednesday (February 26, 2025) denied the State Police commissioner's rehearing petition in the under-21 carry challenge."
+    },
+    {
+     "title": "Third Circuit Denies Rehearing En Banc in Case Recognizing Carry Rights of Young Adults",
+     "publication": "NRA-ILA",
+     "url": "https://nraila.org/articles/20250305/third-circuit-denies-rehearing-en-banc-in-case-recognizing-carry-rights-of-young-adults",
+     "date": "2025-03-05",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "States that on February 26 the Third Circuit denied rehearing en banc in Lara v. Paris (advocacy organization's post)."
+    },
+    {
+     "title": "FPC WIN: Third Circuit Again Strikes Down Pennsylvania Young Adult Carry Ban",
+     "publication": "Firearms Policy Coalition (plaintiff)",
+     "url": "https://web.archive.org/web/20250115192931/https://www.firearmspolicy.org/third-circuit-again-strikes-down-pennsylvania-young-adult-carry-ban",
+     "original_url": "https://www.firearmspolicy.org/third-circuit-again-strikes-down-pennsylvania-young-adult-carry-ban",
+     "date": "2025-01-15",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Plaintiff's release on the Third Circuit reaffirming Lara v. Paris on remand after Rahimi, striking down the ban on 18-to-20-year-olds carrying during a declared emergency."
+    }
+   ]
+  },
+  "10352234": {
+   "case": "In re Requests of an Opinion of the Justices",
+   "searched": true,
+   "links": [
+    {
+     "title": "Delaware Gov. Meyer wins fight with Senate Democrats over right to send own nominees for port board",
+     "publication": "WHYY",
+     "url": "https://whyy.org/articles/wilmington-port-delaware-meyer-court/",
+     "date": "2025-03-07",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report that the Delaware Supreme Court sided with Gov. Meyer on withdrawing Hall-Long's Diamond State Port Corporation nominations, the subject of the March 7, 2025 Opinion of the Justices."
+    },
+    {
+     "title": "Supreme Court sides with Delaware governor in port showdown",
+     "publication": "Spotlight Delaware",
+     "url": "https://spotlightdelaware.org/2025/03/10/supreme-court-backs-meyer-port-wilmington/",
+     "date": "2025-03-10",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports Friday's (March 7, 2025) Delaware Supreme Court opinion that Meyer may withdraw his predecessor's port board nominations."
+    }
+   ]
+  },
+  "10357622": {
+   "case": "Iron Bar Holdings v. Cape",
+   "searched": true,
+   "links": [
+    {
+     "title": "Tenth Circuit Affirms Public’s Right to Access Millions of Acres of Public Land",
+     "publication": "Earthjustice",
+     "url": "https://earthjustice.org/press/2025/tenth-circuit-affirms-publics-right-to-access-millions-of-acres-of-public-land",
+     "date": "2025-03-18",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Press release issued the day of the March 18, 2025 Tenth Circuit corner-crossing ruling."
+    },
+    {
+     "title": "Appeals court rules in favor of corner-crossing hunters",
+     "publication": "Western Livestock Journal",
+     "url": "https://www.wlj.net/appeals-court-rules-in-favor-of-corner-crossing-hunters",
+     "date": "2025-03-21",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article reports the 10th Circuit's ruling for the four hunters in the Elk Mountain corner-crossing case brought by Iron Bar."
+    },
+    {
+     "title": "Crossing into new times — 10th Circuit Court of Appeals ruling holds immense implications for recreationalists, landowners",
+     "publication": "Steamboat Pilot & Today",
+     "url": "https://www.steamboatpilot.com/news/crossing-into-new-times-10th-circuit-court-of-appeals-ruling-holds-immense-implications-for-recreationalists-landowners",
+     "date": "2025-03-28",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article names Iron Bar Holdings, LLC v. Cape and discusses the March 2025 10th Circuit corner-crossing decision."
+    },
+    {
+     "title": "Iron Bar Holdings, LLC v. Cape",
+     "publication": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Iron_Bar_Holdings,_LLC_v._Cape",
+     "date": "",
+     "type": "wikipedia",
+     "discusses_wayback": false,
+     "evidence": "Article on this case, citing 131 F.4th 1153 and describing the Tenth Circuit's unanimous affirmance."
+    },
+    {
+     "title": "10th Circuit Court Affirms District Court Decision in Corner-Crossing Case, Upholding Public Access Rights",
+     "publication": "Backcountry Hunters & Anglers (amicus)",
+     "url": "https://web.archive.org/web/20251216000342/https://www.backcountryhunters.org/media/reports/details/10th-circuit-court-affirms-district-court-decision-in-corner-crossing-case-upholding-public-access-rights",
+     "original_url": "https://www.backcountryhunters.org/media/reports/details/10th-circuit-court-affirms-district-court-decision-in-corner-crossing-case-upholding-public-access-rights",
+     "date": "2025-03-18",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Amicus's March 18, 2025 release on the Tenth Circuit affirming in Iron Bar Holdings v. Cape that the hunters could corner-cross."
+    }
+   ]
+  },
+  "10380532": {
+   "case": "Jewels Helping Hands v. Hansen",
+   "searched": true,
+   "links": [
+    {
+     "title": "Spokane's voter-approved homeless camping ban is not enforceable, State Supreme Court rules",
+     "publication": "KXLY",
+     "url": "https://www.kxly.com/news/spokanes-voter-approved-homeless-camping-ban-is-not-enforceable-state-supreme-court-rules/article_95fdd9bc-e44b-4a4f-9197-cf37aa2d62f1.html",
+     "date": "2025-04-17",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article reports the state Supreme Court ruling on Proposition 1 in the suit by Jewels Helping Hands and Ben Stuckart."
+    },
+    {
+     "title": "WA Supreme Court strikes down Spokane camping ban initiative",
+     "publication": "Cascade PBS",
+     "url": "https://www.cascadepbs.org/briefs/2025/04/wa-supreme-court-strikes-down-spokane-camping-ban-initiative",
+     "date": "2025-04-18",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article reports the April 17, 2025 decision in Jewels Helping Hands and Ben Stuckart v. Brian Hansen and links the opinion 1028148."
+    },
+    {
+     "title": "Mayor Brown Statement on Supreme Court's Proposition 1 Ruling",
+     "publication": "City of Spokane",
+     "url": "https://web.archive.org/web/20250417184049/https://my.spokanecity.org/news/releases/2025/04/17/mayor-brown-statement-on-supreme-courts-proposition-1-ruling/",
+     "original_url": "https://my.spokanecity.org/news/releases/2025/04/17/mayor-brown-statement-on-supreme-courts-proposition-1-ruling/",
+     "date": "2025-04-17",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Defendant city's statement on the Washington Supreme Court's ruling in Jewels Helping Hands and Ben Stuckart v. Brian Hansen and City of Spokane."
+    }
+   ]
+  },
+  "10599010": {
+   "case": "Ames v. Ohio Department of Youth Services",
+   "searched": true,
+   "links": [
+    {
+     "title": "Supreme Court makes it easier to claim 'reverse discrimination' in employment, in a case from Ohio",
+     "publication": "Associated Press (via FOX19)",
+     "url": "https://www.fox19.com/2025/06/05/supreme-court-makes-it-easier-claim-reverse-discrimination-employment-case-ohio/",
+     "date": "2025-06-05",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "AP report of the unanimous June 5, 2025 decision in Marlean Ames's appeal against the Ohio Department of Youth Services."
+    },
+    {
+     "title": "Supreme Court sides with straight Ohio woman who alleged 'reverse discrimination' by gay employer",
+     "publication": "Good Morning America (ABC News)",
+     "url": "https://www.goodmorningamerica.com/news/story/supreme-court-rules-favor-ohio-woman-revive-reverse-122303629",
+     "date": "2025-06-05",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports Justice Jackson's opinion for the Court reviving Marlean Ames's Title VII claim against the Ohio Department of Youth Services."
+    },
+    {
+     "title": "Ames v. Ohio Department of Youth Services: SCOTUS Simplifies Reverse Discrimination Claims",
+     "publication": "WilmerHale",
+     "url": "https://www.wilmerhale.com/en/insights/client-alerts/20250606-ames-v-ohio-department-of-youth-services-scotus-simplifies-reverse-discrimination-claims",
+     "date": "2025-06-06",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Client alert issued the day after the June 5, 2025 Ames decision explaining that the Court rejected the background-circumstances requirement."
+    },
+    {
+     "title": "U.S. Supreme Court Holds Majority-Group Plaintiffs Are Not Subject to a Heightened Evidentiary Standard Under Title VII",
+     "publication": "Proskauer Rose LLP (Law and the Workplace)",
+     "url": "https://www.proskauer.com/blog/us-supreme-court-holds-majority-group-plaintiffs-are-not-subject-to-a-heightened-evidentiary-standard-under-title-vii",
+     "date": "2025-06-13",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Analyzes the unanimous June 5, 2025 Jackson opinion in Ames, including Marlean Ames's facts and the Thomas concurrence."
+    },
+    {
+     "title": "Ames v. Ohio Department of Youth Services",
+     "publication": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ames_v._Ohio_Department_of_Youth_Services",
+     "date": "",
+     "type": "wikipedia",
+     "discusses_wayback": false,
+     "evidence": "Article on this decision: Supreme Court, decided June 5, 2025, No. 23-1039."
+    }
+   ]
+  },
+  "10618530": {
+   "case": "Cactus Water Services, LLC v. Cog Operating, LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Texas Supreme Court Affirms Mineral Estate Ownership of Produced Water in Landmark Ruling",
+     "publication": "Bracewell",
+     "url": "https://www.bracewell.com/resources/texas-supreme-court-affirms-mineral-estate-ownership-of-produced-water-in-landmark-ruling/",
+     "date": "2025-06-30",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Discusses the June 27, 2025 Texas Supreme Court opinion in Cactus Water Services v. COG Operating affirming the Eighth Court of Appeals."
+    },
+    {
+     "title": "Texas Supreme Court Rules Produced Water Belongs to Lessees",
+     "publication": "Liskow & Lewis",
+     "url": "https://perspectives.liskow.com/post/102lyzu/texas-supreme-court-rules-produced-water-belongs-to-lessees",
+     "date": "2025-07-14",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Analyzes Justice Devine's June 27, 2025 opinion in Cactus Water Services v. COG Operating holding produced water is oil-and-gas waste."
+    },
+    {
+     "title": "Texas Supreme Court Rules Produced Water Is Oil-and-Gas Waste, Further Disputes Foreshadowed",
+     "publication": "McGuireWoods",
+     "url": "https://www.mcguirewoods.com/client-resources/alerts/2025/7/texas-supreme-court-rules-produced-water-is-oil-and-gas-waste-further-disputes-foreshadowed/",
+     "date": "2025-07-29",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Alert on the Supreme Court of Texas opinion in Cactus Water Services v. COG Operating, No. 23-0676 (June 27, 2025)."
+    }
+   ]
+  },
+  "10660142": {
+   "case": "John Paul Mac Isaac v. Politico LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Delaware S. Ct. Rejects Defamation Claim Brought by Repair Shop Owner Who Provided Hunter Biden Laptop to Media",
+     "publication": "The Volokh Conspiracy (Reason)",
+     "url": "https://reason.com/volokh/2025/08/26/delaware-s-ct-rejects-defamation-claim-brought-by-repair-shop-owner-who-provided-hunter-biden-laptop-to-media/",
+     "date": "2025-08-26",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Eugene Volokh excerpts 'yesterday's' Delaware Supreme Court decision in Mac Isaac v. Politico LLC by Justice Traynor, including the analysis of Politico's headline."
+    }
+   ]
+  },
+  "10662622": {
+   "case": "People v. Aguirre",
+   "searched": true,
+   "links": [
+    {
+     "title": "Changes to Admissibility of Rap Lyrics Are Not Retroactive",
+     "publication": "Metropolitan News-Enterprise",
+     "url": "http://www.metnews.com/articles/2025/creativeexpressions_082925.htm",
+     "date": "2025-08-29",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Next-day report that the California Supreme Court reversed Jason Aguirre's 2009 death verdict because the only special circumstance rested on the former gang statute, and held Evidence Code § 352.2 not retroactive."
+    },
+    {
+     "title": "They were convicted of gang crimes. New California Supreme Court rulings trim their sentences",
+     "publication": "CalMatters",
+     "url": "https://calmatters.org/justice/2025/09/gang-enhancements-three-strikes/",
+     "date": "2025-09-02",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the 5-2 Thursday ruling upholding Jason Aguirre's murder and attempted murder convictions but overturning his death sentence and remanding to Orange County."
+    },
+    {
+     "title": "California Supreme Court Overturns Death Sentence in Orange County Gang Case",
+     "publication": "Davis Vanguard",
+     "url": "https://web.archive.org/web/20250904151032/https://davisvanguard.org/2025/09/aguirre-death-sentence-overturned/",
+     "original_url": "https://davisvanguard.org/2025/09/aguirre-death-sentence-overturned/",
+     "date": "2025-09",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the California Supreme Court's August 28 reversal of Jason Alejandro Aguirre's death sentence under the amended gang statute."
+    }
+   ]
+  },
+  "10769628": {
+   "case": "State of Wyoming; Mark Gordon, Governor of Wyoming; Bridget Hill, Attorney General for the State of Wyoming v. Danielle Johnson; Kathleen Dow; Giovannina Anthony, M.D.; Rene R. Hinkle, M.D.; Chelsea's Fund; and Circle of Hope Healthcare D/B/A Wellspring Health Access",
+   "searched": true,
+   "links": [
+    {
+     "title": "Wyoming Supreme Court strikes down abortion bans, keeps procedure legal statewide",
+     "publication": "KUTV (Associated Press)",
+     "url": "https://kutv.com/news/local/wyoming-supreme-court-strikes-down-abortion-bans-keeps-procedure-legal-statewide",
+     "date": "2026-01-06",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "AP report dated Jan. 6, 2026 on the Wyoming Supreme Court striking down the two abortion laws challenged by Wellspring Health Access and others."
+    },
+    {
+     "title": "Wyo Supreme Court rules 2023 abortion bans unconstitutional",
+     "publication": "Buckrail",
+     "url": "https://buckrail.com/wyo-supreme-court-rules-2023-abortion-bans-unconstitutional/",
+     "date": "2026-01-06",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on the Tuesday decision in the Johnson v. Wyoming case holding both bans unconstitutional."
+    },
+    {
+     "title": "Abortion Pill Ban Meets Its Constitutional Doom In Wyoming",
+     "publication": "Above the Law",
+     "url": "https://abovethelaw.com/2026/01/abortion-pill-ban-meets-its-constitutional-doom-in-wyoming/",
+     "date": "2026-01-07",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Quotes Chief Justice Boomgaarden's majority in State of Wyoming v. Johnson the day after the ruling."
+    }
+   ]
+  },
+  "10776847": {
+   "case": "Ames v. Ohio Department of Youth Services",
+   "searched": true,
+   "links": [
+    {
+     "title": "Supreme Court makes it easier to claim 'reverse discrimination' in employment, in a case from Ohio",
+     "publication": "Associated Press (via FOX19)",
+     "url": "https://www.fox19.com/2025/06/05/supreme-court-makes-it-easier-claim-reverse-discrimination-employment-case-ohio/",
+     "date": "2025-06-05",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "AP report of the unanimous June 5, 2025 decision in Marlean Ames's appeal against the Ohio Department of Youth Services."
+    },
+    {
+     "title": "Supreme Court sides with straight Ohio woman who alleged 'reverse discrimination' by gay employer",
+     "publication": "Good Morning America (ABC News)",
+     "url": "https://www.goodmorningamerica.com/news/story/supreme-court-rules-favor-ohio-woman-revive-reverse-122303629",
+     "date": "2025-06-05",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports Justice Jackson's opinion for the Court reviving Marlean Ames's Title VII claim against the Ohio Department of Youth Services."
+    },
+    {
+     "title": "Ames v. Ohio Department of Youth Services: SCOTUS Simplifies Reverse Discrimination Claims",
+     "publication": "WilmerHale",
+     "url": "https://www.wilmerhale.com/en/insights/client-alerts/20250606-ames-v-ohio-department-of-youth-services-scotus-simplifies-reverse-discrimination-claims",
+     "date": "2025-06-06",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Client alert issued the day after the June 5, 2025 Ames decision explaining that the Court rejected the background-circumstances requirement."
+    },
+    {
+     "title": "U.S. Supreme Court Holds Majority-Group Plaintiffs Are Not Subject to a Heightened Evidentiary Standard Under Title VII",
+     "publication": "Proskauer Rose LLP (Law and the Workplace)",
+     "url": "https://www.proskauer.com/blog/us-supreme-court-holds-majority-group-plaintiffs-are-not-subject-to-a-heightened-evidentiary-standard-under-title-vii",
+     "date": "2025-06-13",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Analyzes the unanimous June 5, 2025 Jackson opinion in Ames, including Marlean Ames's facts and the Thomas concurrence."
+    },
+    {
+     "title": "Ames v. Ohio Department of Youth Services",
+     "publication": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ames_v._Ohio_Department_of_Youth_Services",
+     "date": "",
+     "type": "wikipedia",
+     "discusses_wayback": false,
+     "evidence": "Article on this decision: Supreme Court, decided June 5, 2025, No. 23-1039."
+    }
+   ]
+  },
+  "10827843": {
+   "case": "Holland v. Elevance Health, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Elevance Health Skirts Enrollee Attempt to Force GLP-1 Coverage",
+     "publication": "Bloomberg Law",
+     "url": "https://news.bgov.com/us-law-week/elevance-health-skirts-enrollee-attempt-to-force-glp-1-coverage",
+     "date": "2026-03-27",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports Judge Montecalvo's First Circuit opinion affirming dismissal of Rebecca Holland's ACA disability-discrimination claim against Elevance; only the opening paragraphs are readable without a subscription."
+    }
+   ]
+  },
+  "10831958": {
+   "case": "Hoke Cnty. Bd. of Educ. v. State",
+   "searched": true,
+   "links": [
+    {
+     "title": "NC Supreme Court issues Leandro decision",
+     "publication": "EdNC",
+     "url": "https://www.ednc.org/?p=282524",
+     "date": "2026-04-02",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day account of Chief Justice Newby's majority opinion ending the Leandro (Hoke County) case on subject-matter-jurisdiction grounds."
+    },
+    {
+     "title": "N.C. Supreme Court tosses decades-old school funding lawsuit",
+     "publication": "Spectrum News",
+     "url": "https://spectrumlocalnews.com/nc/triangle-sandhills/news/2026/04/02/nc-court-leandro-schools-lawsuit",
+     "date": "2026-04-02",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report that the North Carolina Supreme Court threw out the 1994 Leandro school-funding case, with reactions from legislative leaders and Gov. Stein."
+    },
+    {
+     "title": "The Saga Finale: Understanding the Newest Leandro Case",
+     "publication": "Wake Forest Law Review",
+     "url": "https://www.wakeforestlawreview.com/2026/04/north-carolina-leandro-case-2026-supreme-court-decision/",
+     "date": "2026-04-12",
+     "type": "academic",
+     "discusses_wayback": false,
+     "evidence": "Law review blog analysis expressly about the April 2, 2026 North Carolina Supreme Court opinion dismissing the Leandro litigation."
+    },
+    {
+     "title": "Governor Stein Responds to NC Supreme Court’s Leandro Decision",
+     "publication": "Office of Governor Josh Stein",
+     "url": "https://web.archive.org/web/20260402233351/https://governor.nc.gov/news/press-releases/2026/04/02/governor-stein-responds-nc-supreme-courts-leandro-decision",
+     "original_url": "https://governor.nc.gov/news/press-releases/2026/04/02/governor-stein-responds-nc-supreme-courts-leandro-decision",
+     "date": "2026-04-02",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Governor's statement on the North Carolina Supreme Court dismissing the Leandro litigation that day, April 2, 2026."
+    }
+   ]
+  },
+  "10873680": {
+   "case": "McLellan v. Brown",
+   "searched": true,
+   "links": []
+  },
+  "10936196": {
+   "case": "Karen Cornish-Adebiyi v. Caesars Entertainment Inc",
+   "searched": true,
+   "links": [
+    {
+     "title": "Leaving Las Vegas: Third Circuit Breaks From Ninth Circuit Ruling on Algorithmic Pricing Claims",
+     "publication": "Arnold & Porter",
+     "url": "https://www.arnoldporter.com/en/perspectives/advisories/2026/08/leaving-las-vegas-third-circuit-breaks-from-ninth-circuit-ruling-on-algorithmic-pricing-claims",
+     "date": "2026-08-03",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Advisory analyzing the July 29, 2026 Cornish-Adebiyi decision and contrasting it with the Ninth Circuit's Gibson ruling."
+    },
+    {
+     "title": "Third Circuit Reinstates Algorithmic Pricing Antitrust Lawsuit: Cornish-Adebiyi v. Caesars Entertainment, Inc.",
+     "publication": "Covington & Burling LLP",
+     "url": "https://www.cov.com/en/news-and-insights/insights/2026/08/third-circuit-reinstates-algorithmic-pricing-antitrust-lawsuit-cornish-adebiyi-v-caesars-entertainment-inc",
+     "date": "2026-08-11",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Client alert about the Third Circuit's July 29, 2026 reversal in Cornish-Adebiyi v. Caesars, No. 24-3006, concerning Cendyn's Rainmaker software."
+    },
+    {
+     "title": "Third Circuit permits algorithmic pricing case against Atlantic City hotels to proceed, reaching opposite conclusion from the Ninth Circuit",
+     "publication": "A&O Shearman",
+     "url": "https://www.aoshearman.com/en/insights/third-circuit-permits-algorithmic-pricing-case-against-atlantic-city-hotels",
+     "date": "2026-08-11",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Discusses the Third Circuit's July 29, 2026 reversal of the District of New Jersey's dismissal in Cornish-Adebiyi v. Caesars Entertainment."
+    },
+    {
+     "title": "Economic Liberties: Ruling on Atlantic City Casino Pricing Algorithm is a Warning Shot Against Market-Rigging Tech",
+     "publication": "American Economic Liberties Project",
+     "url": "https://web.archive.org/web/20260812205449/https://www.economicliberties.us/press-release/economic-liberties-ruling-on-atlantic-city-casino-pricing-algorithm-is-a-warning-shot-against-market-rigging-tech/",
+     "original_url": "https://www.economicliberties.us/press-release/economic-liberties-ruling-on-atlantic-city-casino-pricing-algorithm-is-a-warning-shot-against-market-rigging-tech/",
+     "date": "2026-07-29",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Advocacy group's release on the Third Circuit reviving the algorithmic pricing suit against the Atlantic City casino-hotels and Cendyn, July 29, 2026."
+    }
+   ]
+  },
+  "1388776": {
+   "case": "Santos Ex Rel. Beato v. United States",
+   "searched": true,
+   "links": []
+  },
+  "1589494": {
+   "case": "Covenant Health & Rehabilitation of Picayune, LP v. Estate of Moulds Ex Rel. Braddock",
+   "searched": true,
+   "links": []
+  },
+  "2066513": {
+   "case": "Kerrigan v. Commissioner of Public Health",
+   "searched": true,
+   "links": [
+    {
+     "title": "Connecticut Supreme Court Legalizes Gay Marriage",
+     "publication": "The Advocate",
+     "url": "https://advocate.com/news/2008/10/11/connecticut-supreme-court-legalizes-gay-marriage",
+     "date": "2008-10-11",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article reports the court's 4-3 Oct. 2008 decision for the eight plaintiff couples in Kerrigan and Mock."
+    },
+    {
+     "title": "Connecticut high court approves gay marriage",
+     "publication": "Baptist News Global",
+     "url": "https://baptistnews.com/article/connecticuthighcourtapprovesgaymarriage/",
+     "date": "2008-10-16",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article covers the Connecticut Supreme Court's ruling in the Kerrigan case filed in 2004 by eight same-sex couples."
+    },
+    {
+     "title": "Connecticut Supreme Court Rules on Gay Marriage",
+     "publication": "NJ Family Law Blog (Fox Rothschild)",
+     "url": "https://njfamilylaw.foxrothschild.com/2008/10/articles/civil-unions-and-domestic-part/connecticut-supreme-court-rules-on-gay-marriage/",
+     "date": "2008-10-16",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Post discusses Justice Palmer's majority opinion in Kerrigan v. Commissioner of Public Health, decided Oct. 10, 2008."
+    },
+    {
+     "title": "Kerrigan v. Commissioner of Public Health",
+     "publication": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kerrigan_v._Commissioner_of_Public_Health",
+     "date": "",
+     "type": "wikipedia",
+     "discusses_wayback": false,
+     "evidence": "Article on this decision: Connecticut Supreme Court, October 10, 2008, 289 Conn. 135, 957 A.2d 407."
+    }
+   ]
+  },
+  "2481192": {
+   "case": "Guzman v. Commonwealth",
+   "searched": true,
+   "links": []
+  },
+  "2630496": {
+   "case": "McKee v. AT & T CORP.",
+   "searched": true,
+   "links": [
+    {
+     "title": "A&T deal “unconscionable”",
+     "publication": "Ridenbaugh Press",
+     "url": "https://www.ridenbaugh.com/index.php/2008/08/28/at-deal-unconscionable/",
+     "date": "2008-08-28",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Same-day post quoting the Washington Supreme Court's decision in Michael McKee v. AT&T Corporation on the Consumer Services Agreement."
+    },
+    {
+     "title": "Romanucci & Blandin salutes Public Justice for its major victory against AT&T",
+     "publication": "Romanucci & Blandin",
+     "url": "https://www.rblaw.net/blog/romanucci-blandin-salutes-public-justice-foundation-for-its-major-victory-against-att",
+     "date": "2008-09-02",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Firm post on McKee v. AT&T in the Washington Supreme Court, describing the rejected class-action ban and secrecy provision."
+    }
+   ]
+  },
+  "2654309": {
+   "case": "Ennabe v. Manosa",
+   "searched": true,
+   "links": [
+    {
+     "title": "Party Hosts (and Their Insurers) Beware - An Entry Fee to Cover Costs May Expose You to Liability",
+     "publication": "The Appellate Strategist",
+     "url": "https://www.appellatestrategist.com/?p=1371",
+     "date": "2014-03-21",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Discusses the California Supreme Court's reversal in Ennabe v. Manosa holding that an entrance fee entitling guests to alcohol is a sale, defeating social host immunity."
+    },
+    {
+     "title": "Diamond Bar underage party lawsuit continues through court system",
+     "publication": "Dolan Law Firm",
+     "url": "https://www.dolanlawfirm.com/blog/2014/05/28/diamond-bar-underage-party-lawsuit-219371",
+     "date": "2014-05-28",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Firm blog describes the Ennabe family's suit over Jessica Manosa's party and the California Supreme Court's spring 2014 ruling that a cover charge counts as a sale."
+    }
+   ]
+  },
+  "2809704": {
+   "case": "Hranicka v. Chesapeake Surgical, Ltd.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Maryland: Electronic Submission of Claim Does Not Toll Statute of Limitations",
+     "publication": "WorkComp Writer",
+     "url": "https://workcompwriter.com/2015/06/23/maryland-electronic-submission-of-claim-does-not-toll-statute-of-limitations/",
+     "date": "2015-06-23",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Case comment on Hranicka v. Chesapeake Surgical, 2015 Md. LEXIS 413 (June 18, 2015), matching the citation and date."
+    }
+   ]
+  },
+  "2810796": {
+   "case": "Hranicka v. Chesapeake Surgical",
+   "searched": true,
+   "links": [
+    {
+     "title": "Maryland: Electronic Submission of Claim Does Not Toll Statute of Limitations",
+     "publication": "WorkComp Writer",
+     "url": "https://workcompwriter.com/2015/06/23/maryland-electronic-submission-of-claim-does-not-toll-statute-of-limitations/",
+     "date": "2015-06-23",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Case comment on Hranicka v. Chesapeake Surgical, Ltd. (Md. June 18, 2015) on electronic submission not constituting filing."
+    }
+   ]
+  },
+  "3046701": {
+   "case": "Santos v. United States",
+   "searched": true,
+   "links": []
+  },
+  "3218791": {
+   "case": "Kelli Jo Griffin v. Paul Pate, in His Official Capacities as the Secretary of State of Iowa, and Denise Fraise, in Her Official Capacities as the County Auditor of Lee County, Iowa",
+   "searched": true,
+   "links": [
+    {
+     "title": "Iowa's Felon Voting Ban Remains Intact",
+     "publication": "Iowa Public Radio",
+     "url": "https://www.iowapublicradio.org/post/iowas-felon-voting-ban-remains-intact-0",
+     "date": "2016-06-30",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on the Iowa Supreme Court's 4-3 ruling in Griffin v. Pate, quoting Kelli Griffin's lawyer."
+    },
+    {
+     "title": "Iowa high court upholds felony voting ban. Why is that unusual?",
+     "publication": "Christian Science Monitor",
+     "url": "https://m.csmonitor.com/USA/2016/0630/Iowa-high-court-upholds-felony-voting-ban.-Why-is-that-unusual",
+     "date": "2016-06-30",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Covers the June 30, 2016 Iowa Supreme Court decision in the ACLU's case for Kelli Jo Griffin on the infamous-crimes clause."
+    },
+    {
+     "title": "Divided Iowa Supreme Court upholds felon voting ban; key points and political reaction",
+     "publication": "Bleeding Heartland",
+     "url": "https://www.bleedingheartland.com/?p=19240",
+     "date": "2016-06-30",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Post analyzes Chief Justice Cady's majority and the three dissents in Griffin v. Pate."
+    }
+   ]
+  },
+  "4348546": {
+   "case": "National Security Counselors v. United States Department of Justice",
+   "searched": true,
+   "links": [
+    {
+     "title": "Court opinion issued February 14, 2017",
+     "publication": "FOIA Advisor",
+     "url": "https://www.foiaadvisor.com/foia-blog/2017/2/14/court-opinion-issued-february-14-2017",
+     "date": "2017-02-15",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Blog post summarizes the D.C. Circuit's Nat'l Sec. Counselors v. DOJ opinion of February 14, 2017, covering the FBI CD-fee policy and the denied NSC fee waiver, matching this decision."
+    }
+   ]
+  },
+  "4370938": {
+   "case": "United States v. Anthony Ross",
+   "searched": true,
+   "links": [
+    {
+     "title": "D.C. Circuit Review - Reviewed: Prill!",
+     "publication": "Yale Journal on Regulation (Notice & Comment)",
+     "url": "https://www.yalejreg.com/nc/d-c-circuit-review-reviewed-prill/",
+     "date": "2017-02-24",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Same-day review leading with United States v. Ross: Judge Williams, joined by Judge Pillard, held SORNA does not reach pre-enactment offenders; quotes Judge Millett's dissent."
+    }
+   ]
+  },
+  "4403030": {
+   "case": "Tina Haskenhoff v. Homeland Energy Solutions, LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "A splintered Iowa Supreme Court reverses $1.4 million employment judgment",
+     "publication": "Nyemaster Goode On Brief (iowaappeals.com)",
+     "url": "https://iowaappeals.com/rox-laird/a-splintered-iowa-supreme-court-reverses-1-4-million-employment-judgment/",
+     "date": "2017-06-29",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Analyzes the Iowa Supreme Court's reversal of Tina Haskenhoff's verdict against Homeland Energy Solutions, published days after the June 23, 2017 decision."
+    }
+   ]
+  },
+  "4403032": {
+   "case": "State of Iowa v. Eddie Tipton",
+   "searched": true,
+   "links": [
+    {
+     "title": "Supreme Court’s lottery ruling a lesson for Iowa law enforcement",
+     "publication": "Nyemaster Goode On Brief (iowaappeals.com)",
+     "url": "https://iowaappeals.com/rox-laird/supreme-courts-lottery-ruling-a-lesson-for-iowa-law-enforcement/",
+     "date": "2017-06-23",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Same-day analysis of the Iowa Supreme Court throwing out Eddie Tipton's 2015 conviction on statute-of-limitations grounds."
+    },
+    {
+     "title": "Court says Iowa lottery rigging investigation took too long",
+     "publication": "Associated Press (via KSL.com)",
+     "url": "https://www.ksl.com/article/44754380/court-says-iowa-lottery-rigging-investigation-took-too-long",
+     "date": "2017-06-23",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day AP report by Ryan J. Foley that the Iowa Supreme Court overturned Eddie Tipton's conviction over the rigged $16.5 million jackpot because the statute of limitations had expired."
+    }
+   ]
+  },
+  "4418218": {
+   "case": "Munn v. Hotchkiss School",
+   "searched": true,
+   "links": [
+    {
+     "title": "Conn. Court Supports $41.7M in Damages to Student Disabled by Tick Bite on School Trip",
+     "publication": "Insurance Journal",
+     "url": "https://amp.insurancejournal.com/news/east/2017/08/22/462037.htm",
+     "date": "2017-08-22",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article covers the Connecticut Supreme Court's August 2017 answer to the certified questions in Cara Munn's suit against Hotchkiss."
+    },
+    {
+     "title": "Connecticut Supreme Court Issues Decision in Munn v. Hotchkiss",
+     "publication": "Shipman & Goodwin School Law blog",
+     "url": "https://www.ctschoollaw.com/2017/08/connecticut-supreme-court-issues-decision-in-munn-v-hotchkiss/",
+     "date": "2017-08-14",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Julie C. Fay's post on the Connecticut Supreme Court's decision in Munn v. Hotchkiss on a school's duty to warn of insect-borne disease on a trip abroad."
+    }
+   ]
+  },
+  "4432102": {
+   "case": "Amgen Inc. v. Sanofi, Aventisub LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Sanofi, Regeneron Win New Trial in PCSK9 Patent Dispute",
+     "publication": "AJMC",
+     "url": "https://www.ajmc.com/view/sanofi-regeneron-win-new-trial-in-pcsk9-patent-dispute",
+     "date": "2017-10-05",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report that the Federal Circuit sent the Amgen-Sanofi/Regeneron Praluent patent case back for a new trial and threw out the sales ban."
+    },
+    {
+     "title": "US court throws out Praluent sales ban",
+     "publication": "PharmaTimes",
+     "url": "https://pharmatimes.com/?p=61512",
+     "date": "2017-10-06",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the Federal Circuit's ruling vacating the Praluent injunction and ordering a new trial in Amgen's suit against Sanofi and Regeneron, published the day after the October 5, 2017 decision."
+    },
+    {
+     "title": "Federal Circuit Questions Written Description For Antibody Claims",
+     "publication": "Foley & Lardner",
+     "url": "https://www.foley.com/?p=50906",
+     "date": "2017-10-10",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Names the October 5, 2017 Federal Circuit decision in Amgen Inc. v. Sanofi and analyzes its written-description holding on the '165 and '741 PCSK9 antibody patents."
+    },
+    {
+     "title": "Appellate Court Orders a New Trial and Vacates Permanent Injunction in Ongoing Patent Case Regarding Praluent® (alirocumab)",
+     "publication": "Regeneron and Sanofi (defendants)",
+     "url": "https://web.archive.org/web/20250520021305/https://investor.regeneron.com/news-releases/news-release-details/appellate-court-orders-new-trial-and-vacates-permanent",
+     "original_url": "https://investor.regeneron.com/news-releases/news-release-details/appellate-court-orders-new-trial-and-vacates-permanent",
+     "date": "2017-10-05",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Defendants' release on the Federal Circuit's October 5, 2017 decision in Amgen v. Sanofi ordering a new trial and vacating the injunction."
+    }
+   ]
+  },
+  "4436013": {
+   "case": "Brian James Maxwell v. Iowa Department of Public Safety",
+   "searched": true,
+   "links": [
+    {
+     "title": "IA: Iowa’s High Court Rules That Despite Appeals, Sex Offenders Must Register",
+     "publication": "ACSOL (Alliance for Constitutional Sex Offense Laws)",
+     "url": "https://all4consolaws.org/2017/10/ia-iowas-high-court-rules-that-despite-appeals-sex-offenders-must-register/",
+     "date": "2017-10-22",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Reposted excerpt of Iowa Public Radio's report on the Iowa Supreme Court's ruling in Brian James Maxwell's case requiring registration during a direct appeal; the original IPR page now returns not-found."
+    }
+   ]
+  },
+  "4471907": {
+   "case": "Brian James Maxwell v. Iowa Department of Public Safety",
+   "searched": true,
+   "links": [
+    {
+     "title": "IA: Iowa’s High Court Rules That Despite Appeals, Sex Offenders Must Register",
+     "publication": "ACSOL (Alliance for Constitutional Sex Offense Laws)",
+     "url": "https://all4consolaws.org/2017/10/ia-iowas-high-court-rules-that-despite-appeals-sex-offenders-must-register/",
+     "date": "2017-10-22",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Reposted excerpt of Iowa Public Radio's report on the Iowa Supreme Court's ruling in Brian James Maxwell's case requiring registration during a direct appeal; the original IPR page now returns not-found."
+    }
+   ]
+  },
+  "4471917": {
+   "case": "Amended September 5, 2017 State of Iowa v. Eddie Tipton",
+   "searched": true,
+   "links": [
+    {
+     "title": "Supreme Court’s lottery ruling a lesson for Iowa law enforcement",
+     "publication": "Nyemaster Goode On Brief (iowaappeals.com)",
+     "url": "https://iowaappeals.com/rox-laird/supreme-courts-lottery-ruling-a-lesson-for-iowa-law-enforcement/",
+     "date": "2017-06-23",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Same-day analysis of the Iowa Supreme Court throwing out Eddie Tipton's 2015 conviction on statute-of-limitations grounds."
+    },
+    {
+     "title": "Court says Iowa lottery rigging investigation took too long",
+     "publication": "Associated Press (via KSL.com)",
+     "url": "https://www.ksl.com/article/44754380/court-says-iowa-lottery-rigging-investigation-took-too-long",
+     "date": "2017-06-23",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day AP report by Ryan J. Foley that the Iowa Supreme Court overturned Eddie Tipton's conviction over the rigged $16.5 million jackpot because the statute of limitations had expired."
+    }
+   ]
+  },
+  "4471920": {
+   "case": "Amended August 25, 2017 Tina Haskenhoff v. Homeland Energy Solutions, LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "A splintered Iowa Supreme Court reverses $1.4 million employment judgment",
+     "publication": "Nyemaster Goode On Brief (Iowa appellate blog)",
+     "url": "https://iowaappeals.com/rox-laird/a-splintered-iowa-supreme-court-reverses-1-4-million-employment-judgment/",
+     "date": "2017-06-29",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Covers the Iowa Supreme Court's June 23, 2017 reversal of Tina Haskenhoff's $1.4 million verdict against Homeland Energy Solutions; the record here is the August 25, 2017 amended version of that opinion."
+    }
+   ]
+  },
+  "4472002": {
+   "case": "Amended October 25, 2016 Kelli Jo Griffin v. Paul Pate, in His Official Capacities as the Secretary of State of Iowa, and Denise Fraise, in Her Official Capacities as the County Auditor of Lee County, Iowa",
+   "searched": true,
+   "links": [
+    {
+     "title": "Iowa high court upholds felony voting ban. Why is that unusual?",
+     "publication": "Christian Science Monitor",
+     "url": "https://m.csmonitor.com/USA/2016/0630/Iowa-high-court-upholds-felony-voting-ban.-Why-is-that-unusual",
+     "date": "2016-06-30",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article reports the Iowa Supreme Court's June 30, 2016 ruling in the ACLU's case for Kelli Jo Griffin on the infamous-crimes clause."
+    },
+    {
+     "title": "Divided Iowa Supreme Court upholds felon voting ban; key points and political reaction",
+     "publication": "Bleeding Heartland",
+     "url": "https://www.bleedingheartland.com/?p=19240",
+     "date": "2016-06-30",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Post analyzes Chief Justice Cady's majority and the three dissents in Griffin v. Pate."
+    },
+    {
+     "title": "Iowa Supreme Court Upholds Automatic Disenfranchisement for all Felony Convictions",
+     "publication": "Prison Legal News",
+     "url": "https://prisonlegalnews.org/news/2017/aug/30/iowa-supreme-court-upholds-automatic-disenfranchisement-all-felony-convictions",
+     "date": "2017-08-30",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article describes the June 30, 2016 Iowa Supreme Court opinion on Griffin's challenge after her perjury acquittal."
+    }
+   ]
+  },
+  "4480399": {
+   "case": "John Turner v. United States",
+   "searched": true,
+   "links": [
+    {
+     "title": "Does the Sixth Amendment Right to Counsel Apply Prior to Indictment?",
+     "publication": "The Volokh Conspiracy (Reason)",
+     "url": "https://reason.com/volokh/2018/03/24/does-the-sixth-amendment-right-to-counse/",
+     "date": "2018-03-24",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Written the day after the en banc Sixth Circuit's 12-4 ruling in Turner v. United States and quotes Judge Batchelder's majority opinion declining to extend the right to pre-indictment plea talks."
+    },
+    {
+     "title": "Plea First, Indict Later",
+     "publication": "Simple Justice",
+     "url": "https://blog.simplejustice.us/2018/03/26/plea-first-indict-later/",
+     "date": "2018-03-26",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Discusses the en banc Sixth Circuit Turner decision on pre-indictment plea offers, quoting the majority and Judge Bush's concurrence."
+    }
+   ]
+  },
+  "4482953": {
+   "case": "People v. Buza",
+   "searched": true,
+   "links": [
+    {
+     "title": "California Supreme Court Upholds the State's Problematic Arrestee DNA Collection Law",
+     "publication": "Electronic Frontier Foundation",
+     "url": "https://www.eff.org/deeplinks/2018/04/california-supreme-court-upholds-arrestee-dna-collection-law",
+     "date": "2018-04-02",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Same-day EFF post on the California Supreme Court's decision in People v. Buza upholding arrestee DNA collection."
+    },
+    {
+     "title": "California's Controversial DNA Collection Law Upheld in Court",
+     "publication": "Governing",
+     "url": "https://www.governing.com/topics/public-justice-safety/tns-california-dna-supreme-court.html",
+     "date": "2018-04-03",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Wire report quoting Justice Kruger's majority and Justice Cuellar's dissent in the case of Mark Buza's refusal to give a DNA sample."
+    },
+    {
+     "title": "California Supreme Court: authorities may collect DNA of suspected felons in custody",
+     "publication": "JURIST",
+     "url": "https://www.jurist.org/news/2018/04/california-supreme-court-authorities-may-collect-dna-of-suspected-felons-in-custody/",
+     "date": "2018-04-03",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the California Supreme Court's ruling on Mark Buza's challenge to the DNA Act, the day after the April 2, 2018 decision."
+    }
+   ]
+  },
+  "4483241": {
+   "case": "Saunders v. Wilkie",
+   "searched": true,
+   "links": [
+    {
+     "title": "Federal Circuit Rules Pain Considered Disability for Veterans",
+     "publication": "CCK Law",
+     "url": "https://cck-law.com/blog/federal-circuit-court-rules-pain-considered-disability-for-veterans/",
+     "date": "2018-04-11",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Veterans-law firm post explaining that the Federal Circuit in Saunders v. Wilkie reversed the CAVC and held pain can be a disability, overturning Sanchez-Benitez precedent."
+    },
+    {
+     "title": "Veteran Lawyers Got Desired ‘Undiagnosed Pain’ Case to Win on Appeal",
+     "publication": "MOAA (Military Officers Association of America)",
+     "url": "https://www.moaa.org/content/publications-and-media/news-articles/2018-military-update/veteran-lawyers-got-desired-undiagnosed-pain-case-to-win-on-appeal/",
+     "date": "2018-04-12",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Tom Philpott column reporting the Federal Circuit's April 3, 2018 ruling in Saunders v. Wilkie for Army veteran Melba Saunders on bilateral knee pain without a diagnosis."
+    },
+    {
+     "title": "Orrick Pro Bono Team Secures Important Federal Circuit Win for Disabled Veterans",
+     "publication": "Orrick (counsel for the veteran)",
+     "url": "https://web.archive.org/web/20190716044546/https://www.orrick.com/en/News/2018/04/Orrick-Pro-Bono-Team-Secures-Important-Federal-Circuit-Win-for-Disabled-Veterans",
+     "original_url": "https://www.orrick.com/en/News/2018/04/Orrick-Pro-Bono-Team-Secures-Important-Federal-Circuit-Win-for-Disabled-Veterans",
+     "date": "2018-04-03",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Counsel's release on Saunders v. Wilkie, in which the Federal Circuit unanimously held that pain alone can be a disability for VA compensation."
+    }
+   ]
+  },
+  "4495430": {
+   "case": "State of Iowa v. Brett Calvin Hensley",
+   "searched": true,
+   "links": []
+  },
+  "4499001": {
+   "case": "Prison Legal News v. Secretary, Florida Department of Corrections",
+   "searched": true,
+   "links": [
+    {
+     "title": "Florida Prison Ban on News Magazine Upheld by 11th Circuit",
+     "publication": "Courthouse News Service",
+     "url": "https://www.courthousenews.com/florida-prison-ban-on-news-magazine-upheld-by-11th-circuit/",
+     "date": "2018-05-21",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the 11th Circuit's 48-page opinion by Chief Judge Carnes upholding Florida's impoundment of Prison Legal News while finding due-process notice violations, issued the Thursday before May 21, 2018."
+    },
+    {
+     "title": "Federal appeals court sides with Florida ban of inmate magazine",
+     "publication": "Orlando Weekly (News Service of Florida)",
+     "url": "https://www.orlandoweekly.com/news/federal-appeals-court-sides-with-florida-ban-of-inmate-magazine-13942437/",
+     "date": "2018-05-22",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "News Service of Florida story on the Carnes/Dubina/Conway panel decision affirming Judge Walker's 2015 ruling in the Prison Legal News censorship case, matching the May 17, 2018 opinion."
+    },
+    {
+     "title": "Prison News Ban Battle Heads to High Court",
+     "publication": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/us-law-week/prison-news-ban-battle-heads-to-high-court",
+     "date": "2018-09-26",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Covers PLN's cert petition challenging the Eleventh Circuit's May 2018 unanimous opinion by Chief Judge Carnes upholding the Florida ban, discussing that decision's reasoning."
+    },
+    {
+     "title": "Prison Legal News v. Secretary, Florida Department of Corrections",
+     "publication": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Prison_Legal_News_v._Secretary,_Florida_Department_of_Corrections",
+     "date": "",
+     "type": "wikipedia",
+     "discusses_wayback": false,
+     "evidence": "Article on this decision: Eleventh Circuit, May 17, 2018, 890 F.3d 954."
+    }
+   ]
+  },
+  "4507579": {
+   "case": "In the Interest of T.H., Minor Child",
+   "searched": true,
+   "links": [
+    {
+     "title": "Iowa Supreme Court splits, again, on a juvenile sentencing case",
+     "publication": "Nyemaster Goode On Brief (iowaappeals.com)",
+     "url": "https://iowaappeals.com/rox-laird/iowa-supreme-court-splits-again-on-a-juvenile-sentencing-case",
+     "date": "2018-06-22",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Analyzes In the Interest of T.H., Minor Child, describing Chief Justice Cady's two majorities on whether the juvenile registry is punishment and whether it is unconstitutional."
+    },
+    {
+     "title": "In the Interest of T.H., (Iowa 2018)",
+     "publication": "Mitchell Hamline School of Law, Sex Offense Litigation and Policy Resource Center",
+     "url": "https://mitchellhamline.edu/sex-offense-litigation-policy/2018/06/26/in-the-interest-of-t-h-iowa-2018/",
+     "date": "2018-06-26",
+     "type": "academic",
+     "discusses_wayback": false,
+     "evidence": "Law-school resource-center case summary of the Iowa Supreme Court's 2018 T.H. decision holding juvenile registration punitive but not cruel and unusual."
+    }
+   ]
+  },
+  "4510000": {
+   "case": "Robert Krogmann v. State of Iowa",
+   "searched": true,
+   "links": [
+    {
+     "title": "High court: Former Manchester man who shot ex-girlfriend 3 times entitled to new trial",
+     "publication": "Manchester Press",
+     "url": "https://www.manchesterpress.com/news/high-court-former-manchester-man-who-shot-ex-girlfriend-3-times-entitled-to-new-trial/article_e3f787c8-d2c4-5125-bff6-4742db9e39ae.html",
+     "date": "2018-06-22",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report that the Iowa Supreme Court ruled Robert P. Krogmann is entitled to a new trial."
+    },
+    {
+     "title": "Supreme Court overturns order freezing criminal defendant's assets",
+     "publication": "David A. Cmelik Law PLC",
+     "url": "https://www.daclawfirm.com/post/2018/08/24/supreme-court-overturns-order-freezing-criminal-defendants-assets",
+     "date": "2018-08-24",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Summarizes the June 22, 2018 Iowa Supreme Court decision in \"Krogman v. State of Iowa\" (sic) granting a new trial over the asset freeze."
+    }
+   ]
+  },
+  "4510005": {
+   "case": "In the Interest of T.H., Minor Child",
+   "searched": true,
+   "links": [
+    {
+     "title": "Iowa Supreme Court splits, again, on a juvenile sentencing case",
+     "publication": "Nyemaster Goode On Brief (iowaappeals.com)",
+     "url": "https://iowaappeals.com/rox-laird/iowa-supreme-court-splits-again-on-a-juvenile-sentencing-case",
+     "date": "2018-06-22",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Analyzes In the Interest of T.H., Minor Child, describing Chief Justice Cady's two majorities on whether the juvenile registry is punishment and whether it is unconstitutional."
+    },
+    {
+     "title": "In the Interest of T.H., (Iowa 2018)",
+     "publication": "Mitchell Hamline School of Law, Sex Offense Litigation and Policy Resource Center",
+     "url": "https://mitchellhamline.edu/sex-offense-litigation-policy/2018/06/26/in-the-interest-of-t-h-iowa-2018/",
+     "date": "2018-06-26",
+     "type": "academic",
+     "discusses_wayback": false,
+     "evidence": "Law-school resource-center case summary of the Iowa Supreme Court's 2018 T.H. decision holding juvenile registration punitive but not cruel and unusual."
+    }
+   ]
+  },
+  "4513399": {
+   "case": "United States v. Gasperini",
+   "searched": true,
+   "links": [
+    {
+     "title": "Archive.org's Wayback Machine is legit legal evidence, US appeals court judges rule",
+     "publication": "The Register",
+     "url": "https://www.theregister.com/2018/09/04/wayback_machine_legit/",
+     "date": "2018-09-04",
+     "type": "news",
+     "discusses_wayback": true,
+     "evidence": "Analyses the Second Circuit's ruling on Fabio Gasperini's appeal, including the Internet Archive office manager's authentication testimony."
+    },
+    {
+     "title": "Web Archives As Evidence",
+     "publication": "DSHR's Blog",
+     "url": "https://blog.dshr.org/2018/09/web-archives-as-evidence.html",
+     "date": "2018-09-25",
+     "type": "blog",
+     "discusses_wayback": true,
+     "evidence": "David Rosenthal's post discusses the Gasperini Second Circuit decision and why the court accepted Wayback Machine screenshots based on testimony about Archive processes."
+    }
+   ]
+  },
+  "4515187": {
+   "case": "U.S. Ex Rel. Anita Silingo v. Wellpoint, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "The Ninth Circuit Revives a False Claims Act Lawsuit Which Pleaded Collective Allegations",
+     "publication": "Brecht/falseclaimsact.com",
+     "url": "https://www.falseclaimsact.com/the-ninth-circuit-revives-a-false-claims-act-lawsuit-which-pleaded-collective-allegations",
+     "date": "2018-07-25",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Discusses United States ex rel. Silingo v. Wellpoint, No. 16-56400, decided by the Ninth Circuit on July 9, 2018, matching docket and date."
+    },
+    {
+     "title": "Ninth Circuit Reaffirms Group Pleading Standard in FCA Cases",
+     "publication": "Inside the False Claims Act",
+     "url": "https://www.insidethefalseclaimsact.com/group-pleading-standard-ninth-circuit/",
+     "date": "2018-07-11",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Taylor Chenery's analysis of the Ninth Circuit reviving U.S. ex rel. Silingo v. WellPoint against Medicare Advantage Organizations on group pleading."
+    },
+    {
+     "title": "16 billion-dollar Medicare Advantage False Claims Act case revived",
+     "publication": "Bienert Katzman Littrell Williams LLP",
+     "url": "https://bklwlaw.com/16-billion-dollar-medicare-advantage-fca-case-revived/",
+     "date": "2018-09-13",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Describes the Ninth Circuit's reversal of the dismissal of Anita Silingo's False Claims Act claims against MedXM's Medicare Advantage Organization clients."
+    },
+    {
+     "title": "4 Key takeaways from 9th Circuit's Resurrection of the Silingo Medicare Advantage Case",
+     "publication": "Becker's Hospital Review",
+     "url": "https://web.archive.org/web/20190124105646/https://www.beckershospitalreview.com/legal-regulatory-issues/4-key-takeaways-from-9th-circuit-s-resurrection-of-the-silingo-medicare-advantage-case.html",
+     "original_url": "https://www.beckershospitalreview.com/legal-regulatory-issues/4-key-takeaways-from-9th-circuit-s-resurrection-of-the-silingo-medicare-advantage-case.html",
+     "date": "2018",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Takeaways from the Ninth Circuit's decision reviving Anita Silingo's False Claims Act case against Medicare Advantage organizations."
+    }
+   ]
+  },
+  "4517399": {
+   "case": "Patrick Collins v. Steven Mnuchin, Secretar",
+   "searched": true,
+   "links": [
+    {
+     "title": "Fifth Circuit Holds That FHFA is Unconstitutionally Structured",
+     "publication": "Davis Polk",
+     "url": "https://www.davispolk.com/insights/client-update/fifth-circuit-holds-fhfa-unconstitutionally-structured",
+     "date": "2018-07-18",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Client update dated two days after the panel ruling, analyzing the per curiam opinion in Collins v. Mnuchin and Judge Willett's dissent."
+    },
+    {
+     "title": "FHFA Ruled Unconstitutional, but Net Sweep Prevails",
+     "publication": "Mortgage News Daily",
+     "url": "https://www.mortgagenewsdaily.com/news/07192018-fhfa-structure",
+     "date": "2018-07-19",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the Fifth Circuit appeal by GSE shareholders Collins, Liotta and Hitchcock that upheld the net worth sweep but found FHFA's structure unconstitutional."
+    },
+    {
+     "title": "Petitions for rehearing en banc filed in Fifth Circuit case finding FHFA is unconstitutionally structured",
+     "publication": "Consumer Finance Monitor (Ballard Spahr)",
+     "url": "https://www.consumerfinancemonitor.com/2018/09/06/petitions-for-rehearing-en-banc-filed-in-fifth-circuit-case-finding-fhfa-is-unconstitutionally-structured/",
+     "date": "2018-09-06",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Describes the July 2018 Collins v. Mnuchin panel ruling and the rehearing petitions both sides filed against it."
+    }
+   ]
+  },
+  "4534014": {
+   "case": "U.S. Ex Rel. Anita Silingo v. Wellpoint, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "The Ninth Circuit Revives a False Claims Act Lawsuit Which Pleaded Collective Allegations",
+     "publication": "FalseClaimsAct.com (Brecht law firm blog)",
+     "url": "https://www.falseclaimsact.com/the-ninth-circuit-revives-a-false-claims-act-lawsuit-which-pleaded-collective-allegations",
+     "date": "2018-07-25",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Discusses U.S. ex rel. Silingo v. Wellpoint, No. 16-56400, and its MedXM risk-adjustment allegations; it covers the July 9, 2018 opinion, which the September 11, 2018 amended opinion in this record revised, so the ruling is the same but the text was later amended."
+    },
+    {
+     "title": "Ninth Circuit Reaffirms Group Pleading Standard in FCA Cases",
+     "publication": "Inside the False Claims Act",
+     "url": "https://www.insidethefalseclaimsact.com/group-pleading-standard-ninth-circuit/",
+     "date": "2018-07-11",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Taylor Chenery's analysis of the Ninth Circuit reviving U.S. ex rel. Silingo v. WellPoint against Medicare Advantage Organizations on group pleading."
+    },
+    {
+     "title": "16 billion-dollar Medicare Advantage False Claims Act case revived",
+     "publication": "Bienert Katzman Littrell Williams LLP",
+     "url": "https://bklwlaw.com/16-billion-dollar-medicare-advantage-fca-case-revived/",
+     "date": "2018-09-13",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Describes the Ninth Circuit's reversal of the dismissal of Anita Silingo's False Claims Act claims against MedXM's Medicare Advantage Organization clients."
+    },
+    {
+     "title": "4 Key takeaways from 9th Circuit's Resurrection of the Silingo Medicare Advantage Case",
+     "publication": "Becker's Hospital Review",
+     "url": "https://web.archive.org/web/20190124105646/https://www.beckershospitalreview.com/legal-regulatory-issues/4-key-takeaways-from-9th-circuit-s-resurrection-of-the-silingo-medicare-advantage-case.html",
+     "original_url": "https://www.beckershospitalreview.com/legal-regulatory-issues/4-key-takeaways-from-9th-circuit-s-resurrection-of-the-silingo-medicare-advantage-case.html",
+     "date": "2018",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Takeaways from the Ninth Circuit's decision reviving Anita Silingo's False Claims Act case against Medicare Advantage organizations."
+    }
+   ]
+  },
+  "4537073": {
+   "case": "United States v. Jason Alexander Phifer",
+   "searched": true,
+   "links": [
+    {
+     "title": "United States v. Jason Phifer (11th Cir. September 2018)",
+     "publication": "The Federal Docket",
+     "url": "https://thefederaldocket.com/united-states-v-jason-phifer/",
+     "date": "2018-09-26",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Summarizes the September 2018 Eleventh Circuit opinion reversing Phifer's ethylone conviction because the DEA's positional-isomer definition did not unambiguously apply and Auer deference yields to lenity."
+    }
+   ]
+  },
+  "4537570": {
+   "case": "Richard Brakebill v. Alvin Jaeger",
+   "searched": true,
+   "links": [
+    {
+     "title": "North Dakota Voter ID Rules Revived by Eighth Circuit",
+     "publication": "Courthouse News Service",
+     "url": "https://www.courthousenews.com/north-dakota-voter-id-rules-revived-by-eighth-circuit/",
+     "date": "2018-09-24",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on the Eighth Circuit's 2-1 stay of the injunction against North Dakota's residential-address voter ID rule in the Turtle Mountain Chippewa members' suit against Secretary Jaeger (the article body mistakenly says 'Sixth Circuit' once)."
+    },
+    {
+     "title": "Native voters dealt setback ahead of key Senate election",
+     "publication": "Indianz.com",
+     "url": "https://www.indianz.com/News/2018/09/25/native-voters-dealt-setback-ahead-of-key.asp",
+     "date": "2018-09-25",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Names Brakebill v. Jaeger and reports the Eighth Circuit's Monday 2-1 stay, quoting Judge Colloton's majority and Judge Kelly's dissent."
+    }
+   ]
+  },
+  "4583373": {
+   "case": "Thoung v. United States",
+   "searched": true,
+   "links": []
+  },
+  "4605674": {
+   "case": "Robert Martin v. City of Boise",
+   "searched": true,
+   "links": [
+    {
+     "title": "Ninth Circuit Won't Review Block on Homeless Camping Ban",
+     "publication": "Courthouse News Service",
+     "url": "https://www.courthousenews.com/ninth-circuit-wont-review-block-on-homeless-camping-ban/",
+     "date": "2019-04-01",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Dated April 1, 2019, it reports the Ninth Circuit denying Boise's rehearing request that day, leaving the September 2018 panel ruling in place."
+    },
+    {
+     "title": "Ninth Circuit denies Boise appeal for re-hearing",
+     "publication": "KIVI-TV (Idaho News 6)",
+     "url": "https://www.kivitv.com/news/ninth-circuit-denies-boise-appeal-for-re-hearing",
+     "date": "2019-04-02",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Local report that the Ninth Circuit denied a rehearing of Boise's camping-ordinance case on Monday, April 1, 2019."
+    },
+    {
+     "title": "Martin v. City of Boise",
+     "publication": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Martin_v._City_of_Boise",
+     "date": "",
+     "type": "wikipedia",
+     "discusses_wayback": false,
+     "evidence": "Article on this Ninth Circuit case; the record here is the April 1, 2019 amended opinion with the denial of rehearing en banc."
+    },
+    {
+     "title": "City of Boise Formally Asks U.S. Supreme Court to Hear Martin Case",
+     "publication": "City of Boise",
+     "url": "https://web.archive.org/web/20190921110727/https://www.cityofboise.org/news/mayor/2019/august/city-of-boise-formally-asks-us-supreme-court-to-hear-martin-case/",
+     "original_url": "https://www.cityofboise.org/news/mayor/2019/august/city-of-boise-formally-asks-us-supreme-court-to-hear-martin-case",
+     "date": "2019-08-22",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "The defendant city's release on its certiorari petition from the Ninth Circuit's April 1, 2019 denial of rehearing en banc in Martin v. City of Boise."
+    }
+   ]
+  },
+  "4638041": {
+   "case": "State v. Murray",
+   "searched": true,
+   "links": []
+  },
+  "4645830": {
+   "case": "Aten International Co., Ltd. v. Uniclass Technology Co., Ltd.",
+   "searched": true,
+   "links": []
+  },
+  "4646171": {
+   "case": "Tiger v. Boast Apparel, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "4648679": {
+   "case": "Jie Fang v. Dir. U.S. Immigration & Customs Enforcement",
+   "searched": true,
+   "links": [
+    {
+     "title": "Students caught in visa sting at fake university may sue U.S., court rules",
+     "publication": "Reuters (via Yahoo News)",
+     "url": "https://news.yahoo.com/students-ensnared-visa-sting-fake-183031314.html",
+     "date": "2019-08-15",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reuters story names the case as Fang et al v Director, U.S. Immigration & Customs Enforcement, 3rd Circuit No. 17-3318, reporting the same-day ruling by Judge McKee."
+    },
+    {
+     "title": "US: appeals court finds DHS contradiction in fake uni case",
+     "publication": "The PIE News",
+     "url": "https://thepienews.com/us-appeals-court-rules-in-favour-of-students/",
+     "date": "2019-08-23",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports Judge McKee's Third Circuit opinion in Fang v ICE letting University of Northern New Jersey students sue; the Internet Archive mention is only a web.archive.org photo credit on an image of the sham school, not a discussion of the court's use of it. Credits a photo to web.archive.org but does not discuss the court's use of it."
+    }
+   ]
+  },
+  "4659371": {
+   "case": "City of Phoenix v. Orbitz Worldwide",
+   "searched": true,
+   "links": [
+    {
+     "title": "Court: Online travel firms must pay taxes to Arizona cities",
+     "publication": "FOX 10 Phoenix",
+     "url": "https://www.fox10phoenix.com/news/court-online-travel-firms-must-pay-taxes-to-arizona-cities",
+     "date": "2019-09-10",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Article reports the Arizona Supreme Court ruling that Orbitz and other OTCs owe city taxes to Phoenix and ten other cities."
+    },
+    {
+     "title": "Court:  Online Travel Firms Must Pay Taxes To Arizona Cities",
+     "publication": "KNAU Arizona Public Radio (Associated Press)",
+     "url": "https://www.knau.org/knau-and-arizona-news/2019-09-10/court-online-travel-firms-must-pay-taxes-to-arizona-cities",
+     "date": "2019-09-10",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "AP report on the Arizona Supreme Court's ruling against Orbitz and other online travel companies in the cities' tax case."
+    },
+    {
+     "title": "Online travel companies on the hook for local sales taxes in Arizona",
+     "publication": "RSM US",
+     "url": "https://rsmus.com/insights/tax-alerts/2019/online-travel-companies-on-the-hook-for-local-sales-taxes-in-ari.html",
+     "date": "2019-09-12",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Tax alert discusses the Sept. 9, 2019 Arizona Supreme Court ruling on OTC fees and markups under Phoenix's and other cities' privilege tax."
+    }
+   ]
+  },
+  "4671562": {
+   "case": "Monster Energy Company v. City Beverages, LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Arbitration ownership disclosure issue - Arbitration Alert",
+     "publication": "Nixon Peabody LLP",
+     "url": "https://www.nixonpeabody.com/insights/alerts/2019/10/28/arbitration-ownership-disclosure-issue",
+     "date": "2019-10-28",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Client alert issued days after the Oct. 22, 2019 Ninth Circuit ruling, describing the Monster/Olympic Eagle arbitration and the undisclosed JAMS ownership interest."
+    },
+    {
+     "title": "Beware The Repeat Player: Ninth Circuit Vacates Arbitration Award For “Evident Partiality”",
+     "publication": "Foley & Lardner",
+     "url": "https://www.foley.com/?p=49474",
+     "date": "2019-11-10",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Discusses the Ninth Circuit vacating the Monster v. Olympic Eagle (City Beverages) award over the arbitrator's JAMS ownership."
+    },
+    {
+     "title": "Ninth Circuit Vacates Arbitration Award Because of Arbitrator's Failure to Disclose Ownership in Arbitral Forum",
+     "publication": "Lathrop GPM",
+     "url": "https://www.lathropgpm.com/insights/ninth-circuit-vacates-arbitration-award-because-of-arbitrators-failure-to-disclose-ownership-in-arbitral-forum",
+     "date": "2019-12-11",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Cites Monster Energy Co. v. City Beverages, LLC, 940 F.3d 1130 (9th Cir. 2019) and summarizes its evident-partiality holding."
+    },
+    {
+     "title": "Olympic Eagle Distributing Wins Appeal in Landmark Case for Fairness in Arbitrations",
+     "publication": "Foster Garvey (counsel for Olympic Eagle Distributing)",
+     "url": "https://web.archive.org/web/20191115102706/https://www.foster.com/newsroom-news-olympic-eagle-distributing-fairness-arbitrations",
+     "original_url": "https://www.foster.com/newsroom-news-olympic-eagle-distributing-fairness-arbitrations",
+     "date": "2019-11-07",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Counsel's release on the Ninth Circuit vacating the arbitration award for Monster Energy because the arbitrator did not disclose an ownership interest in JAMS."
+    }
+   ]
+  },
+  "4695259": {
+   "case": "Priorities USA v. State of Missouri",
+   "searched": true,
+   "links": [
+    {
+     "title": "Missouri Supreme Court affirms unconstitutionality of part of voter ID law",
+     "publication": "Jefferson City News Tribune",
+     "url": "https://www.newstribune.com/news/2020/jan/14/missouri-supreme-court-affirms-unconstitutionality/",
+     "date": "2020-01-14",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on the Supreme Court's 5-2 ruling in the state's appeal in the Priorities USA voter ID case."
+    }
+   ]
+  },
+  "4759089": {
+   "case": "State v. Ramseur",
+   "searched": true,
+   "links": [
+    {
+     "title": "NC Supreme Court: Racial Justice Act repeal cannot be applied retroactively",
+     "publication": "NC Newsline",
+     "url": "https://ncnewsline.com/2020/06/05/nc-supreme-court-racial-justice-act-repeal-cannot-be-applied-retroactively/",
+     "date": "2020-06-05",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on the North Carolina Supreme Court opinion in Andrew Darrin Ramseur's case on retroactive RJA repeal."
+    },
+    {
+     "title": "N.C. Supreme Court Preserves RJA, Ensures Closer Scrutiny For Death Penalty System",
+     "publication": "North Carolina Advocates for Justice",
+     "url": "https://www.ncaj.com/news/n-c-supreme-court-preserves-rja-ensures-closer-scrutiny-for-death-penalty-system",
+     "date": "2020-06-11",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Names State v. Ramseur, No. 388A10, decided June 5, and discusses its ex post facto holding."
+    },
+    {
+     "title": "Racial Justice Act’s repeal can’t be applied retroactively",
+     "publication": "North Carolina Lawyers Weekly",
+     "url": "https://nclawyersweekly.com/2020/06/15/racial-justice-acts-repeal-cant-be-applied-retroactively/",
+     "date": "2020-06-15",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the June 5, 2020 opinion by Justice Earls holding that applying the RJA repeal retroactively to Andrew Ramseur violated the ex post facto clauses."
+    },
+    {
+     "title": "North Carolina Supreme Court Finds the Repeal of Racial Justice Act Unconstitutional",
+     "publication": "ACLU (counsel)",
+     "url": "https://web.archive.org/web/20200624001334/https://www.aclu.org/press-releases/north-carolina-supreme-court-finds-repeal-racial-justice-act-unconstitutional",
+     "original_url": "https://www.aclu.org/press-releases/north-carolina-supreme-court-finds-repeal-racial-justice-act-unconstitutional",
+     "date": "2020-06-05",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Release on the order the North Carolina Supreme Court issued on June 5, 2020 in North Carolina v. Ramseur."
+    }
+   ]
+  },
+  "4764277": {
+   "case": "State v. Ramseur",
+   "searched": true,
+   "links": [
+    {
+     "title": "NC Supreme Court: Racial Justice Act repeal cannot be applied retroactively",
+     "publication": "NC Newsline",
+     "url": "https://ncnewsline.com/2020/06/05/nc-supreme-court-racial-justice-act-repeal-cannot-be-applied-retroactively/",
+     "date": "2020-06-05",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on the North Carolina Supreme Court opinion in Andrew Darrin Ramseur's case on retroactive RJA repeal."
+    },
+    {
+     "title": "N.C. Supreme Court Preserves RJA, Ensures Closer Scrutiny For Death Penalty System",
+     "publication": "North Carolina Advocates for Justice",
+     "url": "https://www.ncaj.com/news/n-c-supreme-court-preserves-rja-ensures-closer-scrutiny-for-death-penalty-system",
+     "date": "2020-06-11",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Names State v. Ramseur, No. 388A10, decided June 5, and discusses its ex post facto holding."
+    },
+    {
+     "title": "Racial Justice Act’s repeal can’t be applied retroactively",
+     "publication": "North Carolina Lawyers Weekly",
+     "url": "https://nclawyersweekly.com/2020/06/15/racial-justice-acts-repeal-cant-be-applied-retroactively/",
+     "date": "2020-06-15",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the June 5, 2020 opinion by Justice Earls holding that applying the RJA repeal retroactively to Andrew Ramseur violated the ex post facto clauses."
+    },
+    {
+     "title": "North Carolina Supreme Court Finds the Repeal of Racial Justice Act Unconstitutional",
+     "publication": "ACLU (counsel)",
+     "url": "https://web.archive.org/web/20200624001334/https://www.aclu.org/press-releases/north-carolina-supreme-court-finds-repeal-racial-justice-act-unconstitutional",
+     "original_url": "https://www.aclu.org/press-releases/north-carolina-supreme-court-finds-repeal-racial-justice-act-unconstitutional",
+     "date": "2020-06-05",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Release on the order the North Carolina Supreme Court issued on June 5, 2020 in North Carolina v. Ramseur."
+    }
+   ]
+  },
+  "4831656": {
+   "case": "Water & Sanitation Dist. v. Burlington Ditch Reservoir & Land Co",
+   "searched": true,
+   "links": [
+    {
+     "title": "Court Opinions- Nov 30, 2020",
+     "publication": "Law Week Colorado",
+     "url": "https://lawweekcolorado.com/?p=69365",
+     "date": "2020-11-30",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Opinion roundup summarizes United Water & Sanitation District v. Burlington Ditch Reservoir & Land Co. and the anti-speculation ruling against United's conditional water right application."
+    }
+   ]
+  },
+  "4876765": {
+   "case": "Design Basics, LLC v. Signature Construction, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Home Builder’s Floor Plan Copyright Win in ‘Troll’ Suit Upheld",
+     "publication": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/ip-law/home-builders-floor-plan-copyright-win-in-troll-suit-upheld",
+     "date": "2021-04-23",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report (readable lede before paywall) that the Seventh Circuit affirmed for Signature Construction against Design Basics on thin copyright in floor plans."
+    },
+    {
+     "title": "Floor Plan Copyright Infringement Requires Virtually Identical Copying",
+     "publication": "McDermott Will & Emery (IP Update)",
+     "url": "https://web.archive.org/web/20210506205156/https://www.ipupdate.com/2021/05/blueprint-blooper-floor-plan-copyright-infringement-requires-virtually-identical-copying/",
+     "original_url": "https://www.ipupdate.com/2021/05/blueprint-blooper-floor-plan-copyright-infringement-requires-virtually-identical-copying/",
+     "date": "2021-05",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Summarizes Design Basics, LLC v. Signature Construction, Inc., No. 19-2716 (7th Cir. Apr. 23, 2021) (Sykes, J.)."
+    }
+   ]
+  },
+  "4908842": {
+   "case": "McKee v. AT&T Corp.",
+   "searched": true,
+   "links": [
+    {
+     "title": "A&T deal “unconscionable”",
+     "publication": "Ridenbaugh Press",
+     "url": "https://www.ridenbaugh.com/index.php/2008/08/28/at-deal-unconscionable/",
+     "date": "2008-08-28",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Same-day post quoting the Washington Supreme Court's decision in Michael McKee v. AT&T Corporation on the Consumer Services Agreement."
+    },
+    {
+     "title": "Romanucci & Blandin salutes Public Justice for its major victory against AT&T",
+     "publication": "Romanucci & Blandin",
+     "url": "https://www.rblaw.net/blog/romanucci-blandin-salutes-public-justice-foundation-for-its-major-victory-against-att",
+     "date": "2008-09-02",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Firm post on McKee v. AT&T in the Washington Supreme Court, describing the rejected class-action ban and secrecy provision."
+    }
+   ]
+  },
+  "4958127": {
+   "case": "Valve Corporation v. Ironburg Inventions Ltd.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Wayback Machine Helps Prove Exhibit was Prior Art",
+     "publication": "HDP Patents Blog (Harness IP)",
+     "url": "https://patents.harnessip.com/?p=3095",
+     "date": "2021-08-17",
+     "type": "law firm",
+     "discusses_wayback": true,
+     "evidence": "Post analyzes Valve v. Ironburg, Nos. 2020-1315/-1316/-1379 (Aug. 17, 2021), on authenticating the Burns article exhibit against the '688 and '229 patents."
+    },
+    {
+     "title": "Federal Circuit Takes Judicial Notice of Wayback Machine Evidence of Prior Art",
+     "publication": "IP Intelligence (BakerHostetler)",
+     "url": "https://www.ipintelligencereport.com/blogs/federal-circuit-takes-judicial-notice-of-wayback-machine-evidence-of-prior-art",
+     "date": "2021-08-31",
+     "type": "law firm",
+     "discusses_wayback": true,
+     "evidence": "Post addresses the Aug. 17, 2021 Valve v. Ironburg decision and its treatment of Wayback Machine captures as prior-art evidence."
+    },
+    {
+     "title": "CAFC: Nearly Identical Reference is Prior Art",
+     "publication": "PTAB Litigation Blog (Jones Day)",
+     "url": "https://www.ptablitigationblog.com/?p=5685",
+     "date": "2021-09-17",
+     "type": "law firm",
+     "discusses_wayback": true,
+     "evidence": "Post covers the precedential Aug. 17, 2021 Valve v. Ironburg ruling and notes one copy of the Burns article was a Wayback Machine printout."
+    }
+   ]
+  },
+  "5105116": {
+   "case": "Commonwealth Brands, Inc. v. Morgan",
+   "searched": true,
+   "links": []
+  },
+  "5299393": {
+   "case": "Walker v. Chasteen",
+   "searched": true,
+   "links": []
+  },
+  "5326627": {
+   "case": "Burts v. Burts",
+   "searched": true,
+   "links": []
+  },
+  "5327560": {
+   "case": "State v. Hutchings",
+   "searched": true,
+   "links": []
+  },
+  "618840": {
+   "case": "United States v. Bansal",
+   "searched": true,
+   "links": []
+  },
+  "6236803": {
+   "case": "John Doe v. San Diego Unified School Dist",
+   "searched": true,
+   "links": []
+  },
+  "6236804": {
+   "case": "United States Trustee Region 21 v. Bast Amron LLP",
+   "searched": true,
+   "links": []
+  },
+  "6237335": {
+   "case": "John Doe v. San Diego Unified School Dist",
+   "searched": true,
+   "links": []
+  },
+  "6238527": {
+   "case": "Weinhoffer v. Davie Shoring",
+   "searched": true,
+   "links": [
+    {
+     "title": "Wayback Machine too Way Out for Judicial Notice",
+     "publication": "600 Camp",
+     "url": "https://600camp.com/wayback-machine-too-way-out-for-judicial-notice/",
+     "date": "2022-01-26",
+     "type": "blog",
+     "discusses_wayback": true,
+     "evidence": "Fifth Circuit commercial-litigation blog post from six days after the Jan. 20, 2022 opinion, quoting its holding that a private internet archive is not a proper subject of judicial notice."
+    },
+    {
+     "title": "Wayback Machine Evidence Not Self-Authenticating, Rules Fifth Circuit",
+     "publication": "eDiscovery Today",
+     "url": "https://ediscoverytoday.com/2022/04/25/wayback-machine-evidence-not-self-authenticating-rules-fifth-circuit-ediscovery-case-law/",
+     "date": "2022-04-25",
+     "type": "blog",
+     "discusses_wayback": true,
+     "evidence": "Case write-up of the Davie Shoring online-auction dispute and the Fifth Circuit's reversal over the admitted Wayback Machine page."
+    },
+    {
+     "title": "Weinhoffer v. Davie Shoring, Inc. (5th Cir.)",
+     "publication": "California Lawyers Association",
+     "url": "https://calawyers.org/business-law/weinhoffer-v-davie-shoring-inc-5th-cir/",
+     "date": "2022-05-16",
+     "type": "legal commentary",
+     "discusses_wayback": true,
+     "evidence": "Cites 2022 WL 188095 (5th Cir. Jan. 20, 2022) and discusses the court's refusal to take judicial notice of the Wayback Machine capture of the Proxibid terms."
+    }
+   ]
+  },
+  "6245133": {
+   "case": "The Arc of Iowa v. Kimberly Reynolds",
+   "searched": true,
+   "links": [
+    {
+     "title": "Federal appeals court rules mask mandate ban must include exception for disabled children",
+     "publication": "JURIST",
+     "url": "https://www.jurist.org/news/2022/01/federal-appeals-court-rules-mask-mandate-ban-must-include-exception-for-disabled-children",
+     "date": "2022-01-26",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the Eighth Circuit's Tuesday ruling in The Arc of Iowa v. Kimberly Reynolds, naming the Benton/Kelly/Erickson panel, the day after the January 25, 2022 decision."
+    },
+    {
+     "title": "Eighth Circuit Court of Appeals Issues Decision in The Arc of Iowa v. Reynolds",
+     "publication": "Ahlers & Cooney, P.C.",
+     "url": "https://www.ahlerslaw.com/client-alerts/eighth-circuit-court-of-appeals-issues-decision-in-the-arc-of-iowa-v-reynolds",
+     "date": "2022-01-26",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Client alert explicitly about the January 25, 2022 Eighth Circuit decision narrowing the preliminary injunction against Iowa Code 280.31."
+    }
+   ]
+  },
+  "6456678": {
+   "case": "John Doe v. Princeton University",
+   "searched": true,
+   "links": [
+    {
+     "title": "Third Circuit Allows Title IX Claim to Proceed in Light of Inferences and Allegations of Gender Bias",
+     "publication": "Troutman Pepper",
+     "url": "https://www.troutman.com/insights/third-circuit-allows-title-ix-claim-to-proceed-in-light-of-inferences-and-allegations-of-gender-bias",
+     "date": "2022-04-15",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Alert describes the Third Circuit's March 31, 2022 Doe v. Princeton ruling reversing dismissal of a student's Title IX claims over a relationship-violence finding (not the separate 2026 Princeton case)."
+    }
+   ]
+  },
+  "6457423": {
+   "case": "John Doe v. Princeton University",
+   "searched": true,
+   "links": [
+    {
+     "title": "Third Circuit Allows Title IX Claim to Proceed in Light of Inferences and Allegations of Gender Bias",
+     "publication": "Troutman Pepper",
+     "url": "https://www.troutman.com/insights/third-circuit-allows-title-ix-claim-to-proceed-in-light-of-inferences-and-allegations-of-gender-bias",
+     "date": "2022-04-15",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Alert describes the Third Circuit's March 31, 2022 Doe v. Princeton ruling reversing dismissal of a student's Title IX claims over a relationship-violence finding (not the separate 2026 Princeton case)."
+    }
+   ]
+  },
+  "6471189": {
+   "case": "The People v. Marc Mitchell",
+   "searched": true,
+   "links": []
+  },
+  "6580697": {
+   "case": "Irwin v. Commonwealth",
+   "searched": true,
+   "links": [
+    {
+     "title": "Criminal – Erroneous conviction",
+     "publication": "Massachusetts Lawyers Weekly",
+     "url": "https://masslawyersweekly.com/2013/07/15/criminal-erroneous-conviction/",
+     "date": "2013-07-15",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Lawyers Weekly digest of Irwin v. Commonwealth (Lenk, J., SJC), dated the decision day, covering John R. Irwin's ineligibility under G.L. c. 258D; it is mostly excerpts from the opinion."
+    }
+   ]
+  },
+  "7329226": {
+   "case": "Klayman v. Judicial Watch, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "78427": {
+   "case": "St. Luke's Cataract & Laser Institute. P.A. v. Sanderson",
+   "searched": true,
+   "links": [
+    {
+     "title": "Incontestable - July/August 2009 - St. Luke’s Cataract & Laser Inst., P.A. v. Sanderson",
+     "publication": "Finnegan (Incontestable newsletter)",
+     "url": "https://www.finnegan.com/files/upload/Incontestable_July_Aug09_4.html",
+     "date": null,
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Case summary in the July/August 2009 newsletter issue, headed with the same parties and 2009 WL 1955609 (11th Cir. July 9, 2009), describing the ACPA/Lanham Act damages reversal."
+    }
+   ]
+  },
+  "802005": {
+   "case": "United States v. Kieffer",
+   "searched": true,
+   "links": []
+  },
+  "811704": {
+   "case": "Mirna Serrano v. Cintas Corporation",
+   "searched": true,
+   "links": [
+    {
+     "title": "EEOC Can Use Teamsters-style Pattern-or-Practice Theory under Title VII § 706",
+     "publication": "Workplace Fairness",
+     "url": "https://www.workplacefairness.org/eeoc-can-use-teamsters-style-pattern-or-practice-theory-under-title-vii-%C2%A7-706/",
+     "date": "2012-11-12",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Post names Serrano and EEOC v. Cintas Corp (6th Cir. 11/09/2012) and discusses the Teamsters/§ 706 holding of that decision."
+    },
+    {
+     "title": "Sixth Circuit Overturns Award of Attorney Fees Against EEOC",
+     "publication": "U.S. Equal Employment Opportunity Commission",
+     "url": "https://web.archive.org/web/20210408164111/https://www.eeoc.gov/newsroom/sixth-circuit-overturns-award-attorney-fees-against-eeoc",
+     "original_url": "https://www.eeoc.gov/newsroom/sixth-circuit-overturns-award-attorney-fees-against-eeoc",
+     "date": "2012-11-13",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "EEOC release on the Sixth Circuit's November 9, 2012 opinion in Serrano & EEOC v. Cintas Corp., Nos. 10-2629/11-2057, reversing dismissal and the fee award."
+    }
+   ]
+  },
+  "8167550": {
+   "case": "State of Alaska, Department of Corrections v. Trevor Stefano",
+   "searched": true,
+   "links": [
+    {
+     "title": "State, Department of Corrections. v. Stefano",
+     "publication": "Alaska Law Review (Year in Review)",
+     "url": "https://alr.law.duke.edu/2023/04/state-department-of-corrections-v-stefano/",
+     "date": "2023-04-26",
+     "type": "academic",
+     "discusses_wayback": false,
+     "evidence": "Year-in-review summary of the 2022 Alaska Supreme Court decision on removal from electronic monitoring, with pin cites to the opinion."
+    }
+   ]
+  },
+  "8282583": {
+   "case": "Iowa Supreme Court Attorney Disciplinary Board v. Smith",
+   "searched": true,
+   "links": []
+  },
+  "8282630": {
+   "case": "City of Eagle Grove v. Cahalan Investments, LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "“They Said What?!: Iowa Supreme Court’s Misplaced Reliance and Taking Without Just Compensation”",
+     "publication": "Dickinson Bradshaw",
+     "url": "https://www.dickinsonlaw.com/blogs-articles/dickinson-law-news/2017/12/12/they-said-what-iowa-supreme-courts-misplaced-reliance-and-taking-without-just-compensation",
+     "date": "2017-12-12",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Critiques the Iowa Supreme Court's early-December 2017 holding that Eagle Grove could take title to Cahalan Investments' properties."
+    }
+   ]
+  },
+  "8443770": {
+   "case": "United States v. Phifer",
+   "searched": true,
+   "links": [
+    {
+     "title": "United States v. Jason Phifer (11th Cir. September 2018)",
+     "publication": "The Federal Docket",
+     "url": "https://thefederaldocket.com/united-states-v-jason-phifer/",
+     "date": "2018-09-26",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Summarizes the September 2018 Eleventh Circuit reversal of Jason Phifer's conviction over whether ethylone is a positional isomer of butylone."
+    }
+   ]
+  },
+  "856826": {
+   "case": "Gabriela Arteaga v. United States",
+   "searched": true,
+   "links": [
+    {
+     "title": "Did you know? Child's minority status does not toll statute of limitations under the Federal Tort Claims Act",
+     "publication": "Lawyers Mutual Insurance NC",
+     "url": "https://lawyersmutualnc.com/blog/did-you-know-childs-minority-status-does-not-toll-statute-of-limitations-under-the-federal-tort-claims-act",
+     "date": "2014-07-25",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Discusses Arteaga v. United States, 711 F.3d 828 (2013): the Seventh Circuit held Illinois's extended limitations period for child victims does not apply to FTCA claims against Erie Family Health Center."
+    }
+   ]
+  },
+  "859460": {
+   "case": "Commonwealth Brands, Inc. v. J. Ed Morgan",
+   "searched": true,
+   "links": []
+  },
+  "865639": {
+   "case": "Covenant Health & Rehabilitation of Picayune, LP v. James Braddock",
+   "searched": true,
+   "links": []
+  },
+  "867269": {
+   "case": "Cardona v. Kreamer",
+   "searched": true,
+   "links": []
+  },
+  "9022959": {
+   "case": "United States ex rel. Silingo v. Wellpoint, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "The Ninth Circuit Revives a False Claims Act Lawsuit Which Pleaded Collective Allegations",
+     "publication": "falseclaimsact.com (False Claims Act law firm blog)",
+     "url": "https://www.falseclaimsact.com/the-ninth-circuit-revives-a-false-claims-act-lawsuit-which-pleaded-collective-allegations",
+     "date": "2018-07-25",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Post discusses the Ninth Circuit's July 9, 2018 ruling in Silingo v. WellPoint, No. 16-56400, reviving the relator's FCA claims against Medicare Advantage organizations."
+    },
+    {
+     "title": "Ninth Circuit Reaffirms Group Pleading Standard in FCA Cases",
+     "publication": "Inside the False Claims Act",
+     "url": "https://www.insidethefalseclaimsact.com/group-pleading-standard-ninth-circuit/",
+     "date": "2018-07-11",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Taylor Chenery's analysis of the Ninth Circuit reviving U.S. ex rel. Silingo v. WellPoint against Medicare Advantage Organizations on group pleading."
+    },
+    {
+     "title": "16 billion-dollar Medicare Advantage False Claims Act case revived",
+     "publication": "Bienert Katzman Littrell Williams LLP",
+     "url": "https://bklwlaw.com/16-billion-dollar-medicare-advantage-fca-case-revived/",
+     "date": "2018-09-13",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Describes the Ninth Circuit's reversal of the dismissal of Anita Silingo's False Claims Act claims against MedXM's Medicare Advantage Organization clients."
+    },
+    {
+     "title": "4 Key takeaways from 9th Circuit's Resurrection of the Silingo Medicare Advantage Case",
+     "publication": "Becker's Hospital Review",
+     "url": "https://web.archive.org/web/20190124105646/https://www.beckershospitalreview.com/legal-regulatory-issues/4-key-takeaways-from-9th-circuit-s-resurrection-of-the-silingo-medicare-advantage-case.html",
+     "original_url": "https://www.beckershospitalreview.com/legal-regulatory-issues/4-key-takeaways-from-9th-circuit-s-resurrection-of-the-silingo-medicare-advantage-case.html",
+     "date": "2018",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Takeaways from the Ninth Circuit's decision reviving Anita Silingo's False Claims Act case against Medicare Advantage organizations."
+    }
+   ]
+  },
+  "9354103": {
+   "case": "State of Iowa v. Ronald James Brimmer",
+   "searched": true,
+   "links": [
+    {
+     "title": "The Public Trial Right and COVID",
+     "publication": "The Volokh Conspiracy (Reason)",
+     "url": "https://reason.com/volokh/2022/12/22/the-public-trial-right-and-covid/",
+     "date": "2022-12-22",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Post discusses State v. Brimmer, decided Dec. 22, 2022, and quotes the majority on the COVID-era closure of Brimmer's trial."
+    },
+    {
+     "title": "Divided Iowa Supreme Court reversed district court’s exclusion of criminal defendant’s family from attending trial under the Court’s COVID-19 Supervisory Order as a violation of the public right to trial",
+     "publication": "Nyemaster Goode On Brief (iowaappeals.com)",
+     "url": "https://iowaappeals.com/uncategorized/divided-iowa-supreme-court-reversed-district-courts-exclusion-of-criminal-defendants-family-from-attending-trial-under-the-courts-covid-19-supervisory-order-as-a-violation-o/",
+     "date": "2023-01-09",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Discusses State v. Brimmer, the Dubuque County closed-courtroom case, with Justice Oxley's four-member majority, consistent with the December 22, 2022 decision."
+    }
+   ]
+  },
+  "9355674": {
+   "case": "State of Iowa v. Ronald James Brimmer",
+   "searched": true,
+   "links": [
+    {
+     "title": "The Public Trial Right and COVID",
+     "publication": "The Volokh Conspiracy (Reason)",
+     "url": "https://reason.com/volokh/2022/12/22/the-public-trial-right-and-covid/",
+     "date": "2022-12-22",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Post discusses State v. Brimmer, decided Dec. 22, 2022, and quotes the majority on the COVID-era closure of Brimmer's trial."
+    },
+    {
+     "title": "Divided Iowa Supreme Court reversed district court’s exclusion of criminal defendant’s family from attending trial under the Court’s COVID-19 Supervisory Order as a violation of the public right to trial",
+     "publication": "Nyemaster Goode On Brief (iowaappeals.com)",
+     "url": "https://iowaappeals.com/uncategorized/divided-iowa-supreme-court-reversed-district-courts-exclusion-of-criminal-defendants-family-from-attending-trial-under-the-courts-covid-19-supervisory-order-as-a-violation-o/",
+     "date": "2023-01-09",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Discusses State v. Brimmer, the Dubuque County closed-courtroom case, with Justice Oxley's four-member majority, consistent with the December 22, 2022 decision."
+    }
+   ]
+  },
+  "9385534": {
+   "case": "Andrew v. White",
+   "searched": true,
+   "links": [
+    {
+     "title": "10th Circuit upholds Brenda Andrew's murder conviction",
+     "publication": "Enid News & Eagle",
+     "url": "https://www.enidnews.com/news/10th-circuit-upholds-brenda-andrews-murder-conviction/article_6ca07efc-c8ec-11ed-8bd0-77a681166e97.html",
+     "date": "2023-03-22",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Published the day after the March 21, 2023 Tenth Circuit decision and reports that court upholding Brenda Andrew's conviction; it is not about the 2025 Supreme Court ruling or the 2026 remand decision."
+    }
+   ]
+  },
+  "9394797": {
+   "case": "State of New York v. Meta Platforms, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "New York AG’s Meta Antitrust Suit Dismissed by Appeals Court",
+     "publication": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/antitrust/meta-antitrust-case-dismissal-upheld-by-appeals-court",
+     "date": "2023-04-27",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the D.C. Circuit panel's April 27, 2023 ruling that New York and the other states unduly delayed suing Meta, affirming Judge Boasberg's dismissal."
+    },
+    {
+     "title": "Appeals court rules in favor of Meta in antitrust case from state AGs",
+     "publication": "TechCrunch",
+     "url": "https://techcrunch.com/2023/04/27/appeals-court-rules-in-favor-of-meta-in-antitrust-case-from-state-ags",
+     "date": "2023-04-27",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Covers the same-day appeals decision in the New York-led state AG suit, including the court's treatment of the 2011 and 2013 Facebook Platform policies."
+    },
+    {
+     "title": "Appeals Court Affirms Dismissal of AGs Antitrust Lawsuit Against Meta Platforms",
+     "publication": "Kellogg, Hansen, Todd, Figel & Frederick",
+     "url": "https://kellogghansen.com/appeals-court-affirms-dismissal-of-ags-antitrust-lawsuit-against-meta-platforms/",
+     "date": "2023-04-27",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Firm news post dated April 27, 2023 describes the D.C. Circuit panel refusing to revive the 46-state, D.C. and Guam suit against Meta on laches and refusal-to-deal grounds."
+    }
+   ]
+  },
+  "9402127": {
+   "case": "Lowe v. Mills",
+   "searched": true,
+   "links": [
+    {
+     "title": "An appeals court revives a COVID vaccine mandate lawsuit",
+     "publication": "Maine Public",
+     "url": "https://www.mainepublic.org/health/2023-05-26/an-appeals-court-revives-a-covid-vaccine-mandate-lawsuit",
+     "date": "2023-05-26",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the First Circuit opinion issued Thursday (May 25, 2023) reviving the seven Maine health care workers' religious-exemption suit against the Mills administration."
+    }
+   ]
+  },
+  "9412533": {
+   "case": "Dunn v. Langevin",
+   "searched": true,
+   "links": [
+    {
+     "title": "Massachusetts SJC Holds That COVID-19–Related Tolling Does Not Extend Time to File a Complaint at the MCAD",
+     "publication": "Ogletree Deakins",
+     "url": "https://ogletree.com/insights-resources/blog-posts/massachusetts-sjc-holds-that-covid-19-related-tolling-does-not-extend-time-to-file-a-complaint-at-the-mcad/",
+     "date": "2023-07-14",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Michael Clarkson's post on Dunn v. Langevin, decided July 11, 2023: the SJC's COVID-19 emergency orders did not toll the 300-day MCAD filing deadline."
+    }
+   ]
+  },
+  "9418130": {
+   "case": "We the Patriots USA, Inc. v. Conn. Office of Early Childhood Dev.",
+   "searched": true,
+   "links": [
+    {
+     "title": "CT can keep law that ends religious exemptions for vaccines, federal appeals court rules",
+     "publication": "Connecticut Public",
+     "url": "https://ctpublic.org/news/2023-08-04/ct-can-keep-law-that-ends-religious-exemptions-for-vaccines-federal-appeals-court-rules",
+     "date": "2023-08-04",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on the Second Circuit upholding Connecticut's repeal of the religious vaccine exemption (P.A. 21-6), quoting the decision."
+    },
+    {
+     "title": "2nd Circuit affirms Connecticut repeal of religious vaccine exemptions for schoolchildren",
+     "publication": "Courthouse News Service",
+     "url": "https://www.courthousenews.com/2nd-circuit-affirms-connecticut-repeal-of-religious-vaccine-exemptions-for-schoolchildren/",
+     "date": "2023-08-04",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report naming We the Patriots USA as challenger and quoting the panel opinion upholding the repeal."
+    },
+    {
+     "title": "Second Circuit Review: Circuit Approves Repeal of Religious Exemptions from Vaccine Mandates",
+     "publication": "Paul, Weiss",
+     "url": "https://paulweiss.com/practices/litigation/supreme-court-appellate-litigation/publications/second-circuit-review-circuit-approves-repeal-of-religious-exemptions-from-vaccine-mandates?id=47686",
+     "date": "2023-08-23",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Summary of a New York Law Journal column analyzing We the Patriots USA v. Connecticut Office of Early Childhood Development, affirming dismissal of the constitutional claims and remanding the IDEA claim."
+    },
+    {
+     "title": "Statement on Decision Upholding Elimination of Religious Exemption to School Vaccine Requirements",
+     "publication": "Connecticut Office of the Attorney General (defendants' counsel)",
+     "url": "https://web.archive.org/web/20230805181328/https://portal.ct.gov/AG/Press-Releases/2023-Press-Releases/Statement-on-Decision-Upholding-Elimination-of-Religious-Exemption-to-School-Vaccine-Requirements",
+     "original_url": "https://portal.ct.gov/AG/Press-Releases/2023-Press-Releases/Statement-on-Decision-Upholding-Elimination-of-Religious-Exemption-to-School-Vaccine-Requirements",
+     "date": "2023-08-04",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Attorney General Tong's statement on the Second Circuit's decision that day upholding Public Act 21-6 against We the Patriots USA's challenge."
+    }
+   ]
+  },
+  "9460583": {
+   "case": "United States v. Everett Maynard",
+   "searched": true,
+   "links": []
+  },
+  "9469718": {
+   "case": "Allegheny Reprod. Health v. PA DHS",
+   "searched": true,
+   "links": [
+    {
+     "title": "Pa. Supreme Court allows challenge to 1982 law prohibiting Medicaid payments for abortions",
+     "publication": "WHYY",
+     "url": "https://whyy.org/articles/pennsylvania-supreme-court-abortion-limits-medicaid",
+     "date": "2024-01-29",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on the Pennsylvania Supreme Court's 219-page decision in Allegheny Reproductive Health Center v. PA DHS allowing the Medicaid abortion-coverage challenge."
+    },
+    {
+     "title": "Planned Parenthood Keystone Statement on Allegheny Reproductive Health Center VS PA DHS",
+     "publication": "Planned Parenthood Keystone",
+     "url": "https://web.archive.org/web/20241103015837/https://www.plannedparenthood.org/planned-parenthood-keystone/who-we-are/newsroom/planned-parenthood-keystone-statement-on-allegheny-reproductive-health-center-vs-pa-dhs",
+     "original_url": "https://www.plannedparenthood.org/planned-parenthood-keystone/who-we-are/newsroom/planned-parenthood-keystone-statement-on-allegheny-reproductive-health-center-vs-pa-dhs",
+     "date": "2024-01-29",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Plaintiff's same-day statement on the Pennsylvania Supreme Court's ruling in Allegheny Reproductive Health Center v. Pa. Department of Human Services."
+    }
+   ]
+  },
+  "9475532": {
+   "case": "Children's Health Defense Inc. v.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Challenge to Rutgers vaccine rules fails on appeal",
+     "publication": "New Jersey Monitor",
+     "url": "https://newjerseymonitor.com/2024/02/16/challenge-to-rutgers-vaccine-rules-fails-on-appeal/",
+     "date": "2024-02-16",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the federal appeals court's rejection of the challenge by Children's Health Defense and 13 students to Rutgers' vaccine requirement, quoting the panel's opinion."
+    }
+   ]
+  },
+  "9484138": {
+   "case": "Alison Kareem v. Cuyahoga Cnty. Bd. of Elections",
+   "searched": true,
+   "links": []
+  },
+  "9488654": {
+   "case": "Madison Lara v. Commissioner PA State Police",
+   "searched": true,
+   "links": []
+  },
+  "9488972": {
+   "case": "Madison Lara v. Commissioner PA State Police",
+   "searched": true,
+   "links": []
+  },
+  "9494367": {
+   "case": "Kars 4 Kids Inc v. America Can Cars For Kids",
+   "searched": true,
+   "links": [
+    {
+     "title": "Jingle all the way: Kars4Kids beats back $10M trademark infringement verdict from Texas charity",
+     "publication": "amNewYork",
+     "url": "https://www.amny.com/transit/kars4kids-beats-trademark-infringement-verdict",
+     "date": "2024-04-18",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports Judge Fisher's April 17 Third Circuit decision in the Kars4Kids v. America Can! Cars for Kids dispute, quoting the laches reasoning."
+    }
+   ]
+  },
+  "9509342": {
+   "case": "League of Women Voters of Kansas v. Schwab",
+   "searched": true,
+   "links": [
+    {
+     "title": "Kansas Supreme Court's opinion tries to unsnarl web of challenges to 2021 state election laws",
+     "publication": "Kansas Reflector",
+     "url": "https://kansasreflector.com/2024/05/31/kansas-supreme-courts-opinion-tries-to-unsnarl-web-of-challenges-to-2021-state-election-laws/",
+     "date": "2024-05-31",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on Justice Stegall's majority opinion for the League of Women Voters of Kansas and other plaintiffs against Secretary of State Scott Schwab: false-representation statute, signature verification and ballot-collection limit."
+    },
+    {
+     "title": "Kansas Supreme Court Declares Voting Is Not a Fundamental Right",
+     "publication": "State Court Report",
+     "url": "https://statecourtreport.org/our-work/analysis-opinion/kansas-supreme-court-declares-voting-not-fundamental-right",
+     "date": "2024-06-21",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Analysis of League of Women Voters of Kansas v. Schwab, decided the previous month, on its holding that the Kansas Bill of Rights contains no fundamental right to vote."
+    },
+    {
+     "title": "Civic Groups Respond to Kansas Supreme Court Ruling on Controversial Voting Laws",
+     "publication": "League of Women Voters",
+     "url": "https://web.archive.org/web/20240604052551/https://www.lwv.org/newsroom/press-releases/civic-groups-respond-kansas-supreme-court-ruling-controversial-voting-laws",
+     "original_url": "https://www.lwv.org/newsroom/press-releases/civic-groups-respond-kansas-supreme-court-ruling-controversial-voting-laws",
+     "date": "2024-05-31",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Plaintiffs' release the day the Kansas Supreme Court decided LWV Kansas v. Schwab."
+    }
+   ]
+  },
+  "9567404": {
+   "case": "United States v. Leopoldo Rivera-Valdes",
+   "searched": true,
+   "links": []
+  },
+  "2522017": {
+   "case": "James Avery Craftsman, Inc. v. Lugosch",
+   "searched": true,
+   "links": []
+  },
+  "8763831": {
+   "case": "Lorraine v. Markel American Insurance",
+   "searched": true,
+   "links": [
+    {
+     "title": "Lorraine v. Markel American Insurance Co.",
+     "publication": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lorraine_v._Markel_American_Insurance_Co.",
+     "date": "",
+     "type": "wikipedia",
+     "discusses_wayback": false,
+     "evidence": "Article on this decision: D. Md., decided May 4, 2007, No. 1:06-cv-01893, 241 F.R.D. 534."
+    },
+    {
+     "title": "E-Discovery: Admissibility of E-mails Critical for Success on Summary Judgment",
+     "publication": "Duane Morris",
+     "url": "https://web.archive.org/web/20070828223612/http://www.duanemorris.com:80/alerts/alert2578.html",
+     "original_url": "http://www.duanemorris.com:80/alerts/alert2578.html",
+     "date": "2007-07-31",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Alert on Lorraine v. Markel American Insurance Co., No. PWG-06-1893 (D. Md. May 4, 2007)."
+    },
+    {
+     "title": "Lorraine v. Markel Am. Ins. Co., 241 F.R.D. 534 (D. Md. 2007)",
+     "publication": "K&L Gates Electronic Discovery Law",
+     "url": "https://web.archive.org/web/20230923050237/https://www.ediscoverylaw.com/2007/12/01/lorraine-v-markel-am-ins-co-241-f-r-d-534-d-md-2007/",
+     "original_url": "https://www.ediscoverylaw.com/2007/12/01/lorraine-v-markel-am-ins-co-241-f-r-d-534-d-md-2007/",
+     "date": "2007-12-01",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Case summary of Lorraine v. Markel, 241 F.R.D. 534."
+    }
+   ]
+  },
+  "1614840": {
+   "case": "Healthcare Advocates, Inc. v. Harding, Earley, Follmer & Frailey",
+   "searched": true,
+   "links": [
+    {
+     "title": "Use of web archive was not hacking, says US court",
+     "publication": "The Register",
+     "url": "https://web.archive.org/web/20071103013701/http://www.theregister.com:80/2007/08/02/healthcare_advocates_suit/",
+     "original_url": "http://www.theregister.com:80/2007/08/02/healthcare_advocates_suit/",
+     "date": "2007-08-02",
+     "type": "news",
+     "discusses_wayback": true,
+     "evidence": "Reports Judge Robert Kelly's July 2007 ruling that the Harding firm's viewing of Healthcare Advocates' pages in the Wayback Machine was not hacking."
+    },
+    {
+     "title": "Are You Serious, Counselor?",
+     "publication": "Mass Law Blog",
+     "url": "https://web.archive.org/web/20130708191913/http://masslawblog.com/copyright/are-you-serious-counselor/",
+     "original_url": "http://masslawblog.com/copyright/are-you-serious-counselor/",
+     "date": "2007",
+     "type": "blog",
+     "discusses_wayback": true,
+     "evidence": "Discusses the summary judgment for the Harding firm in Healthcare Advocates' copyright and DMCA suit over Wayback Machine captures."
+    }
+   ]
+  },
+  "10815847": {
+   "case": "Paris Glove of Canada, Ltd. v. SBC/Sporto Corp.",
+   "searched": true,
+   "links": []
+  },
+  "2397105": {
+   "case": "Granger v. Gill Abstract Corp.",
+   "searched": true,
+   "links": []
+  },
+  "6775444": {
+   "case": "Spectrum Sciences v. United States",
+   "searched": true,
+   "links": []
+  },
+  "2380039": {
+   "case": "Kuklachev v. Gelfman",
+   "searched": true,
+   "links": []
+  },
+  "10815983": {
+   "case": "Kathleen Hiraga v. Sylvester J. Arena",
+   "searched": true,
+   "links": []
+  },
+  "6589119": {
+   "case": "Guzman v. Commonwealth",
+   "searched": true,
+   "links": []
+  },
+  "2158682": {
+   "case": "CERNER CORPORATION v. Visicu, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "2539573": {
+   "case": "Netscape Communications Corp. v. ValueClick, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "2540774": {
+   "case": "Gucci America, Inc. v. Frontline Processing Corp.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Gucci America, Inc. v. Frontline Processing Corp.",
+     "publication": "Loeb & Loeb",
+     "url": "https://web.archive.org/web/20190824074049/https://www.loeb.com/en/insights/publications/2010/08/gucci-america-inc-v-frontline-processing-corp",
+     "original_url": "https://www.loeb.com/en/insights/publications/2010/08/gucci-america-inc-v-frontline-processing-corp",
+     "date": "2010-08",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Summarizes the S.D.N.Y. decision letting Gucci's contributory infringement claims against credit card processors proceed."
+    },
+    {
+     "title": "Gucci America, Inc. v. Frontline Processing Corp.",
+     "publication": "Harvard Journal of Law & Technology (JOLT Digest)",
+     "url": "https://web.archive.org/web/20170421073701/http://jolt.law.harvard.edu/digest/gucci-america-inc-v-frontline-processing-corp",
+     "original_url": "http://jolt.law.harvard.edu/digest/gucci-america-inc-v-frontline-processing-corp",
+     "date": "",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Digest entry on Judge Baer's ruling on contributory trademark infringement by payment processors."
+    }
+   ]
+  },
+  "2665720": {
+   "case": "Folliard v. Cdw Technology Services, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "2539224": {
+   "case": "United States Ex Rel. Folliard v. CDW Technology Services, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "2474546": {
+   "case": "Specht v. Google Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Android trademark infringement case thrown out, Google pleased",
+     "publication": "Fortune",
+     "url": "https://web.archive.org/web/20170430135229/http://fortune.com:80/2010/12/22/android-trademark-infringement-case-thrown-out-google-pleased/",
+     "original_url": "http://fortune.com:80/2010/12/22/android-trademark-infringement-case-thrown-out-google-pleased/",
+     "date": "2010-12-22",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the dismissal of Erich Specht's Android Data trademark suit against Google and the cancellation of his mark."
+    }
+   ]
+  },
+  "2178010": {
+   "case": "SAM'S RIVERSIDE, INC. v. Intercon Solutions, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "8710817": {
+   "case": "El Ameen Bey v. Stumpf",
+   "searched": true,
+   "links": []
+  },
+  "1047293": {
+   "case": "Jeffrey L. Dillon v. NICA, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "8715124": {
+   "case": "CruiseCompete, LLC v. Smolinski & Associates, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "7300556": {
+   "case": "Laboratory Corp. of America v. United States",
+   "searched": true,
+   "links": []
+  },
+  "5811447": {
+   "case": "People v. Franzen",
+   "searched": true,
+   "links": []
+  },
+  "816100": {
+   "case": "Laboratory Corp. of America v. United States",
+   "searched": true,
+   "links": []
+  },
+  "8722661": {
+   "case": "Market-Alerts Pty. Ltd. v. Bloomberg Finance L.P.",
+   "searched": true,
+   "links": []
+  },
+  "10816962": {
+   "case": "America's Best Franchising, Inc. v. Roger Abbott",
+   "searched": true,
+   "links": [
+    {
+     "title": "Junior user wins concurrent use fight",
+     "publication": "World Trademark Review",
+     "url": "https://web.archive.org/web/20220701110152/https://www.worldtrademarkreview.com/article/junior-user-wins-concurrent-use-fight",
+     "original_url": "https://www.worldtrademarkreview.com/article/junior-user-wins-concurrent-use-fight",
+     "date": "2013",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports America's Best Franchising Inc v Abbott, Concurrent Use No 94002407, decided March 20, 2013."
+    }
+   ]
+  },
+  "7305465": {
+   "case": "Tharpe v. Lawidjaja",
+   "searched": true,
+   "links": []
+  },
+  "7305476": {
+   "case": "Thill v. Ocwen Loan Servicing, LLC.",
+   "searched": true,
+   "links": []
+  },
+  "6315335": {
+   "case": "Capitol Records, LLC v. Harrison Greenwich, LLC",
+   "searched": true,
+   "links": []
+  },
+  "2681509": {
+   "case": "Kingman Reef Atoll Investments, L.L.C. v. United States",
+   "searched": true,
+   "links": []
+  },
+  "7308480": {
+   "case": "United States ex rel. Kester v. Novartis Pharmaceuticals Corp.",
+   "searched": true,
+   "links": []
+  },
+  "7311136": {
+   "case": "Huon v. Breaking Media, LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Federal judge says acquitted attorney can sue Above the Law for defamation, but not Gawker",
+     "publication": "ABA Journal",
+     "url": "https://web.archive.org/web/20150107091257/http://www.abajournal.com:80/news/article/federal_judge_says_acquitted_attorney_can_sue_above_the_law_for_defamation/",
+     "original_url": "http://www.abajournal.com:80/news/article/federal_judge_says_acquitted_attorney_can_sue_above_the_law_for_defamation/",
+     "date": "2014-12",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the Northern District of Illinois ruling letting Meanith Huon's defamation claims against Above the Law proceed."
+    },
+    {
+     "title": "[Not] Above The Law: Federal Court Clears Defamation Suit Against ATL For Trial",
+     "publication": "Jonathan Turley (blog)",
+     "url": "https://web.archive.org/web/20150403181242/http://jonathanturley.org/2014/12/11/not-above-the-law-federal-court-clears-defamation-suit-against-atl-for-trial/",
+     "original_url": "http://jonathanturley.org/2014/12/11/not-above-the-law-federal-court-clears-defamation-suit-against-atl-for-trial/",
+     "date": "2014-12-11",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Discusses the ruling clearing Meanith Huon's defamation suit against Above the Law for trial."
+    }
+   ]
+  },
+  "7312549": {
+   "case": "Foster v. Lee",
+   "searched": true,
+   "links": []
+  },
+  "10817070": {
+   "case": "Meridian Rack & Pinion dba buyautoparts.com",
+   "searched": true,
+   "links": []
+  },
+  "7312598": {
+   "case": "Khoday v. Symantec Corp.",
+   "searched": true,
+   "links": []
+  },
+  "2797811": {
+   "case": "United States Ex Rel. Oliver v. Philip Morris USA, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "7313303": {
+   "case": "Cheney v. Daily News, L.P.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Philly Firefighter's Suit Against NY Daily News Over Sex Scandal Photo Dismissed",
+     "publication": "Fire Law Blog",
+     "url": "https://web.archive.org/web/20160508134721/http://www.firelawblog.com/2015/05/21/philly-firefighters-suit-against-ny-daily-news-over-sex-scandal-photo-dismissed/",
+     "original_url": "http://www.firelawblog.com/2015/05/21/philly-firefighters-suit-against-ny-daily-news-over-sex-scandal-photo-dismissed/",
+     "date": "2015-05-21",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Reports the dismissal of Francis X. Cheney II's defamation suit against the Daily News."
+    }
+   ]
+  },
+  "7314347": {
+   "case": "Pennington v. Travelex Currency Services, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "7316220": {
+   "case": "Stabile v. Paul Smith Ltd.",
+   "searched": true,
+   "links": []
+  },
+  "4288402": {
+   "case": "Carr, Thomas Raymond",
+   "searched": true,
+   "links": []
+  },
+  "7316838": {
+   "case": "Memory Integrity, LLC v. Intel Corp.",
+   "searched": true,
+   "links": []
+  },
+  "3173608": {
+   "case": "County of Santa Clara v. Escobar",
+   "searched": true,
+   "links": []
+  },
+  "6238746": {
+   "case": "People v. Florez",
+   "searched": true,
+   "links": []
+  },
+  "3189047": {
+   "case": "People v. Florez",
+   "searched": true,
+   "links": []
+  },
+  "8007086": {
+   "case": "In re Hicks",
+   "searched": true,
+   "links": []
+  },
+  "7323373": {
+   "case": "Cainhoy Athletic Soccer Club v. Town of Mount Pleasant",
+   "searched": true,
+   "links": []
+  },
+  "3203411": {
+   "case": "In re Wal-Mart Stores, Inc. Delaware Derivative Litigation",
+   "searched": true,
+   "links": [
+    {
+     "title": "Claims of corruption by Wal-Mart in Mexico fizzle; Delaware court nixes shareholder suit",
+     "publication": "ABA Journal",
+     "url": "https://web.archive.org/web/20160517121431/http://www.abajournal.com/news/article/claims_of_corruption_by_wal_mart_in_mexico_fizzle_delaware_court_dismisses",
+     "original_url": "http://www.abajournal.com/news/article/claims_of_corruption_by_wal_mart_in_mexico_fizzle_delaware_court_dismisses",
+     "date": "2016-05",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports Chancellor Bouchard's Friday decision that the Arkansas dismissal precluded the Delaware Wal-Mart derivative suit."
+    }
+   ]
+  },
+  "3217183": {
+   "case": "People v. Cordova",
+   "searched": true,
+   "links": []
+  },
+  "4237879": {
+   "case": "People v. Cordova",
+   "searched": true,
+   "links": []
+  },
+  "7322178": {
+   "case": "Navajo Nation v. Urban Outfitters, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "7322089": {
+   "case": "Genband US LLC v. Metaswitch Networks Ltd.",
+   "searched": true,
+   "links": [
+    {
+     "title": "U.S. Federal Court Confirms Jury Verdict Against Metaswitch for Infringing Seven GENBAND Patents",
+     "publication": "GENBAND (via PR Newswire)",
+     "url": "https://web.archive.org/web/20161004163604/http://www.prnewswire.com/news-releases/us-federal-court-confirms-jury-verdict-against-metaswitch-for-infringing-seven-genband-patents-300338047.html",
+     "original_url": "http://www.prnewswire.com/news-releases/us-federal-court-confirms-jury-verdict-against-metaswitch-for-infringing-seven-genband-patents-300338047.html",
+     "date": "2016-10-03",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Plaintiff's release on the Eastern District of Texas's September 29, 2016 orders and opinion finding Metaswitch infringed seven GENBAND patents."
+    }
+   ]
+  },
+  "7322276": {
+   "case": "Hsingching Hsu v. Puma Biotechnology, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "4374619": {
+   "case": "Glassdoor, Inc. v. Superior Court of Santa Clara County",
+   "searched": true,
+   "links": [
+    {
+     "title": "Online Anonymous Trashing Of Co By Former Employee Upheld In CA",
+     "publication": "Today's General Counsel",
+     "url": "https://web.archive.org/web/20170528013241/http://www.todaysgeneralcounsel.com:80/online-anonymous-trashing-of-co-by-former-employee-upheld-in-ca/",
+     "original_url": "http://www.todaysgeneralcounsel.com:80/online-anonymous-trashing-of-co-by-former-employee-upheld-in-ca/",
+     "date": "2017-05",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the California Court of Appeal reversing the order requiring Glassdoor to identify the poster."
+    },
+    {
+     "title": "Internet Providers Have Standing to Protect Their Users' Anonymity",
+     "publication": "Public Citizen Consumer Law & Policy Blog",
+     "url": "https://web.archive.org/web/20230331193523/https://clpblog.citizen.org/internet-providers-have-standing-to-protect-their-users-anonymity/",
+     "original_url": "https://clpblog.citizen.org/internet-providers-have-standing-to-protect-their-users-anonymity/",
+     "date": "2017",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Discusses the Court of Appeal's holding in Glassdoor v. Superior Court (Machine Zone) that Glassdoor has standing to assert its users' anonymity."
+    }
+   ]
+  },
+  "7324975": {
+   "case": "Brown v. Biomet Orthopedics, LLC",
+   "searched": true,
+   "links": []
+  },
+  "7324973": {
+   "case": "Cutter v. Biomet, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "7324974": {
+   "case": "Slater v. Biomet, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "4379689": {
+   "case": "Paleteria La Michoacana, Inc. v. Productos Lacteos Tocumbo S.A. De C.V.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Incontestability challenge raised too late, court rules",
+     "publication": "Rebecca Tushnet (43(B)log)",
+     "url": "https://web.archive.org/web/20170404160341/https://tushnet.com/2017/04/03/incontestability-challenge-raised-too-late-court-rules/",
+     "original_url": "https://tushnet.com/2017/04/03/incontestability-challenge-raised-too-late-court-rules/",
+     "date": "2017-04-03",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Discusses Paleteria La Michoacana, Inc. v. Productos Lacteos Tocumbo S.A., No. 11-1623 (D.D.C. Mar. 30, 2017)."
+    }
+   ]
+  },
+  "7325263": {
+   "case": "City of Greensboro v. Guilford County Board of Elections",
+   "searched": true,
+   "links": [
+    {
+     "title": "Court Blocks Partisan, Racially-tinged Gerrymandering in Greensboro, NC",
+     "publication": "Common Cause",
+     "url": "https://web.archive.org/web/20250125193908/https://www.commoncause.org/articles/court-blocks-partisan-racially-tinged-gerrymandering-in-greensboro-nc/",
+     "original_url": "https://www.commoncause.org/articles/court-blocks-partisan-racially-tinged-gerrymandering-in-greensboro-nc/",
+     "date": "2017-04-04",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Release on Judge Catherine Eagles's Monday (April 3, 2017) ruling striking down the legislature's 2015 Greensboro council districts."
+    },
+    {
+     "title": "Local officials breathe sigh of relief as federal court strikes down legislature's Greensboro redistricting plan",
+     "publication": "NC Newsline (NC Policy Watch)",
+     "url": "https://web.archive.org/web/20231204040417/https://ncnewsline.com/2017/04/12/local-officials-breathe-sigh-relief-federal-court-strikes-legislatures-greensboro-redistricting-plan/",
+     "original_url": "https://ncnewsline.com/2017/04/12/local-officials-breathe-sigh-relief-federal-court-strikes-legislatures-greensboro-redistricting-plan/",
+     "date": "2017-04-12",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports Judge Catherine Eagles's ruling striking down the 2015 Greensboro city council districts."
+    }
+   ]
+  },
+  "7325414": {
+   "case": "UL LLC v. Space Chariot Inc.",
+   "searched": true,
+   "links": []
+  },
+  "4399843": {
+   "case": "Gannett GP Media, Inc. v. Ohio Dept. of Pub. Safety",
+   "searched": true,
+   "links": []
+  },
+  "4395002": {
+   "case": "FriendFinder Networks Inc. v. Penthouse Global Media, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "7328766": {
+   "case": "Mycoskie, LLC v. Ebuys, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "4466347": {
+   "case": "Joseph Harvey, Jr. v. David J. Shulkin",
+   "searched": true,
+   "links": []
+  },
+  "10817490": {
+   "case": "RxD Media, LLC v. IP Application Development LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Precedential No. 5: Opposer Fails to Prove Priority, Apple's IPAD Mark Survives Opposition",
+     "publication": "TTABlog (via LAIPLA)",
+     "url": "https://web.archive.org/web/20190723183405/https://www.laipla.net/precedential-no-5-opposer-fails-to-prove-priority-apples-ipad-mark-survives-opposition/",
+     "original_url": "https://www.laipla.net/precedential-no-5-opposer-fails-to-prove-priority-apples-ipad-mark-survives-opposition/",
+     "date": "2018",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Summary of RxD Media v. IP Application Development, dismissing RxD's opposition to Apple's IPAD applications."
+    }
+   ]
+  },
+  "10817489": {
+   "case": "RxD Media, LLC v. IP Application Development LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Precedential No. 5: Opposer Fails to Prove Priority, Apple's IPAD Mark Survives Opposition",
+     "publication": "TTABlog (via LAIPLA)",
+     "url": "https://web.archive.org/web/20190723183405/https://www.laipla.net/precedential-no-5-opposer-fails-to-prove-priority-apples-ipad-mark-survives-opposition/",
+     "original_url": "https://www.laipla.net/precedential-no-5-opposer-fails-to-prove-priority-apples-ipad-mark-survives-opposition/",
+     "date": "2018",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Summary of RxD Media v. IP Application Development, dismissing RxD's opposition to Apple's IPAD applications."
+    }
+   ]
+  },
+  "4474720": {
+   "case": "Klayman v. Judicial Watch, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "10817506": {
+   "case": "WeaponX Performance Products Ltd. v. Weapon X Motorsports, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Precedential No. 8: Webpages Alone Insufficient to Prove Priority, Says TTAB",
+     "publication": "TTABlog (via LAIPLA)",
+     "url": "https://web.archive.org/web/20190723183337/https://www.laipla.net/precedential-no-8-webpages-alone-insufficient-to-prove-priority-says-ttab/",
+     "original_url": "https://www.laipla.net/precedential-no-8-webpages-alone-insufficient-to-prove-priority-says-ttab/",
+     "date": "2018-03-19",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "John L. Welch on WeaponX Performance Products v. Weapon X Motorsports, dismissing the opposition for failure to prove priority."
+    }
+   ]
+  },
+  "4503906": {
+   "case": "in Re: John Calce",
+   "searched": true,
+   "links": []
+  },
+  "4504762": {
+   "case": "Fairbanks v. Roller",
+   "searched": true,
+   "links": []
+  },
+  "7681891": {
+   "case": "Mendoza v. Mendoza",
+   "searched": true,
+   "links": []
+  },
+  "4505438": {
+   "case": "Jiangsu Senmao Bamboo & Wood Indus. Co. v. United States",
+   "searched": true,
+   "links": []
+  },
+  "7332197": {
+   "case": "Safeway Transit LLC v. Disc. Party Bus, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "7332499": {
+   "case": "In re Packaged Seafood Prods. Antitrust Litig.",
+   "searched": true,
+   "links": []
+  },
+  "7333478": {
+   "case": "City of N.Y. v. FedEx Ground Package Sys., Inc.",
+   "searched": true,
+   "links": []
+  },
+  "7334005": {
+   "case": "Bacon v. Avis Budget Grp., Inc.",
+   "searched": true,
+   "links": []
+  },
+  "7333206": {
+   "case": "Colella v. Atkins Nutritionals, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Trying To Make A Food Labeling Claim Stick",
+     "publication": "Drug & Device Law (blog)",
+     "url": "https://web.archive.org/web/20190722124120/https://www.druganddevicelawblog.com/2018/12/18505.html",
+     "original_url": "https://www.druganddevicelawblog.com/2018/12/18505.html",
+     "date": "2018-12-14",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Discusses Colella v. Atkins Nutritionals, Inc., No. 17-cv-5867 (KAM), 2018 WL 6437082 (E.D.N.Y. Dec. 7, 2018)."
+    }
+   ]
+  },
+  "4571761": {
+   "case": "Housing Authority of the City of New Haven v. United States",
+   "searched": true,
+   "links": []
+  },
+  "7333727": {
+   "case": "Nahl v. Jaoude",
+   "searched": true,
+   "links": []
+  },
+  "10817821": {
+   "case": "Australian Therapeutic Supplies Pty Ltd. v. Naked TM, LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Precedential No. 37: Dismissing \"NAKED\" Condoms Cancellation, TTAB Finds Lack of Standing Due To Contractual Estoppel",
+     "publication": "TTABlog (via LAIPLA)",
+     "url": "https://web.archive.org/web/20190826075411/https://www.laipla.net/precedential-no-37-dismissing-naked-condoms-cancellation-ttab-finds-lack-of-standing-due-to-contractual-estoppel/",
+     "original_url": "https://www.laipla.net/precedential-no-37-dismissing-naked-condoms-cancellation-ttab-finds-lack-of-standing-due-to-contractual-estoppel/",
+     "date": "",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Summary of Australian Therapeutic Supplies v. Naked TM, dismissing the cancellation for lack of standing."
+    }
+   ]
+  },
+  "8339261": {
+   "case": "Pergament v. Brooklyn Law Sch.",
+   "searched": true,
+   "links": []
+  },
+  "7333888": {
+   "case": "Mango v. Buzzfeed, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "4585424": {
+   "case": "Christy, Inc. v. United States",
+   "searched": true,
+   "links": [
+    {
+     "title": "Court Rules Patents Are Not Property for Takings Clause Purposes",
+     "publication": "Pearl Cohen",
+     "url": "https://web.archive.org/web/20210803075237/https://www.pearlcohen.com/court-rules-patents-are-not-property-for-takings-clause-purp/",
+     "original_url": "https://www.pearlcohen.com/court-rules-patents-are-not-property-for-takings-clause-purp/",
+     "date": "2019-02",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Reports the Court of Federal Claims dismissal in Christy Inc. v. U.S., No. 1:18-cv-00657."
+    }
+   ]
+  },
+  "8529471": {
+   "case": "Patriot Grp. v. Fustolo (In re Fustolo)",
+   "searched": true,
+   "links": []
+  },
+  "7334256": {
+   "case": "Osen LLC v. U.S. Dep't of State",
+   "searched": true,
+   "links": []
+  },
+  "7336475": {
+   "case": "In re Apple Inc.",
+   "searched": true,
+   "links": []
+  },
+  "10140611": {
+   "case": "Bert Brundige, LLC v. Dept. of Rev.",
+   "searched": true,
+   "links": []
+  },
+  "4630740": {
+   "case": "HOLZHEUSER v. the STATE.",
+   "searched": true,
+   "links": []
+  },
+  "10725299": {
+   "case": "Robert Holzheuser v. State",
+   "searched": true,
+   "links": []
+  },
+  "4633496": {
+   "case": "Md. Bd. of Physicians v. Geier",
+   "searched": true,
+   "links": [
+    {
+     "title": "Court of Special Appeals Endorses Absolute Immunity for Administrative Adjudicators",
+     "publication": "Maryland Appellate Blog",
+     "url": "https://web.archive.org/web/20191015110232/https://mdappblog.com/2019/09/23/court-of-special-appeals-endorses-absolute-immunity-for-administrative-adjudicators/",
+     "original_url": "https://mdappblog.com/2019/09/23/court-of-special-appeals-endorses-absolute-immunity-for-administrative-adjudicators/",
+     "date": "2019-09-23",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Discusses Bd. of Physicians v. Geier, 241 Md. App. 429 (2019), holding Board members entitled to absolute quasi-judicial immunity."
+    },
+    {
+     "title": "Maryland Board of Physicians' Absolute Immunity",
+     "publication": "Gordon Feinblatt (Mid-Atlantic Health Law Topics)",
+     "url": "https://web.archive.org/web/20230608205012/https://www.gfrlaw.com/what-we-do/insights/maryland-board-physicians-absolute-immunity",
+     "original_url": "https://www.gfrlaw.com/what-we-do/insights/maryland-board-physicians-absolute-immunity",
+     "date": "2019",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Reports the unanimous panel ruling in Maryland Board of Physicians v. Geier on absolute quasi-judicial immunity."
+    }
+   ]
+  },
+  "4642510": {
+   "case": "Weeks v. United States",
+   "searched": true,
+   "links": []
+  },
+  "4657864": {
+   "case": "Kennedy v. United States",
+   "searched": true,
+   "links": []
+  },
+  "10817961": {
+   "case": "Optimal Chemical Inc. v. Srills LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Precedential No. 26: TTAB Dismisses Cancellation Proceeding Due to Petitioner's Fabrication of Evidence",
+     "publication": "TTABlog (via LAIPLA)",
+     "url": "https://web.archive.org/web/20191016025518/https://www.laipla.net/precedential-no-26-ttab-dismisses-cancellation-proceeding-due-to-petitioners-fabrication-of-evidence/",
+     "original_url": "https://www.laipla.net/precedential-no-26-ttab-dismisses-cancellation-proceeding-due-to-petitioners-fabrication-of-evidence/",
+     "date": "2019-09-16",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "John L. Welch on Optimal Chemical v. Srills, including the Board's finding that blocking web archiving of the petitioner's site was spoliation."
+    }
+   ]
+  },
+  "4665661": {
+   "case": "Technical College of the Low Country v. United States",
+   "searched": true,
+   "links": []
+  },
+  "10818123": {
+   "case": "Spiritline Cruises LLC v. Tour Management Services, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "TTAB Refuses Registration of CHARLESTON HARBOR TOURS in Precedential Opinion",
+     "publication": "Frankfurt Kurnit Klein & Selz (IP & Media Law Updates)",
+     "url": "https://web.archive.org/web/20211001113327/https://ipandmedialaw.fkks.com/post/102fyvy/ttab-refuses-registration-of-charleston-harbor-tours-in-precedential-opinion",
+     "original_url": "https://ipandmedialaw.fkks.com/post/102fyvy/ttab-refuses-registration-of-charleston-harbor-tours-in-precedential-opinion",
+     "date": "2020",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Summarizes Spiritline Cruises LLC v. Tour Management Services, Inc., sustaining the opposition to CHARLESTON HARBOR TOURS."
+    }
+   ]
+  },
+  "9504208": {
+   "case": "KT Winnenburg, LLC v. Roth",
+   "searched": true,
+   "links": []
+  },
+  "10818372": {
+   "case": "Societe Des Produits Nestle S.A. v. Cándido Viñuales Taboada",
+   "searched": true,
+   "links": [
+    {
+     "title": "Precedential No. 29: TTAB Sustains Opposition to Section 66(a) Application due to Lack of Bona Fide Intent",
+     "publication": "TTABlog (via LAIPLA)",
+     "url": "https://web.archive.org/web/20200927230823/https://www.laipla.net/precedential-no-29-ttab-sustains-opposition-to-section-66a-application-due-to-lack-of-bona-fide-intent/",
+     "original_url": "https://www.laipla.net/precedential-no-29-ttab-sustains-opposition-to-section-66a-application-due-to-lack-of-bona-fide-intent/",
+     "date": "2020-08-10",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "John L. Welch on Société des Produits Nestlé v. Taboada, sustaining the opposition to NESPORT."
+    }
+   ]
+  },
+  "10698385": {
+   "case": "James E. Pietrangelo, II v. Christopher T. Sununu et al.",
+   "searched": true,
+   "links": []
+  },
+  "10818694": {
+   "case": "The Coca-Cola Company v. Meenaxi Enterprise, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Coca-Cola Wins Precedential Ruling Against Trademarks Posing as Popular India Brands",
+     "publication": "Alston & Bird (counsel for The Coca-Cola Company)",
+     "url": "https://web.archive.org/web/20210820162032/https://www.alston.com/en/insights/news/2021/08/coca-cola-wins-precedential-ruling",
+     "original_url": "https://www.alston.com/en/insights/news/2021/08/coca-cola-wins-precedential-ruling",
+     "date": "2021-08",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Counsel's announcement of the TTAB's precedential decision granting Coca-Cola's petitions to cancel Meenaxi Enterprise's THUMS UP and LIMCA registrations."
+    }
+   ]
+  },
+  "10818693": {
+   "case": "The Coca-Cola Company v. Meenaxi Enterprise, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Coca-Cola Wins Precedential Ruling Against Trademarks Posing as Popular India Brands",
+     "publication": "Alston & Bird (counsel for The Coca-Cola Company)",
+     "url": "https://web.archive.org/web/20210820162032/https://www.alston.com/en/insights/news/2021/08/coca-cola-wins-precedential-ruling",
+     "original_url": "https://www.alston.com/en/insights/news/2021/08/coca-cola-wins-precedential-ruling",
+     "date": "2021-08",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Counsel's announcement of the TTAB's precedential decision granting Coca-Cola's petitions to cancel Meenaxi Enterprise's THUMS UP and LIMCA registrations."
+    }
+   ]
+  },
+  "4903841": {
+   "case": "Hersh v. Grumer",
+   "searched": true,
+   "links": []
+  },
+  "5288093": {
+   "case": "United States v. Alkazahg",
+   "searched": true,
+   "links": []
+  },
+  "5292107": {
+   "case": "Securitypoint Holdings, Inc. v. United States",
+   "searched": true,
+   "links": [
+    {
+     "title": "Pay $100 Million Before Boarding: TSA Liable to Contractor for Patent Infringement Under 28 U.S.C. § 1498",
+     "publication": "Crowell & Moring",
+     "url": "https://web.archive.org/web/20230421041158/https://www.crowell.com/en/insights/client-alerts/pay-100-million-before-boarding-tsa-liable-to-contractor-for-patent-infringement-under-28-u-s-c-1498",
+     "original_url": "https://www.crowell.com/en/insights/client-alerts/pay-100-million-before-boarding-tsa-liable-to-contractor-for-patent-infringement-under-28-u-s-c-1498",
+     "date": "2021-11-05",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Client alert on the Court of Federal Claims decision unsealed October 22, 2021 awarding SecurityPoint over $100 million."
+    }
+   ]
+  },
+  "10818869": {
+   "case": "The Mars Generation, Inc. v. Albert G. Carson IV",
+   "searched": true,
+   "links": [
+    {
+     "title": "Precedential No. 28: TTAB Sustains Opposition to \"I AM THE MARS GENERATION\" for Licensing Services on Ground of Nonuse",
+     "publication": "TTABlog (via LAIPLA)",
+     "url": "https://web.archive.org/web/20220125204858/https://www.laipla.net/precedential-no-28-ttab-sustains-opposition-to-i-am-the-mars-generation-for-licensing-services-on-ground-of-nonuse/",
+     "original_url": "https://www.laipla.net/precedential-no-28-ttab-sustains-opposition-to-i-am-the-mars-generation-for-licensing-services-on-ground-of-nonuse/",
+     "date": "2021-10",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "John L. Welch's summary of The Mars Generation, Inc. v. Carson."
+    }
+   ]
+  },
+  "10134764": {
+   "case": "Hayes Oyster Co. v. DEQ",
+   "searched": true,
+   "links": []
+  },
+  "6358280": {
+   "case": "State v. Delvallie",
+   "searched": true,
+   "links": []
+  },
+  "10271942": {
+   "case": "BURLINGTON POLICE DEPARTMENT v. ROBERT M. HAGOPIAN.",
+   "searched": true,
+   "links": []
+  },
+  "10629313": {
+   "case": "International Association of Certified Home Inspectors and Nick Gromicko v. HomeSafe Inspection, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "6453543": {
+   "case": "Ramirez v. Blinken",
+   "searched": true,
+   "links": []
+  },
+  "10819040": {
+   "case": "Illyrian Import, Inc. v. ADOL Sh.p.k.",
+   "searched": true,
+   "links": []
+  },
+  "10819039": {
+   "case": "Illyrian Import, Inc. v. ADOL Sh.p.k.",
+   "searched": true,
+   "links": []
+  },
+  "6469659": {
+   "case": "Darby Development Company, Inc. v. United States",
+   "searched": true,
+   "links": []
+  },
+  "10819185": {
+   "case": "Rapid Inc. v. Hungry Marketplace, Inc.",
+   "searched": true,
+   "links": [
+    {
+     "title": "TTAB Dismisses Claim Pitting HUNGR against HUNGRY Due to False Evidence and Spoliation",
+     "publication": "Marks Gray",
+     "url": "https://web.archive.org/web/20251119044621/https://marksgray.com/intellectual-property-law/ttab-dismisses-claim-pitting-hungr-against-hungry-due-to-false-evidence-and-spoliation/",
+     "original_url": "https://marksgray.com/intellectual-property-law/ttab-dismisses-claim-pitting-hungr-against-hungry-due-to-false-evidence-and-spoliation/",
+     "date": "",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Discusses the TTAB's dismissal of Rapid Inc.'s opposition to HUNGRY for false testimony and spoliation."
+    }
+   ]
+  },
+  "10819180": {
+   "case": "Vans, Inc. v. Branded LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Vans Convinces Board to Cancel 'Old School' Clothing Trademark",
+     "publication": "Bloomberg Law",
+     "url": "https://web.archive.org/web/20220812180003/https://news.bloomberglaw.com/ip-law/vans-convinces-board-to-cancel-old-school-clothing-trademark",
+     "original_url": "https://news.bloomberglaw.com/ip-law/vans-convinces-board-to-cancel-old-school-clothing-trademark",
+     "date": "2022-08-12",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the TTAB's decision that Branded abandoned the OLD SCHOOL mark (paywalled; headline and lead read)."
+    }
+   ]
+  },
+  "10819179": {
+   "case": "Vans, Inc. v. Branded LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Vans Convinces Board to Cancel 'Old School' Clothing Trademark",
+     "publication": "Bloomberg Law",
+     "url": "https://web.archive.org/web/20220812180003/https://news.bloomberglaw.com/ip-law/vans-convinces-board-to-cancel-old-school-clothing-trademark",
+     "original_url": "https://news.bloomberglaw.com/ip-law/vans-convinces-board-to-cancel-old-school-clothing-trademark",
+     "date": "2022-08-12",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the TTAB's decision that Branded abandoned the OLD SCHOOL mark (paywalled; headline and lead read)."
+    }
+   ]
+  },
+  "10819192": {
+   "case": "CBC Mortgage Agency v. TMRR, LLC",
+   "searched": true,
+   "links": []
+  },
+  "10819236": {
+   "case": "DC Comics v. Cellular Nerd LLC. dba Cellular Nerd",
+   "searched": true,
+   "links": [
+    {
+     "title": "Trademark Law Alert—Egad, Superman Meets His Limit!",
+     "publication": "Cowan, Liebowitz & Latman",
+     "url": "https://web.archive.org/web/20230123160314/https://www.cll.com/newsroom-news-173231",
+     "original_url": "https://www.cll.com/newsroom-news-173231",
+     "date": "2022-12",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Alert on DC Comics v. Cellular Nerd LLC, the TTAB's dismissal of DC's opposition to CELLULAR NERD & Design."
+    }
+   ]
+  },
+  "9388653": {
+   "case": "US Dominion, Inc. v. Fox News Network, LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Dominion Voting Systems v. Fox News Network",
+     "publication": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dominion_Voting_Systems_v._Fox_News_Network",
+     "date": "",
+     "type": "wikipedia",
+     "discusses_wayback": false,
+     "evidence": "Article on this case in the Delaware Superior Court (N21C-03-257), including Judge Davis's March 31, 2023 summary-judgment ruling."
+    },
+    {
+     "title": "Dominion gets ruling to take Fox News to trial — and then some",
+     "publication": "Axios",
+     "url": "https://web.archive.org/web/20230331222714/https://www.axios.com/2023/03/31/dominion-fox-news-trial-defamation",
+     "original_url": "https://www.axios.com/2023/03/31/dominion-fox-news-trial-defamation",
+     "date": "2023-03-31",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on Judge Eric Davis's summary-judgment ruling sending Dominion's suit to trial and finding Fox's statements false."
+    },
+    {
+     "title": "Judge rules Fox hosts' claims about Dominion were false, says trial can proceed",
+     "publication": "NPR (via High Plains Public Radio)",
+     "url": "https://web.archive.org/web/20230401060852/https://www.hppr.org/2023-03-31/judge-rules-fox-hosts-claims-about-dominion-were-false-says-trial-can-proceed",
+     "original_url": "https://www.hppr.org/2023-03-31/judge-rules-fox-hosts-claims-about-dominion-were-false-says-trial-can-proceed",
+     "date": "2023-03-31",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "NPR's same-day report on Judge Eric M. Davis's ruling in the Delaware Superior Court."
+    }
+   ]
+  },
+  "9411395": {
+   "case": "Railroad Commission of Texas and Magnolia Oil & Gas Operating LLC v. Elsie Opiela and Adrian Opiela, Jr.",
+   "searched": true,
+   "links": [
+    {
+     "title": "The Texas Third Court of Appeals Weighs in on Production Sharing Agreement Wells",
+     "publication": "Haynes and Boone",
+     "url": "https://web.archive.org/web/20240221081514/https://www.haynesboone.com/news/alerts/the-texas-third-court-of-appeals-weighs-in-on-production-sharing-agreement-wells",
+     "original_url": "https://www.haynesboone.com/news/alerts/the-texas-third-court-of-appeals-weighs-in-on-production-sharing-agreement-wells",
+     "date": "2023-07",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Alert on Railroad Commission of Texas v. Opiela, No. 03-21-00258-CV (Tex. App.—Austin June 30, 2023)."
+    },
+    {
+     "title": "The Austin Court of Appeals Determines that PSA Wells Do Not Require Pooling Authority",
+     "publication": "Foley & Lardner",
+     "url": "https://web.archive.org/web/20240223104229/https://www.foley.com/insights/publications/2023/08/austin-court-appeals-psa-wells-not-require-pooling/",
+     "original_url": "https://www.foley.com/insights/publications/2023/08/austin-court-appeals-psa-wells-not-require-pooling/",
+     "date": "2023-08",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Analysis of R.R. Comm'n of Tex. & Magnolia Oil v. Opiela, No. 03-21-00258-CV (June 30, 2023)."
+    }
+   ]
+  },
+  "10819548": {
+   "case": "Thrive Natural Care Inc. v. Nature's Sunshine Products, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "10798335": {
+   "case": "State Of Washington, V. Gary Charles Hartman",
+   "searched": true,
+   "links": []
+  },
+  "9440106": {
+   "case": "State Of Washington, V. Gary Charles Hartman",
+   "searched": true,
+   "links": []
+  },
+  "9442494": {
+   "case": "Sohappy v. Board of Parole",
+   "searched": true,
+   "links": [
+    {
+     "title": "Oregon Parole Board Ordered to Consider Sex-Offense-Free Time When Setting Sex Offender Notification Levels",
+     "publication": "Prison Legal News",
+     "url": "https://web.archive.org/web/20240727114447/https://www.prisonlegalnews.org/news/2024/jul/1/oregon-parole-board-ordered-consider-sex-offense-free-time-when-setting-sex-offender-notification-levels/",
+     "original_url": "https://www.prisonlegalnews.org/news/2024/jul/1/oregon-parole-board-ordered-consider-sex-offense-free-time-when-setting-sex-offender-notification-levels/",
+     "date": "2024-07-01",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the Oregon Court of Appeals decision for Dominique J. Sohappy against the Board of Parole."
+    }
+   ]
+  },
+  "9441923": {
+   "case": "Teamsters Local 443 Health Services & Insurance Plan v. John C. Chou",
+   "searched": true,
+   "links": []
+  },
+  "9454960": {
+   "case": "Momocon, LLC v. Small Business Administration",
+   "searched": true,
+   "links": []
+  },
+  "9457657": {
+   "case": "Solorzano v. Magnani",
+   "searched": true,
+   "links": []
+  },
+  "9506331": {
+   "case": "In re the Marriage of Nye",
+   "searched": true,
+   "links": []
+  },
+  "9514233": {
+   "case": "State of Tennessee v. Hayden Jennings Berkebile",
+   "searched": true,
+   "links": [
+    {
+     "title": "Appeals court upholds negligent homicide conviction for encouraging suicide by electronic means",
+     "publication": "ABA Journal",
+     "url": "https://web.archive.org/web/20240612171339/https://www.abajournal.com/news/article/appeals-court-upholds-negligent-homicide-conviction-for-encouraging-suicide-by-electronic-means",
+     "original_url": "https://www.abajournal.com/news/article/appeals-court-upholds-negligent-homicide-conviction-for-encouraging-suicide-by-electronic-means",
+     "date": "2024-06",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the Tennessee Court of Criminal Appeals June 7 opinion upholding Hayden Jennings Berkebile's conviction."
+    }
+   ]
+  },
+  "10819961": {
+   "case": "State Permits, Inc. v. Fieldvine, Inc.",
+   "searched": true,
+   "links": []
+  },
+  "10814965": {
+   "case": "Monster Energy Company v. Herman Jones",
+   "searched": true,
+   "links": []
+  },
+  "10276097": {
+   "case": "Working Families of Monterey County v. King City Planning Com.",
+   "searched": true,
+   "links": [
+    {
+     "title": "Court Grants RCRC Request to Publish CEQA Case Concerning In-Fill Development in Rural Cities",
+     "publication": "Rural County Representatives of California",
+     "url": "https://web.archive.org/web/20251216063442/https://www.rcrcnet.org/general/court-grants-rcrc-request-to-publish-ceqa-case-concerning-in-fill-development-in-rural-cities/",
+     "original_url": "https://www.rcrcnet.org/general/court-grants-rcrc-request-to-publish-ceqa-case-concerning-in-fill-development-in-rural-cities/",
+     "date": "2024-11",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the Sixth District's grant of publication for Working Families of Monterey County v. King City Planning Commission (No. H051232) and summarizes the holding."
+    }
+   ]
+  },
+  "10323297": {
+   "case": "Charlton C. Tooke, III",
+   "searched": true,
+   "links": [
+    {
+     "title": "Tax Court Finds No Issue With the Appeals Office Structure and Staffing",
+     "publication": "Current Federal Tax Developments (Ed Zollars, CPA)",
+     "url": "https://web.archive.org/web/20250215034303/https://www.currentfederaltaxdevelopments.com/blog/2025/1/29/tax-court-finds-no-issue-with-the-appeals-office-structure-and-staffing",
+     "original_url": "https://www.currentfederaltaxdevelopments.com/blog/2025/1/29/tax-court-finds-no-issue-with-the-appeals-office-structure-and-staffing",
+     "date": "2025-01-29",
+     "type": "blog",
+     "discusses_wayback": false,
+     "evidence": "Discusses Tooke v. Commissioner, 164 T.C. No. 2 (2025)."
+    },
+    {
+     "title": "Tax Court denies constitutional challenge to IRS Appeals officers' and supervisors' appointments",
+     "publication": "Journal of Accountancy",
+     "url": "https://web.archive.org/web/20250809130959/https://www.journalofaccountancy.com/issues/2025/aug/tax-court-denies-constitutional-challenge-to-irs-appeals-officers-and-supervisors-appointments/",
+     "original_url": "https://www.journalofaccountancy.com/issues/2025/aug/tax-court-denies-constitutional-challenge-to-irs-appeals-officers-and-supervisors-appointments/",
+     "date": "2025-08",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Case summary of Charlton C. Tooke III's Appointments Clause challenge in the Tax Court."
+    },
+    {
+     "title": "Is the Chief of IRS Appeals Constitutionally Appointed?",
+     "publication": "Miller Canfield",
+     "url": "https://web.archive.org/web/20250618185425/https://www.millercanfield.com/resources-Is-IRS-Appeals-Chief-Constitutionally-Appointed.html",
+     "original_url": "https://www.millercanfield.com/resources-Is-IRS-Appeals-Chief-Constitutionally-Appointed.html",
+     "date": "2025",
+     "type": "law firm",
+     "discusses_wayback": false,
+     "evidence": "Analysis of Tooke v. Commissioner and its holdings on the Appeals Office."
+    }
+   ]
+  },
+  "10331066": {
+   "case": "Doctors for America v. Office of Personnel Management",
+   "searched": true,
+   "links": [
+    {
+     "title": "Judge Grants Temporary Restraining Order; Orders CDC, FDA, HHS Webpages To Be Restored",
+     "publication": "Public Citizen (counsel for Doctors for America)",
+     "url": "https://web.archive.org/web/20250212083752/https://www.citizen.org/news/judge-grants-temporary-restraining-order-orders-cdc-fda-hhs-webpages-to-be-restored/",
+     "original_url": "https://www.citizen.org/news/judge-grants-temporary-restraining-order-orders-cdc-fda-hhs-webpages-to-be-restored/",
+     "date": "2025-02-11",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Counsel's same-day release on the temporary restraining order in Doctors for America v. OPM, CDC, FDA and HHS."
+    },
+    {
+     "title": "Judge orders federal health agencies to restore webpages",
+     "publication": "Boston Globe (Associated Press)",
+     "url": "https://web.archive.org/web/20250214013611/https://www.bostonglobe.com/2025/02/11/nation/judge-orders-cdc-fda-hhs-restore-webpages-trump/",
+     "original_url": "https://www.bostonglobe.com/2025/02/11/nation/judge-orders-cdc-fda-hhs-restore-webpages-trump/",
+     "date": "2025-02-11",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports Judge John Bates's temporary restraining order requested by Doctors for America."
+    }
+   ]
+  },
+  "10379089": {
+   "case": "People v. Lanier",
+   "searched": true,
+   "links": []
+  },
+  "10581911": {
+   "case": "State of Texas, the Texas Facilities Commission, the Texas Health and Human Services Commission, Mike Novak, in His Official Capacity as Executive Director of the TFC, and Rolland Niles, in His Official Capacity as Deputy Executive Commissioner for the System Support Services Division of the Texas Health and Human Services Commission v. Broadmoor Austin Associates, a Texas Joint Venture",
+   "searched": true,
+   "links": []
+  },
+  "10601565": {
+   "case": "Walsh Turner Joint Venture II",
+   "searched": true,
+   "links": []
+  },
+  "10586583": {
+   "case": "United States Institute of Peace v. Jackson",
+   "searched": true,
+   "links": [
+    {
+     "title": "Judge rules Trump administration's dismantling of U.S. Institute of Peace was illegal",
+     "publication": "CBS News",
+     "url": "https://web.archive.org/web/20250519180456/https://www.cbsnews.com/news/trump-administration-dismantling-u-s-institute-of-peace-illegal-judge-rules/",
+     "original_url": "https://www.cbsnews.com/news/trump-administration-dismantling-u-s-institute-of-peace-illegal-judge-rules/",
+     "date": "2025-05-19",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports Judge Beryl Howell's ruling for the Institute's board members and president."
+    },
+    {
+     "title": "US federal judge rules Trump lacks authority to dismantle US Institute of Peace",
+     "publication": "JURIST",
+     "url": "https://web.archive.org/web/20250524154401/https://www.jurist.org/news/2025/05/us-federal-judge-rules-trump-lacks-authority-to-dismantle-us-institute-of-peace/",
+     "original_url": "https://www.jurist.org/news/2025/05/us-federal-judge-rules-trump-lacks-authority-to-dismantle-us-institute-of-peace/",
+     "date": "2025-05",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports United States Inst. of Peace v. Jackson and Judge Howell's holding under the USIP Act's for-cause removal provision."
+    }
+   ]
+  },
+  "10596413": {
+   "case": "Linda D. Tanner v. Texas Health and Human Services Commission, Julia Murray, Wendy Proctor, and Juan Rodriguez",
+   "searched": true,
+   "links": []
+  },
+  "10628401": {
+   "case": "State, ex rel. Kobach v. Harper",
+   "searched": true,
+   "links": [
+    {
+     "title": "Kansas Attorney General Blocked from Denying Changes to Gender Markers on Driver's Licenses",
+     "publication": "ACLU and ACLU of Kansas (counsel for intervenors)",
+     "url": "https://web.archive.org/web/20250614175329/https://www.aclu.org/press-releases/kansas-attorney-general-blocked-from-denying-changes-to-gender-markers-on-drivers-licenses",
+     "original_url": "https://www.aclu.org/press-releases/kansas-attorney-general-blocked-from-denying-changes-to-gender-markers-on-drivers-licenses",
+     "date": "2025-06-13",
+     "type": "press release",
+     "discusses_wayback": false,
+     "evidence": "Intervenors' counsel's same-day release on the Kansas Court of Appeals' unanimous ruling in Kansas v. Harper lifting the injunction on gender-marker changes."
+    },
+    {
+     "title": "Kansas appeals court ruling restores ability to change gender markers on driver's licenses",
+     "publication": "Kansas Reflector (via WIBW)",
+     "url": "https://web.archive.org/web/20250723034630/https://www.wibw.com/2025/06/13/kansas-appeals-court-ruling-restores-ability-change-gender-markers-drivers-licenses/",
+     "original_url": "https://www.wibw.com/2025/06/13/kansas-appeals-court-ruling-restores-ability-change-gender-markers-drivers-licenses/",
+     "date": "2025-06-13",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on the Kansas Court of Appeals panel rejecting Attorney General Kobach's arguments and overturning the district court."
+    },
+    {
+     "title": "Trans Kansans win court ruling to change the gender on their IDs",
+     "publication": "KCUR",
+     "url": "https://web.archive.org/web/20250614005603/https://www.kcur.org/politics-elections-and-government/2025-06-13/trans-kansans-win-court-ruling-to-change-the-gender-on-their-ids",
+     "original_url": "https://www.kcur.org/politics-elections-and-government/2025-06-13/trans-kansans-win-court-ruling-to-change-the-gender-on-their-ids",
+     "date": "2025-06-13",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Same-day report on the Kansas Court of Appeals decision reversing the order barring gender-marker changes."
+    }
+   ]
+  },
+  "10619795": {
+   "case": "In Re Storable, Inc.; RedNova Labs, Inc. (d/B/A storEDGE); SitelinkSoftware, LLC; Easy Storage Solutions, LLC; Bader Co.; And Property First Group, LP v. the State of Texas",
+   "searched": true,
+   "links": []
+  },
+  "10616799": {
+   "case": "Porter v. Hammond N. Condominium Assn.",
+   "searched": true,
+   "links": []
+  },
+  "10654053": {
+   "case": "PACT Renaissance Collaborative LLC v. Crespo",
+   "searched": true,
+   "links": []
+  },
+  "10814951": {
+   "case": "SawStop, LLC v. Felder KG",
+   "searched": true,
+   "links": []
+  },
+  "10679207": {
+   "case": "Rich Robins v. State Bar of Texas, Commission for Lawyer Discipline, and Chief Disciplinary Counsel",
+   "searched": true,
+   "links": []
+  },
+  "10679149": {
+   "case": "Rich Robins v. State Bar of Texas, Commission for Lawyer Discipline, and Chief Disciplinary Counsel",
+   "searched": true,
+   "links": []
+  },
+  "10682573": {
+   "case": "Whaleco Inc. v. Shein Technology LLC",
+   "searched": true,
+   "links": [
+    {
+     "title": "Shein Sidesteps Temu's Monopoly, Trade Secret Claims in Court",
+     "publication": "The Fashion Law",
+     "url": "https://web.archive.org/web/20251002143127/https://www.thefashionlaw.com/tl-dr-shein-sidesteps-temus-monopoly-trade-secret-claims-in-d-c-court/",
+     "original_url": "https://www.thefashionlaw.com/tl-dr-shein-sidesteps-temus-monopoly-trade-secret-claims-in-d-c-court/",
+     "date": "2025-10",
+     "type": "legal commentary",
+     "discusses_wayback": false,
+     "evidence": "Reports Judge Timothy Kelly's ruling dismissing Temu's antitrust, tortious interference and abuse-of-process claims while letting IP claims proceed."
+    }
+   ]
+  },
+  "10741007": {
+   "case": "In Re Novartis Pharmaceuticals Corporation v. the State of Texas",
+   "searched": true,
+   "links": []
+  },
+  "10801570": {
+   "case": "E-NUMERATE SOLUTIONS, INC. v. United States",
+   "searched": true,
+   "links": []
+  },
+  "10829450": {
+   "case": "Kenedy County Wide School District v. Kelly Hancock, Texas Comptroller of Public Accounts, in His Official and Individual Capacity",
+   "searched": true,
+   "links": []
+  },
+  "10856417": {
+   "case": "Everwise Credit Union",
+   "searched": true,
+   "links": []
+  },
+  "10876274": {
+   "case": "City of Doral, Etc. v. Pedro Cabrera",
+   "searched": true,
+   "links": []
+  },
+  "10882242": {
+   "case": "Tshihamba v. Yazam Inc.",
+   "searched": true,
+   "links": []
+  },
+  "10936114": {
+   "case": "Democratic National Committee v. Heather Boehm",
+   "searched": true,
+   "links": [
+    {
+     "title": "Wisconsin appeals court election lines ruling could impact future",
+     "publication": "FOX6 News Milwaukee",
+     "url": "https://web.archive.org/web/20260804042236/https://www.fox6now.com/news/wisconsin-appeals-court-elections-lines",
+     "original_url": "https://www.fox6now.com/news/wisconsin-appeals-court-elections-lines",
+     "date": "2026-07",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Reports the Wisconsin Court of Appeals ruling against the Democratic National Committee over extended Whitewater polling hours."
+    },
+    {
+     "title": "Can polls stay open past 8 p.m.? Not because of a state court order",
+     "publication": "Votebeat",
+     "url": "https://web.archive.org/web/20260814034418/https://vbnewsletters.votebeat.org/p/can-polls-stay-open-past-8-p-m-not-because-of-a-state-court-order",
+     "original_url": "https://vbnewsletters.votebeat.org/p/can-polls-stay-open-past-8-p-m-not-because-of-a-state-court-order",
+     "date": "2026-08",
+     "type": "news",
+     "discusses_wayback": false,
+     "evidence": "Covers the appeals court ruling in the DNC's 2024 Whitewater polling-hours case."
+    }
+   ]
+  },
+  "10936140": {
+   "case": "State v. Sawyer",
+   "searched": true,
+   "links": []
+  },
+  "10945123": {
+   "case": "HUDSON v. HEAP",
+   "searched": true,
+   "links": []
+  },
+  "10966153": {
+   "case": "Advocates for Human Rights v. Bondi",
+   "searched": true,
+   "links": []
+  }
+ }
+}
