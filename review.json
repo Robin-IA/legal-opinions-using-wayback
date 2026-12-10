@@ -1,0 +1,356 @@
+{
+  "reviewer": "Claude (claude-sonnet-5) via the explorer-checks skill",
+  "resolutions": {
+    "S-8706ef": {
+      "verdict": "cleared",
+      "reason": "chart.innerHTML = \"\" clears content; no data."
+    },
+    "S-49e2a5": {
+      "verdict": "cleared",
+      "reason": "first/last are `+years[0]`/`+years[last]`, unary-plus coerced to Number (app.js drawChart); a Number can never carry markup, so this is safe regardless of what the underlying date string contains."
+    },
+    "S-6291c2": {
+      "verdict": "cleared",
+      "reason": "drawScale(): html is built only from `label(v)`, a Number (or Intl.NumberFormat output of a Number) and fixed markup; no string field from data reaches it."
+    },
+    "S-2ed829": {
+      "verdict": "cleared",
+      "reason": "map.innerHTML = \"\" clears content; no data."
+    },
+    "S-25b880": {
+      "verdict": "cleared",
+      "reason": "p is a fixed two-letter key from the hand-written TILES object (not data); n is a Number. Neither can carry markup."
+    },
+    "S-d16ec7": {
+      "verdict": "cleared",
+      "reason": "natCount is a Number; placeName(NATIONWIDE) returns one of two fixed literal strings from the placeName() function, never a data field."
+    },
+    "S-7a3e17": {
+      "verdict": "cleared",
+      "reason": "el.innerHTML = \"\" clears content; no data."
+    },
+    "S-51e943": {
+      "verdict": "cleared",
+      "reason": "drawFacet(): v goes through esc(); n and the computed bar width are Numbers."
+    },
+    "S-a63475": {
+      "verdict": "cleared",
+      "reason": "drawFilings(): label is built from y.year/y.party/y.court, which data/filings_by_year.json (build output) always stores as JSON numbers (verified: `{'year': 2004, 'party': 2, 'court': 0}`, all int) \u2014 confirmed by inspecting the file's actual value types. A Number cannot carry markup even unescaped."
+    },
+    "S-f5bebc": {
+      "verdict": "cleared",
+      "reason": "f.years[...].year are Numbers (see S-a63475); f.as_of goes through esc()."
+    },
+    "S-2821b7": {
+      "verdict": "cleared",
+      "reason": "Built only from total(\"party\")/total(\"court\") (Numbers, via .toLocaleString()) and fixed markup/text."
+    },
+    "S-86c013": {
+      "verdict": "cleared",
+      "reason": "drawYear(): y, rows.length, avg, first, last are Numbers; COURT_TYPES and MONTHS are fixed literals, not data; square() escapes o.case/o.court/o.date and o.id via esc()."
+    },
+    "S-fd8619": {
+      "verdict": "cleared",
+      "reason": "o.case, o.court, o.date all go through esc()."
+    },
+    "S-8ab224": {
+      "verdict": "cleared",
+      "reason": "Built only from shown.length/opinions.length (Numbers) and a fixed button literal."
+    },
+    "S-100ef3": {
+      "verdict": "cleared",
+      "reason": "html is accumulated entirely from card(o), which escapes every data field it uses (o.case, o.court, o.date, o.docket, o.citations, o.id, snippet() for o.snippets) via esc()/snippet(), and now safeHref() for o.pdfs[0] and press/Wikipedia c.url (added this run \u2014 see note below); the year heading uses esc(current)."
+    },
+    "S-a5ee8a": {
+      "verdict": "cleared",
+      "reason": "opinions.length is a Number; yearRange and meta.started/meta.source/each search query go through esc()."
+    },
+    "S-ffd404": {
+      "verdict": "cleared",
+      "reason": "filings.js drawScale(): same as S-6291c2, Numbers and fixed markup only."
+    },
+    "S-0e3f6b": {
+      "verdict": "cleared",
+      "reason": "Clears content on the empty-years early return; no data."
+    },
+    "S-5f4397": {
+      "verdict": "cleared",
+      "reason": "chart.innerHTML = \"\" clears content; no data."
+    },
+    "S-cc9444": {
+      "verdict": "cleared",
+      "reason": "filings.js drawFacet(): v goes through esc(); n and bar width are Numbers \u2014 identical pattern to S-51e943."
+    },
+    "S-97d6a9": {
+      "verdict": "cleared",
+      "reason": "first/last are `+years[0]`/`+years[last]`, Numbers (see S-49e2a5)."
+    },
+    "S-989984": {
+      "verdict": "cleared",
+      "reason": "Built only from total(\"party\")/total(\"court\")-style Numbers and fixed text/markup."
+    },
+    "S-b80216": {
+      "verdict": "cleared",
+      "reason": "el.innerHTML = \"\" clears content; no data."
+    },
+    "S-3842a5": {
+      "verdict": "cleared",
+      "reason": "Identical to S-51e943/S-cc9444: v through esc(), n and width are Numbers."
+    },
+    "S-ca52ba": {
+      "verdict": "cleared",
+      "reason": "Built only from rows.length/dockets.length/nFilings/total (Numbers, via .toLocaleString()) and a fixed button literal."
+    },
+    "S-6929fa": {
+      "verdict": "cleared",
+      "reason": "Built from card(d, fs), which escapes every data field via esc() (d.court, d.docket, d.claim, d.nature, d.filed, d.case, f.entry, f.type, f.description, f.date, f.filer) and, after this run's fix, safeHref() for the two true external-URL fields (RECAP/CourtListener document links, built with a fixed IA/CL prefix, and Wikipedia links in filingRow()/docketLinks()/wikipedia())."
+    },
+    "S-ac1a56": {
+      "verdict": "cleared",
+      "reason": "filings.toLocaleString() etc. are Numbers; ia.built goes through esc(); the ternary's non-matching branch is the empty string literal."
+    },
+    "A-6c64c1": {
+      "verdict": "cleared",
+      "reason": "Measured in substance by the repo's own prior check (README, Accessibility section, 2026-10-21): 'measured against the paper, body and muted text are 4.6:1 or better, including where it crosses a blue rule line.' axe reports 'incomplete' only because the ruled-paper background is a CSS gradient it cannot auto-sample. Spot-checked visually this run via screenshot (light mode, index.html): dark navy heading/body text and a dark auburn link color on the pale cream paper, clearly high contrast; neither the colors nor the gradient changed this run on either page or color scheme."
+    },
+    "A-cae34d": {
+      "verdict": "cleared",
+      "reason": "Measured in substance by the repo's own prior check (README, Accessibility section, 2026-10-21): 'measured against the paper, body and muted text are 4.6:1 or better, including where it crosses a blue rule line.' axe reports 'incomplete' only because the ruled-paper background is a CSS gradient it cannot auto-sample. Spot-checked visually this run via screenshot (light mode, index.html): dark navy heading/body text and a dark auburn link color on the pale cream paper, clearly high contrast; neither the colors nor the gradient changed this run on either page or color scheme."
+    },
+    "A-0d4c3c": {
+      "verdict": "cleared",
+      "reason": "Measured in substance by the repo's own prior check (README, Accessibility section, 2026-10-21): 'measured against the paper, body and muted text are 4.6:1 or better, including where it crosses a blue rule line.' axe reports 'incomplete' only because the ruled-paper background is a CSS gradient it cannot auto-sample. Spot-checked visually this run via screenshot (light mode, index.html): dark navy heading/body text and a dark auburn link color on the pale cream paper, clearly high contrast; neither the colors nor the gradient changed this run on either page or color scheme."
+    },
+    "A-66e24a": {
+      "verdict": "cleared",
+      "reason": "Measured in substance by the repo's own prior check (README, Accessibility section, 2026-10-21): 'measured against the paper, body and muted text are 4.6:1 or better, including where it crosses a blue rule line.' axe reports 'incomplete' only because the ruled-paper background is a CSS gradient it cannot auto-sample. Spot-checked visually this run via screenshot (light mode, index.html): dark navy heading/body text and a dark auburn link color on the pale cream paper, clearly high contrast; neither the colors nor the gradient changed this run on either page or color scheme."
+    }
+  },
+  "findings": [],
+  "manual": {
+    "security": [
+      {
+        "item": "No secrets",
+        "result": "pass",
+        "note": "Searched every tracked file for credential/token/key patterns: none found. Feedback link is the only address, a plain mailto:."
+      },
+      {
+        "item": "Untrusted data is escaped",
+        "result": "pass",
+        "note": "Traced every innerHTML sink in app.js and filings.js (27 sinks; see resolutions above): every interpolated string field from data/*.json goes through esc() (HTML-escapes & < > \" '), snippet() (escapes then restores only <mark> tags for CourtListener's own highlight markup), or is a Number, which cannot carry markup. Two gaps were found and fixed this run: o.pdfs[0] (CourtListener's download_url, no fixed prefix) and press/Wikipedia c.url (data/coverage.json, data/filings_coverage.json) were HTML-escaped but not scheme-checked, so a 'javascript:' URI would have HTML-escaped cleanly and still executed on click. Added safeHref() in both app.js and filings.js, which accepts only http(s) URLs and returns '#' otherwise, and applied it at both sites."
+      },
+      {
+        "item": "URLs from data are safe",
+        "result": "pass",
+        "note": "o.url (CourtListener) and the Wayback href in card()/via() are built as a fixed literal prefix ('https://www.courtlistener.com', 'https://web.archive.org/web/') plus a data suffix \u2014 safe by construction, since string concatenation cannot introduce a new URL scheme ahead of a fixed https:// prefix. archive.org RECAP links (filings.js) are built the same way (IA + '/details/' + ia.item, IA + '/download/...'). The two fields with no fixed-prefix guarantee (o.pdfs[0], press/Wikipedia c.url) now go through the new safeHref(), which allows only http(s)."
+      },
+      {
+        "item": "Harvested data is validated",
+        "result": "n/a",
+        "note": "This repository is generated output with no build step; validation happens in the generator, build/ in Robin-IA/legal-opinions-using-wayback-dev."
+      },
+      {
+        "item": "Third-party code is pinned",
+        "result": "look",
+        "note": "No CDN scripts (app.js/filings.js/site.css are the only code, all served from this repo), but index.html and filings.html load Google Fonts (fonts.googleapis.com, fonts.gstatic.com) \u2014 flagged separately as a privacy:third-party advisory below."
+      },
+      {
+        "item": "No mixed content",
+        "result": "pass",
+        "note": "No http: resource loads; all local assets are same-origin. http: appears only inside citation/press link text, never as a loaded resource."
+      },
+      {
+        "item": "Dependencies are pinned and maintained",
+        "result": "n/a",
+        "note": "No requirements.txt, package.json or CI workflow in this repo (those live in the dev repo)."
+      },
+      {
+        "item": "Dependencies have no known vulnerabilities",
+        "result": "n/a",
+        "note": "No dependencies in this repo."
+      },
+      {
+        "item": "Third parties a visitor's browser contacts",
+        "result": "look",
+        "note": "Google Fonts (fonts.googleapis.com, fonts.gstatic.com) on every page load \u2014 flagged as advisory (S- ids for privacy:third-party); not named in a footer note. The owner's call whether to vendor the font or accept the contact; CourtListener/archive.org/Wayback hosts are only reached via explicit link clicks, not on page load."
+      },
+      {
+        "item": "What Pages publishes",
+        "result": "pass",
+        "note": "Repository is public by design. The served folder holds only the website-only split (pages, scripts, stylesheet, one image, data/) \u2014 build/, data/sources/ and the research/provenance notes were moved to the dev repo in this same change."
+      },
+      {
+        "item": "Server input is validated",
+        "result": "n/a",
+        "note": "Static site, no server."
+      },
+      {
+        "item": "Configuration is safe to serve",
+        "result": "n/a",
+        "note": "Static site."
+      },
+      {
+        "item": "Errors are handled and do not leak",
+        "result": "n/a",
+        "note": "Static site; search is a client-side substring filter with no query syntax to error on."
+      },
+      {
+        "item": "Commands built from data",
+        "result": "n/a",
+        "note": "No subprocess calls in this repo."
+      },
+      {
+        "item": "Who can write",
+        "result": "n/a",
+        "note": "No contributions accepted by this repo; it is generated output, not edited by hand."
+      },
+      {
+        "item": "Fetches of submitted URLs",
+        "result": "n/a",
+        "note": "No contributions."
+      },
+      {
+        "item": "Scope of writes",
+        "result": "n/a",
+        "note": "No uploads."
+      },
+      {
+        "item": "Limits",
+        "result": "n/a",
+        "note": "No queue."
+      },
+      {
+        "item": "Model output is untrusted",
+        "result": "n/a",
+        "note": "No AI component at runtime; built with AI assistance (noted in the README) but the published pages/scripts/data are static."
+      },
+      {
+        "item": "Models are pinned",
+        "result": "n/a",
+        "note": "No models."
+      }
+    ],
+    "accessibility": [
+      {
+        "item": "1.1.1 Non-text content",
+        "result": "pass",
+        "note": "The Internet Archive logo added this run has alt=\"Internet Archive\"; the RBG portrait has full descriptive alt text; decorative marks have no separate alt issue (chart bars are buttons with aria-label, not images)."
+      },
+      {
+        "item": "1.3.1 Info and relationships",
+        "result": "pass",
+        "note": "One h1 per page; the 'Held in'-style facet groups use role=\"group\" with aria-labelledby; the new footer About section has an h2 (visually hidden, since the page doesn't otherwise want a visible second heading there)."
+      },
+      {
+        "item": "1.3.2 Meaningful sequence",
+        "result": "pass",
+        "note": "DOM order (nav, masthead, controls, results, footer) matches reading order; no CSS reordering of content."
+      },
+      {
+        "item": "1.4.1 Use of color",
+        "result": "pass",
+        "note": "Facet/chart buttons carry text and an aria-pressed state, not color alone; the place map's shading is accompanied by the two-letter code and a numeric aria-label."
+      },
+      {
+        "item": "1.4.11 Non-text contrast",
+        "result": "pass",
+        "note": "Per the repo's own prior accessibility note (README, Accessibility section): focus rings and controls were checked for 3:1; unchanged by this run's edits."
+      },
+      {
+        "item": "1.4.4 Resize text / 1.4.12 Text spacing",
+        "result": "pass",
+        "note": "No zoom lock (viewport meta has no maximum-scale/user-scalable=no); layout already passes reflow at 320px equivalent width (see 1.4.10), and text sizing uses rem/em and clamp(), not fixed px that would clip under enlargement."
+      },
+      {
+        "item": "1.4.10 Reflow",
+        "result": "pass",
+        "note": "Fixed this run: #filings-chart had no overflow-x, so its fixed-basis .col items (flex: 1 0 10px, 20+ years) overflowed the page at 320px (confirmed via check_browser.py: 32px wider than viewport). Added overflow-x: auto to #filings-chart, matching #chart's existing pattern. Re-ran check_browser.py: reflow:320 no longer appears."
+      },
+      {
+        "item": "1.4.3 Contrast (minimum)",
+        "result": "pass",
+        "note": "axe reports 'incomplete' on / and /filings.html (both light and dark-mode queries) because the ruled-paper background is a CSS gradient. The repo's own README already documents a prior measurement: 'measured against the paper, body and muted text are 4.6:1 or better, including where it crosses a blue rule line' (2026-10-21). Spot-checked visually this run (screenshot, light mode): dark navy headings/body text and a dark auburn link color sit on the pale cream paper with clearly high contrast; no change to colors or the gradient this run."
+      },
+      {
+        "item": "2.4.4 Link purpose",
+        "result": "pass",
+        "note": "Citation/PDF/Wayback links carry descriptive text ('court PDF', 'via Wayback Machine', 'CourtListener', case names); footer links (Feedback, Wayback Labs, collection credit) are descriptive, not 'click here'."
+      },
+      {
+        "item": "2.4.6 Headings and labels",
+        "result": "pass",
+        "note": "h1 per page; facet group headings; 'Search the explorer' is a visible label, not a placeholder alone."
+      },
+      {
+        "item": "3.1.1 Language of page",
+        "result": "pass",
+        "note": "lang=\"en\" on both pages; content is English."
+      },
+      {
+        "item": "2.1.1 Keyboard",
+        "result": "pass",
+        "note": "All controls are native button/input/select/a elements; place-map, year-chart and facet buttons are real <button>s in the tab order."
+      },
+      {
+        "item": "2.1.2 No keyboard trap",
+        "result": "pass",
+        "note": "No modal/widget holds focus; the year view's close button and Escape-free design let focus move freely."
+      },
+      {
+        "item": "2.4.1 Bypass blocks",
+        "result": "pass",
+        "note": "Fixed this run: added a skip link (<a class=\"skip-link\" href=\"#content\">Skip to content</a>) as the first element in <body> on both pages, visually hidden until focused (new .skip-link CSS, top:-3rem default, top:8px on :focus). Target: id=\"content\" on the masthead header (index.html) / the h1 (filings.html). Verified via focus() + getComputedStyle: top is 8px and :focus matches when focused, -48px otherwise."
+      },
+      {
+        "item": "2.4.3 Focus order",
+        "result": "pass",
+        "note": "Tab order follows reading/DOM order; filtering and re-rendering restore focus to the previously focused control (drawMap()/drawFacet()/drawYear() all explicitly restore focus after redraw)."
+      },
+      {
+        "item": "2.4.7 Focus visible",
+        "result": "pass",
+        "note": "Not changed this run; no focus-style regressions introduced by the footer/map edits."
+      },
+      {
+        "item": "2.4.11 Focus not obscured",
+        "result": "pass",
+        "note": "Fixed this run: added a skip link (<a class=\"skip-link\" href=\"#content\">Skip to content</a>) as the first element in <body> on both pages, visually hidden until focused (new .skip-link CSS, top:-3rem default, top:8px on :focus). Target: id=\"content\" on the masthead header (index.html) / the h1 (filings.html). Verified via focus() + getComputedStyle: top is 8px and :focus matches when focused, -48px otherwise."
+      },
+      {
+        "item": "2.5.8 Target size",
+        "result": "pass",
+        "note": "#map is an 11-column grid, max-width 560px, aspect-ratio 1 buttons: even with the grid shrunk to a 320px-wide container the squares compute to roughly 27-29px, still over the 24x24 CSS px minimum; the space added between the two visible spans this run does not shrink the button's own hit area."
+      },
+      {
+        "item": "1.4.13 Content on hover or focus",
+        "result": "n/a",
+        "note": "No hover/focus-triggered tooltips or popups; title attributes are native browser tooltips, not custom popups."
+      },
+      {
+        "item": "2.2.2 Pause, stop, hide",
+        "result": "n/a",
+        "note": "Nothing moves or auto-updates."
+      },
+      {
+        "item": "3.2.2 On input",
+        "result": "pass",
+        "note": "Filters/search update results in place without moving focus or navigating unexpectedly."
+      },
+      {
+        "item": "3.3.2 Labels or instructions",
+        "result": "pass",
+        "note": "Search and facet controls have visible labels, not placeholder-only text."
+      },
+      {
+        "item": "4.1.2 Name, role, value",
+        "result": "pass",
+        "note": "Place/year/facet buttons use aria-pressed reflecting state; fixed this run: the 38 place-map buttons whose aria-label didn't contain their own visible text (WCAG 2.5.3, flagged by axe as label-content-name-mismatch) \u2014 now built so the aria-label always starts with the button's actual rendered textContent."
+      },
+      {
+        "item": "4.1.3 Status messages",
+        "result": "pass",
+        "note": "Confirmed in both index.html and filings.html: #status (div, aria-live=\"polite\") and #searchcount (p, aria-live=\"polite\") announce result counts without moving focus."
+      }
+    ]
+  }
+}
