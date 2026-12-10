@@ -1,0 +1,11 @@
+{
+  "checked": "2026-12-10",
+  "optional": {
+    "democracys-library": {"decision": "no", "note": "not a Democracy's Library project"},
+    "disclaimer": {"decision": "yes", "note": "owner's own wording: \"An experiment from the Internet Archive; not an official publication of the federal courts, CourtListener, or the Free Law Project.\""},
+    "credit-line": {"decision": "yes", "note": "name CourtListener/RECAP and the Internet Archive, linked"},
+    "see-also": {"decision": "yes", "note": "link to Wayback Labs, https://wayback-labs.sf.archive.org/, labelled \"More Experiments\""},
+    "why-it-matters": {"decision": "n/a", "note": "CourtListener/RECAP originals are still live; not an archive-only case"},
+    "wayback-labs": {"decision": "not-yet", "note": "owner will tell Mark Graham themselves"}
+  }
+}
