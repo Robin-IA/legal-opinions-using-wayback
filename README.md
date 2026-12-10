@@ -12,6 +12,9 @@ It is generated output, not edited by hand — see **Development**, below.
 Data comes from [CourtListener](https://www.courtlistener.com/): its case-law
 opinions and its RECAP archive of federal court filings.
 
+Co-developed as a collaborative experiment as part of the Internet Archive's
+AI Hackathon in October 2026.
+
 ## What is counted
 
 An opinion is included when CourtListener's full-text search finds one of
