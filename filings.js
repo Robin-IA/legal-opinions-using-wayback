@@ -30,6 +30,14 @@ function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 }
 
+// A link built from data (a URL field, not one of our own fixed-prefix
+// strings) is only ever http(s); anything else (a "javascript:" URI, for
+// example) is dropped rather than escaped, since HTML-escaping alone does
+// not neutralize a dangerous scheme in an href.
+function safeHref(u) {
+  return /^https?:\/\//i.test(u || "") ? esc(u) : "#";
+}
+
 const year = (f) => (f.date || "").slice(0, 4);
 
 // Everything the search box looks through, built once per docket: the docket's
@@ -205,7 +213,7 @@ function card(d, fs) {
 // about this case before it was added.
 function wikipedia(links) {
   if (!links.length) return "";
-  const items = links.map((c) => `<li><a href="${esc(c.url)}">${esc(c.title)}</a></li>`).join("");
+  const items = links.map((c) => `<li><a href="${safeHref(c.url)}">${esc(c.title)}</a></li>`).join("");
   return `<div class="press ui"><h4>Wikipedia</h4><ul>${items}</ul></div>`;
 }
 
