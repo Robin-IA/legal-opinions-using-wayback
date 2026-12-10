@@ -361,10 +361,14 @@ async function main() {
   fillSelect("court", Object.entries(courts).sort((a, b) => a[1].name.localeCompare(b[1].name))
     .map(([id, c]) => [id, `${c.name} (${c.n})`]));
   fillSelect("phrase", [...new Set(opinions.flatMap((o) => o.phrases))].map((p) => [p, `"${p}"`]));
-  $("about").innerHTML = `Harvested ${esc(meta.started.slice(0, 10))} from ${esc(meta.source)}, by exact phrase: ` +
+  const years = opinions.map((o) => +o.date.slice(0, 4)).filter((y) => y);
+  const yearRange = years.length ? `${Math.min(...years)}–${Math.max(...years)}` : "";
+  $("about").innerHTML = `${opinions.length.toLocaleString()} opinions decided ${esc(yearRange)}, ` +
+    `filterable by year, court, case type and matched phrase. Harvested ${esc(meta.started.slice(0, 10))} ` +
+    `from ${esc(meta.source)}, by exact phrase: ` +
     meta.searches.filter((s) => s.received !== null).map((s) => esc(s.query)).join(", ") +
     `. A floor, not a census: opinions that cite an archived page without one of these phrases are missed. ` +
-    `<a href="https://github.com/internetarchivecanada/legal-opinions-using-wayback">Source and method</a>. ` +
+    `Written in HTML and JavaScript, with no server. ` +
     `Portrait of Justice Ginsburg: Steve Petteway, Collection of the Supreme Court of the United States, ` +
     `<a href="https://commons.wikimedia.org/wiki/File:Ruth_Bader_Ginsburg_2016_portrait.jpg">public domain</a>.`;
 

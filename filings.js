@@ -261,8 +261,11 @@ async function main() {
 
   const filings = dockets.reduce((n, d) => n + d.filings.length, 0);
   const byCourt = dockets.reduce((n, d) => n + d.filings.filter((f) => f.by === "court").length, 0);
+  const years = dockets.flatMap((d) => d.filings.map((f) => +f.date?.slice(0, 4))).filter((y) => y);
+  const yearRange = years.length ? `${Math.min(...years)}–${Math.max(...years)}` : "";
   $("about").innerHTML =
-    `${filings.toLocaleString()} filings on ${dockets.length.toLocaleString()} federal dockets, ` +
+    `${filings.toLocaleString()} filings on ${dockets.length.toLocaleString()} federal dockets, filed ` +
+    `${esc(yearRange)}, ` +
     `${byCourt} of them written by the court, from the <i>Wayback Machine in U.S. Courts</i> workbook ` +
     `(as of 2026-09-18), which searched CourtListener's RECAP index for the exact phrase ` +
     `“Wayback Machine”. Matters where the Internet Archive is itself a party are left out. ` +
@@ -270,11 +273,11 @@ async function main() {
     `largely absent, and a filing that cites an archived page another way is missed. Case type is the ` +
     `workbook's rules-based label. These filings show the archive in evidentiary use; they do not show ` +
     `that any capture was admitted, authenticated or judicially noticed. ` +
+    `Written in HTML and JavaScript, with no server. ` +
     (ia.filings_held ? `Documents link to archive.org's <a href="${IA}/details/usfederalcourts">RECAP collection</a>, ` +
       `part of Democracy's Library, wherever it holds them: ${ia.filings_held.toLocaleString()} of the ` +
       `${ia.filings_checked.toLocaleString()} filings and ${ia.dockets_held.toLocaleString()} of the ` +
-      `${ia.dockets_checked.toLocaleString()} dockets as of ${esc(ia.built)}; the rest link to CourtListener. ` : "") +
-    `<a href="https://github.com/internetarchivecanada/legal-opinions-using-wayback">Source and method</a>.`;
+      `${ia.dockets_checked.toLocaleString()} dockets as of ${esc(ia.built)}; the rest link to CourtListener. ` : "");
 
   readURL();
   let t;
